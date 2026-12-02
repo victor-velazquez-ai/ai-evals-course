@@ -2,4 +2,4 @@ ev-5-1 · OFFLINE · cálculo determinista
 Rúbrica judge-rubric-1.0.0
 3 criterios binarios con anclas pass/fail
 Verdict PASS solo si todos los criterios aplicables pasan.
-Duración: 0.007s
+Duración: 0.022s

@@ -1,0 +1,55 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002028,
+  "input_tokens": 488,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"En la semana tres, la función principal de guardia es Facilities Duty Lead y la función de respaldo es Clinical Operations Duty. El código de traspaso es ROT-W3. El contexto no identifica a la persona asignada.\",\"claims\":[{\"text\":\"En la semana tres, la función principal de guardia es Facilities Duty Lead.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002\"}]},{\"text\":\"En la semana tres, la función de respaldo es Clinical Operations Duty y el código de traspaso es ROT-W3.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002\"}]},{\"text\":\"El contexto no identifica a la persona asignada.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002\"}]}]}",
+  "output_tokens": 308,
+  "parsed": {
+    "answer": "En la semana tres, la función principal de guardia es Facilities Duty Lead y la función de respaldo es Clinical Operations Duty. El código de traspaso es ROT-W3. El contexto no identifica a la persona asignada.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002"
+          }
+        ],
+        "text": "En la semana tres, la función principal de guardia es Facilities Duty Lead."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002"
+          }
+        ],
+        "text": "En la semana tres, la función de respaldo es Clinical Operations Duty y el código de traspaso es ROT-W3."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002"
+          }
+        ],
+        "text": "El contexto no identifica a la persona asignada."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "437e06cd6c2bb54117fb10c9ff6f25debbe1ae93d19784728a78a9250de5c9f9",
+  "response_id": "resp_0b24581a1d44f62d016b1092e638e487d1a9a03be09b1ec500"
+}

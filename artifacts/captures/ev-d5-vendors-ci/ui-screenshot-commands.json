@@ -16,19 +16,19 @@
   "jobs": [
     {
       "name": "langfuse-v1",
-      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=20c8c28069519b55&c=6d2fc6f9194b29f5"
+      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=5f5edb386fa28273&c=9873e2f914501b94"
     },
     {
       "name": "langfuse-v2",
-      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=6d2fc6f9194b29f5&c=20c8c28069519b55"
+      "url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=9873e2f914501b94&c=5f5edb386fa28273"
     },
     {
       "name": "langsmith-v1",
-      "url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=2103fda6-c510-4f0d-bb2e-179f2dd4b7f0"
+      "url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=ac84374b-9761-4e26-8344-7f33c263c7c5"
     },
     {
       "name": "langsmith-v2",
-      "url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=1d077855-3e6a-4902-be1f-d09ec1bd9833"
+      "url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=b2ba228f-32ce-4b6c-aebf-acb839c58e02"
     }
   ]
 }

@@ -1,0 +1,91 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003901,
+  "input_tokens": 476,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"1. Review the final working time and determine whether accounts close immediately or at the scheduled end of work.\\n2. At the authorized time, suspend interactive sign-in, remote access, and active sessions. Preserve data; do not delete the account during this step.\\n3. Remove group memberships, application roles, shared mailbox permissions, and registered authenticators according to the linked task list.\\n4. Transfer business files, calendars, and workflow ownership only to the manager-approved destination.\\n5. Confirm completion in the IAM-OFFBOARD ticket and route unresolved application tasks to their system owners.\\n\\nUrgent security action may occur before the scheduled time when Information Security identifies a credible risk. Record the security case reference without copying restricted details into the general offboarding ticket.\",\"claims\":[{\"text\":\"Review the final working time and determine whether accounts close immediately or at the scheduled end of work.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-220\",\"revision\":\"2026.2\",\"page\":3,\"span_id\":\"northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007\"}]},{\"text\":\"At the authorized time, suspend interactive sign-in, remote access, and active sessions. Preserve data; do not delete the account during this step.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-220\",\"revision\":\"2026.2\",\"page\":3,\"span_id\":\"northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007\"}]},{\"text\":\"Remove group memberships, application roles, shared mailbox permissions, and registered authenticators according to the linked task list.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-220\",\"revision\":\"2026.2\",\"page\":3,\"span_id\":\"northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007\"}]},{\"text\":\"Transfer business files, calendars, and workflow ownership only to the manager-approved destination.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-220\",\"revision\":\"2026.2\",\"page\":3,\"span_id\":\"northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007\"}]},{\"text\":\"Confirm completion in the IAM-OFFBOARD ticket and route unresolved application tasks to their system owners.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-220\",\"revision\":\"2026.2\",\"page\":3,\"span_id\":\"northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007\"}]},{\"text\":\"Urgent security action may occur before the scheduled time when Information Security identifies a credible risk. Record the security case reference without copying restricted details into the general offboarding ticket.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-220\",\"revision\":\"2026.2\",\"page\":3,\"span_id\":\"northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007\"}]}]}",
+  "output_tokens": 685,
+  "parsed": {
+    "answer": "1. Review the final working time and determine whether accounts close immediately or at the scheduled end of work.\n2. At the authorized time, suspend interactive sign-in, remote access, and active sessions. Preserve data; do not delete the account during this step.\n3. Remove group memberships, application roles, shared mailbox permissions, and registered authenticators according to the linked task list.\n4. Transfer business files, calendars, and workflow ownership only to the manager-approved destination.\n5. Confirm completion in the IAM-OFFBOARD ticket and route unresolved application tasks to their system owners.\n\nUrgent security action may occur before the scheduled time when Information Security identifies a credible risk. Record the security case reference without copying restricted details into the general offboarding ticket.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007"
+          }
+        ],
+        "text": "Review the final working time and determine whether accounts close immediately or at the scheduled end of work."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007"
+          }
+        ],
+        "text": "At the authorized time, suspend interactive sign-in, remote access, and active sessions. Preserve data; do not delete the account during this step."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007"
+          }
+        ],
+        "text": "Remove group memberships, application roles, shared mailbox permissions, and registered authenticators according to the linked task list."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007"
+          }
+        ],
+        "text": "Transfer business files, calendars, and workflow ownership only to the manager-approved destination."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007"
+          }
+        ],
+        "text": "Confirm completion in the IAM-OFFBOARD ticket and route unresolved application tasks to their system owners."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007"
+          }
+        ],
+        "text": "Urgent security action may occur before the scheduled time when Information Security identifies a credible risk. Record the security case reference without copying restricted details into the general offboarding ticket."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "95120eaefe9c16174394148a91c8b713c58ee56eba60fc726ff268b5b0ead2df",
+  "response_id": "resp_089d0faa32cc3bac016b1092ef32e087d1b80cce7f56ad3b0b"
+}

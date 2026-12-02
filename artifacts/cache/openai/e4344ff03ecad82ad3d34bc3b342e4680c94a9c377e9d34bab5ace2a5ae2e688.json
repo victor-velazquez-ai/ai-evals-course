@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 9.53e-05,
+  "input_tokens": 693,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"question\":\"¿Qué pasos y registros se requieren para el cierre final, y qué información sobre los checkpoints de apertura y downtime del EHR se especifica?\",\"noncommittal\":0}",
+  "output_tokens": 52,
+  "parsed": {
+    "noncommittal": 0,
+    "question": "¿Qué pasos y registros se requieren para el cierre final, y qué información sobre los checkpoints de apertura y downtime del EHR se especifica?"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e4344ff03ecad82ad3d34bc3b342e4680c94a9c377e9d34bab5ace2a5ae2e688",
+  "response_id": "resp_051968823de991d1016b109585998c87d189880066f9091901"
+}

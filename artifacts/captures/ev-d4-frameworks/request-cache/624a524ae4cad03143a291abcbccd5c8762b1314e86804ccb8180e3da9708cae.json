@@ -1,0 +1,27 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1206,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00032865,
+  "input_tokens": 1209,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[{\"statement\":\"Para 2026, el PTO de los empleados a tiempo completo es de 18 días.\",\"reason\":\"El resumen de 2026.1 establece que el PTO de tiempo completo es de 18 días.\",\"verdict\":1},{\"statement\":\"Para 2026, el PTO de los empleados a tiempo completo no es de 15 días.\",\"reason\":\"El contexto fija el PTO de tiempo completo en 18 días, no en 15.\",\"verdict\":1}]}",
+  "output_tokens": 114,
+  "parsed": {
+    "statements": [
+      {
+        "reason": "El resumen de 2026.1 establece que el PTO de tiempo completo es de 18 días.",
+        "statement": "Para 2026, el PTO de los empleados a tiempo completo es de 18 días.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto fija el PTO de tiempo completo en 18 días, no en 15.",
+        "statement": "Para 2026, el PTO de los empleados a tiempo completo no es de 15 días.",
+        "verdict": 1
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "624a524ae4cad03143a291abcbccd5c8762b1314e86804ccb8180e3da9708cae",
+  "response_id": "resp_00baff52938dd689016b109571ac5487d1839c0d9000a238ff"
+}

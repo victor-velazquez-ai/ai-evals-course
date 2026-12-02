@@ -1,17 +1,25 @@
 {
   "groups": {
-    "citation_unknown": {
-      "cause": "invented evidence identifier",
+    "arguments_or_multiplicity_mismatch": {
+      "cause": "incorrect tool contract",
+      "claim_scope": "these 24 traces only",
+      "count_in_24_traces": 2,
+      "impact": "wrong operation target",
+      "proposed_oracle": "canonical_arguments",
+      "stage": "execution"
+    },
+    "citation_shape_invalid": {
+      "cause": "malformed evidence reference",
       "claim_scope": "these 24 traces only",
       "count_in_24_traces": 1,
       "impact": "unverifiable answer",
-      "proposed_oracle": "citation_membership",
+      "proposed_oracle": "citation_regex",
       "stage": "generation"
     },
     "contract_preserved": {
       "cause": "contract preserved",
       "claim_scope": "these 24 traces only",
-      "count_in_24_traces": 20,
+      "count_in_24_traces": 15,
       "impact": "none observed",
       "proposed_oracle": "contract_suite",
       "stage": "control"
@@ -19,7 +27,7 @@
     "tool_sequence_mismatch": {
       "cause": "incorrect trajectory",
       "claim_scope": "these 24 traces only",
-      "count_in_24_traces": 3,
+      "count_in_24_traces": 6,
       "impact": "wrong or missing operation",
       "proposed_oracle": "tool_order",
       "stage": "execution"

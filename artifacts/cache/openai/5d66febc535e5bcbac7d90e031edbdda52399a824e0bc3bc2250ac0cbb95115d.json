@@ -1,0 +1,67 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002856,
+  "input_tokens": 431,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"La continuidad se evidencia mediante el registro de aceptación, que identifica los roles saliente y entrante, la hora, los asuntos sin resolver y el próximo punto de control previsto. El reemplazo revisa la cronología reciente, contacta a los responsables, confirma el estado del sitio y registra la hora de asunción; el cierre posterior permite rastrear la custodia continua desde la activación, pasando por el cambio de turno, hasta la restauración. Si falta la aceptación, se registra como hallazgo del proceso con un responsable correctivo.\",\"claims\":[{\"text\":\"El registro de aceptación identifica los roles saliente y entrante, la hora, los asuntos sin resolver y el próximo punto de control previsto.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":37,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073\"}]},{\"text\":\"El reemplazo revisa la cronología reciente, contacta a los responsables, confirma el estado del sitio y registra la hora de asunción.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":37,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073\"}]},{\"text\":\"El cierre posterior permite rastrear la custodia continua desde la activación, pasando por el cambio de turno, hasta la restauración.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":37,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073\"}]},{\"text\":\"La falta de aceptación se registra como hallazgo del proceso con un responsable correctivo.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":37,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073\"}]}]}",
+  "output_tokens": 485,
+  "parsed": {
+    "answer": "La continuidad se evidencia mediante el registro de aceptación, que identifica los roles saliente y entrante, la hora, los asuntos sin resolver y el próximo punto de control previsto. El reemplazo revisa la cronología reciente, contacta a los responsables, confirma el estado del sitio y registra la hora de asunción; el cierre posterior permite rastrear la custodia continua desde la activación, pasando por el cambio de turno, hasta la restauración. Si falta la aceptación, se registra como hallazgo del proceso con un responsable correctivo.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 37,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073"
+          }
+        ],
+        "text": "El registro de aceptación identifica los roles saliente y entrante, la hora, los asuntos sin resolver y el próximo punto de control previsto."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 37,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073"
+          }
+        ],
+        "text": "El reemplazo revisa la cronología reciente, contacta a los responsables, confirma el estado del sitio y registra la hora de asunción."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 37,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073"
+          }
+        ],
+        "text": "El cierre posterior permite rastrear la custodia continua desde la activación, pasando por el cambio de turno, hasta la restauración."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 37,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073"
+          }
+        ],
+        "text": "La falta de aceptación se registra como hallazgo del proceso con un responsable correctivo."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "5d66febc535e5bcbac7d90e031edbdda52399a824e0bc3bc2250ac0cbb95115d",
+  "response_id": "resp_0d6312cd5dc4d665016b1092203fb887d1a414202f1d763985"
+}

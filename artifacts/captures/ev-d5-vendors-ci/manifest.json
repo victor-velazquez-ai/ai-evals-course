@@ -1,14 +1,14 @@
 {
   "files": [
     {
-      "bytes": 1769,
-      "path": "ci-green.json",
-      "sha256": "7c0831ac46c32d1d6cdac810b8872bd110dd6d39937b4dce5e59c85b64ccb367"
+      "bytes": 3150,
+      "path": "ci-fixed.json",
+      "sha256": "7ec6f15fdfee10d539a7723031a9e7c8beadb4f1641437015ea06d65d4f5a4fc"
     },
     {
-      "bytes": 3465,
-      "path": "ci-red.json",
-      "sha256": "fafa2a7ff1e566143a49b2b0506c0b1765b717990d575d38194a9275af19c871"
+      "bytes": 3164,
+      "path": "ci-regressive.json",
+      "sha256": "d9c338510218659d6c902dcd6b6d2376bfe1d86d18b36b267c674efb6c1c238d"
     },
     {
       "bytes": 54,
@@ -18,12 +18,12 @@
     {
       "bytes": 287,
       "path": "package-report.json",
-      "sha256": "56ebd66d127aae87314a2c9d4e0b4ff7e0250486748413eece8e2abe594de96f"
+      "sha256": "26c567f0c6a9a661b4fc631d670bd4324c0ac37f2888fce5ca6f557bee992734"
     },
     {
-      "bytes": 1774,
+      "bytes": 2059,
       "path": "run.json",
-      "sha256": "2020607d9f3ed45d4110b0d3c2d885589c0b990d1be6a26ceaa24f5252abc481"
+      "sha256": "b52cce28b5355124b62aa1e3881ce75472f1e63f030d1e5bb310352b147b986b"
     },
     {
       "bytes": 198,
@@ -31,44 +31,44 @@
       "sha256": "51fcf68f8847f539e47c476485313cabab96cb376cd5ea3f80ac2f281449e776"
     },
     {
-      "bytes": 2198,
+      "bytes": 2199,
       "path": "screenshots/langfuse-v1.cdp.json",
-      "sha256": "39580513b6a10cda88923a404bcd3c3eeed5b09a9bc81653241da6289ca74a70"
+      "sha256": "c78e5fec37da1c96f42530e7e641384ffbf79287d2e700f82a2a5437ebc06991"
     },
     {
-      "bytes": 126150,
+      "bytes": 126562,
       "path": "screenshots/langfuse-v1.png",
-      "sha256": "0342e9a08332bdd54a5fb80cad0e7a2a6521dac8ad53fe2bb2370ee68f5f8979"
+      "sha256": "570cee70e7a58213cf284eac18533a0f0be5a3e050c998d41b68dcc6481de16b"
     },
     {
-      "bytes": 2198,
+      "bytes": 2199,
       "path": "screenshots/langfuse-v2.cdp.json",
-      "sha256": "987c98eeab4e9524124d2510013d498bd0aeb6bd66dbe7607eeed49bb410eb8f"
+      "sha256": "8fd025f18e562a99d21b5eccc44bb2586a22b2f741cdf01f3214dbbc94cf871d"
     },
     {
-      "bytes": 126442,
+      "bytes": 126519,
       "path": "screenshots/langfuse-v2.png",
-      "sha256": "757a59cb8eb882fbec7a3b340f043aff79c60ac06204f7b5d4a4904f2689eae7"
+      "sha256": "e484a988acf0e71a7226e67a1f58e0260b568995caf8c56b38a534f36299bce6"
     },
     {
-      "bytes": 2360,
+      "bytes": 2322,
       "path": "screenshots/langsmith-v1.cdp.json",
-      "sha256": "a7437298adcd4f643a7fc4705447ed40491c6065ba3696d489cf3c4258f73099"
+      "sha256": "eaaeae35d2b26e1b5a9823b9e987288b04f5ad19cc718f34bbbd61862fc6e2db"
     },
     {
-      "bytes": 185177,
+      "bytes": 191645,
       "path": "screenshots/langsmith-v1.png",
-      "sha256": "468b3139615cff35af6b72e7053cc8c3f99088950fc0c673c554d37e59d5a46f"
+      "sha256": "1009435e573cb8cb0e3107005d237ec80e75a7f57d83bb07b7f959df55aac2e8"
     },
     {
-      "bytes": 2360,
+      "bytes": 2352,
       "path": "screenshots/langsmith-v2.cdp.json",
-      "sha256": "64ae4efd761af6ec3a2c9c4a23b9233590588e97e557d03d772fabc212f81058"
+      "sha256": "6855e2bdd7b5d04f312a9d7b37204c2f1a622545f00b0b930ff7111554fb0cbd"
     },
     {
-      "bytes": 185067,
+      "bytes": 191394,
       "path": "screenshots/langsmith-v2.png",
-      "sha256": "528d8960e1b8ddcf98f556d7f6c9f8e6c165802e2c60f6d376ff911501704b22"
+      "sha256": "fe6c58d15eccb9169dc4d886f7b312e525bdcc299c4241f7f6466b90d2e7afbb"
     },
     {
       "bytes": 0,
@@ -76,26 +76,26 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 61,
+      "bytes": 76,
       "path": "stdout.txt",
-      "sha256": "e50b6e034476fbcc3d68d54e970272907fc135bce54e4b9ae6436d185c9eedc8"
+      "sha256": "8f05f08db09c59cd04f8ec29e48e45b3a7c53a8cbc7ed84136c35d914bbba335"
     },
     {
       "bytes": 1430,
       "path": "ui-screenshot-commands.json",
-      "sha256": "12f32bc7e410d3cb98be7553aa886e9c5743d58d79b93230325a553af225ad5d"
+      "sha256": "dfaf306152c390446e83821c763ce245706da5e3fc6e6b4be07f5e95fda1e8c8"
     },
     {
       "bytes": 14227,
       "path": "vendor-export.json",
-      "sha256": "cbd5d946e9ad1460ff448fcc0f24d26b590cd172e0274ffeef7d7f967835a213"
+      "sha256": "60febabe9e2fb42fe6d1e029f1e005f3840ec0c23db5cdb416488b25b9023e61"
     },
     {
-      "bytes": 707,
+      "bytes": 1448,
       "path": "workflow.yml",
-      "sha256": "6788881ce18afff601ea4a6a726e2e874b30e9efce6cd256ec55a9358e9bb57a"
+      "sha256": "4e9826cac215f771c34685e70e5b0d9930b449c156c7d08cb94110ada5f1a6c0"
     }
   ],
-  "package_sha256": "b12a25f98d35e6310e6ffd390755b563be4fbed8e867d0cd85e30cf11945009d",
+  "package_sha256": "07bc4bac5b8576e99ea2f65af53dfec4021eaaa5c7b75c1d30d479d68cb7dde3",
   "schema_version": 1
 }

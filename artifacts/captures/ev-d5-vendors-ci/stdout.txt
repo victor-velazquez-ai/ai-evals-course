@@ -1,1 +1,1 @@
-D5 · REPLAY · exports vendor reales y CI local rojo/verde.
+D5 · REPLAY · exports vendor reales y CI gate local con las dos fixtures.

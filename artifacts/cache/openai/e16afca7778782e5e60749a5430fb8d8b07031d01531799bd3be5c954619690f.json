@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000172,
+  "input_tokens": 540,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto no especifica cuánto tiempo debe estar caída la aplicación de registros antes de abrir el kit. Indica que, si el kit falta o está dañado, se informe al Site Lead y al custodio antes de abrirlo.\",\"claims\":[{\"text\":\"El contexto no especifica un plazo de caída de la aplicación antes de abrir el kit.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000\"}]},{\"text\":\"Si el kit falta o está dañado, se debe informar al Site Lead y al custodio antes de abrirlo.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000\"}]}]}",
+  "output_tokens": 236,
+  "parsed": {
+    "answer": "El contexto no especifica cuánto tiempo debe estar caída la aplicación de registros antes de abrir el kit. Indica que, si el kit falta o está dañado, se informe al Site Lead y al custodio antes de abrirlo.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000"
+          }
+        ],
+        "text": "El contexto no especifica un plazo de caída de la aplicación antes de abrir el kit."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000"
+          }
+        ],
+        "text": "Si el kit falta o está dañado, se debe informar al Site Lead y al custodio antes de abrirlo."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e16afca7778782e5e60749a5430fb8d8b07031d01531799bd3be5c954619690f",
+  "response_id": "resp_076248a9c7ebe2bb016b1091d724dc87d1ac72ccf36fc76a5e"
+}

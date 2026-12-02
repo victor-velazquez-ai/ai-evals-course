@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001489,
+  "input_tokens": 419,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto no indica cuándo vence la hoja de incidentes. Indica que se use NSH-COMP-310 para consultar el período de reporte vigente y sus instrucciones.\",\"claims\":[{\"text\":\"El contexto no especifica la fecha límite para entregar la hoja de incidentes.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008\"}]},{\"text\":\"Para conocer el período de reporte vigente y las instrucciones, se debe consultar NSH-COMP-310.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008\"}]}]}",
+  "output_tokens": 214,
+  "parsed": {
+    "answer": "El contexto no indica cuándo vence la hoja de incidentes. Indica que se use NSH-COMP-310 para consultar el período de reporte vigente y sus instrucciones.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008"
+          }
+        ],
+        "text": "El contexto no especifica la fecha límite para entregar la hoja de incidentes."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008"
+          }
+        ],
+        "text": "Para conocer el período de reporte vigente y las instrucciones, se debe consultar NSH-COMP-310."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "b7c02d241c745ad2e7c7442b4abbaed57567863c0c3c55a6bc1d5cdd2bb17d45",
+  "response_id": "resp_0a849ec3e609431b016b1092e458e087d199ccda251feaa5c9"
+}

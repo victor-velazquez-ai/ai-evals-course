@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001054,
+  "input_tokens": 384,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto indica que la revisión VEN-DUP-2 fue establecida, pero no especifica adónde va.\",\"claims\":[{\"text\":\"El resumen de la revisión 2026.1 dice que se estableció la revisión VEN-DUP-2, pero no indica adónde va.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:7a7369641613:0015\"}]}]}",
+  "output_tokens": 134,
+  "parsed": {
+    "answer": "El contexto indica que la revisión VEN-DUP-2 fue establecida, pero no especifica adónde va.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:7a7369641613:0015"
+          }
+        ],
+        "text": "El resumen de la revisión 2026.1 dice que se estableció la revisión VEN-DUP-2, pero no indica adónde va."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "caa63b7645757b17345db7d66778322cf7a66703ba16ffab425bb435b5e49917",
+  "response_id": "resp_036d735c923c5fd6016b10920264e487d1921113202ba76666"
+}

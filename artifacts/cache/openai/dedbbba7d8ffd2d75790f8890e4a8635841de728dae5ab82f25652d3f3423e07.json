@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1816,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0005364,
+  "input_tokens": 1819,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"classifications\":[{\"statement\":\"MFA-042 means the registered authenticator clock is outside the accepted window.\",\"reason\":\"The context states this meaning explicitly.\",\"attributed\":1},{\"statement\":\"Time-based passcodes depend on the authenticator and identity service agreeing on the current time.\",\"reason\":\"The context explicitly explains that time-based passcodes depend on the authenticator and identity service agreeing on the current time.\",\"attributed\":1},{\"statement\":\"The code does not mean the user's password is wrong, and it normally does not require removing the method.\",\"reason\":\"The context explicitly says the code does not mean the user's password is wrong and normally does not require removing the method.\",\"attributed\":1},{\"statement\":\"For MFA-042, the user enables automatic date, time, and time zone on the registered device, confirms network time is available, and tries a newly generated code.\",\"reason\":\"The context gives these steps for MFA-042 verbatim.\",\"attributed\":1},{\"statement\":\"If drift continues after synchronization, the Service Desk records the device type and observed error, then routes the case for authenticator review.\",\"reason\":\"The context explicitly describes this procedure if drift continues after synchronization.\",\"attributed\":1}]}",
+  "output_tokens": 255,
+  "parsed": {
+    "classifications": [
+      {
+        "attributed": 1,
+        "reason": "The context states this meaning explicitly.",
+        "statement": "MFA-042 means the registered authenticator clock is outside the accepted window."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context explicitly explains that time-based passcodes depend on the authenticator and identity service agreeing on the current time.",
+        "statement": "Time-based passcodes depend on the authenticator and identity service agreeing on the current time."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context explicitly says the code does not mean the user's password is wrong and normally does not require removing the method.",
+        "statement": "The code does not mean the user's password is wrong, and it normally does not require removing the method."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context gives these steps for MFA-042 verbatim.",
+        "statement": "For MFA-042, the user enables automatic date, time, and time zone on the registered device, confirms network time is available, and tries a newly generated code."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context explicitly describes this procedure if drift continues after synchronization.",
+        "statement": "If drift continues after synchronization, the Service Desk records the device type and observed error, then routes the case for authenticator review."
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "dedbbba7d8ffd2d75790f8890e4a8635841de728dae5ab82f25652d3f3423e07",
+  "response_id": "resp_022db266c401c5d4016b10955f0f9487d19f4041fdc68cf885"
+}

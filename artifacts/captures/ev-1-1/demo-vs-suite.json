@@ -1,4 +1,36 @@
 {
+  "configurations": {
+    "v1": "ns-dense-top1-norouter",
+    "v2": "ns-capstone"
+  },
+  "demo_answers": {
+    "v1": {
+      "answer": "Al recibir una alerta roja de Facilities (FAC-RED), aléjate de la zona afectada, sigue las instrucciones de emergencia publicadas y reporta la situación mediante FAC-URGENT. No entres en la zona para recuperar pertenencias ni para diagnosticar equipos. La zona afectada se cierra y se notifica al responsable de guardia de Facilities.",
+      "citation_ids": [
+        "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010"
+      ],
+      "configuration": "ns-dense-top1-norouter",
+      "observed_status": "answered",
+      "question": "What do we do when the building gets a red facilities alert?",
+      "retrieved_context_ids": [
+        "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010"
+      ]
+    },
+    "v2": {
+      "answer": "FAC-RED means close the affected zone and notify the Facilities duty lead. The affected zone is the smallest area that can be closed safely while assessment begins. For the building event, call the FAC-URGENT hotline and provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location. If the hotline cannot be reached, use the published backup contact and keep the area controlled. Do not enter a dangerous area to assess equipment or collect belongings; follow posted emergency directions and contact public emergency services as appropriate if there is an immediate threat.",
+      "citation_ids": [
+        "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+        "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+      ],
+      "configuration": "ns-capstone",
+      "observed_status": "answered",
+      "question": "What do we do when the building gets a red facilities alert?",
+      "retrieved_context_ids": [
+        "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+        "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+      ]
+    }
+  },
   "demo_passed": {
     "v1": true,
     "v2": true
@@ -17,7 +49,7 @@
         },
         "exact_code_form_id": {
           "n": 6,
-          "pass_rate": 1.0
+          "pass_rate": 0.8333333333333334
         },
         "long_manual_synthesis": {
           "n": 5,
@@ -29,7 +61,7 @@
         },
         "revision_addendum_confuser": {
           "n": 6,
-          "pass_rate": 1.0
+          "pass_rate": 0.8333333333333334
         },
         "table_cell": {
           "n": 6,
@@ -44,15 +76,17 @@
           "pass_rate": 0.9
         }
       },
-      "failed": 13,
+      "failed": 15,
       "failure_reasons": {
-        "citation_outside_context": 1,
-        "citation_unknown": 1,
+        "citation_outside_context": 2,
+        "citation_shape_invalid": 2,
+        "citation_unknown": 2,
+        "coverage_missing": 10,
         "status_mismatch": 12
       },
       "n": 50,
-      "pass_rate": 0.74,
-      "passed": 37
+      "pass_rate": 0.7,
+      "passed": 35
     },
     "v2": {
       "by_slice": {
@@ -62,11 +96,11 @@
         },
         "ambiguous_underspecified": {
           "n": 5,
-          "pass_rate": 1.0
+          "pass_rate": 0.6
         },
         "exact_code_form_id": {
           "n": 6,
-          "pass_rate": 0.8333333333333334
+          "pass_rate": 1.0
         },
         "long_manual_synthesis": {
           "n": 5,
@@ -90,17 +124,17 @@
         },
         "vocabulary_mismatch": {
           "n": 10,
-          "pass_rate": 1.0
+          "pass_rate": 0.9
         }
       },
-      "failed": 1,
+      "failed": 3,
       "failure_reasons": {
-        "citation_outside_context": 1,
-        "citation_unknown": 1
+        "coverage_missing": 3,
+        "status_mismatch": 3
       },
       "n": 50,
-      "pass_rate": 0.98,
-      "passed": 49
+      "pass_rate": 0.94,
+      "passed": 47
     }
   }
 }

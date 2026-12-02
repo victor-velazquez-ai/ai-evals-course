@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.8e-05,
+  "input_tokens": 470,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"MFA-042 means the registered authenticator’s clock is outside the accepted time window.\",\"MFA-042 does not mean the user’s password is wrong.\",\"MFA-042 normally does not require removing the authentication method.\"]}",
+  "output_tokens": 62,
+  "parsed": {
+    "statements": [
+      "MFA-042 means the registered authenticator’s clock is outside the accepted time window.",
+      "MFA-042 does not mean the user’s password is wrong.",
+      "MFA-042 normally does not require removing the authentication method."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "fac13a9274e8b3a9967ba2b4ca8f2ae989d68c9d704e1ab903ff5cafa7368a72",
+  "response_id": "resp_0e8b5bfaed79b2fa016b1095612bb887d181204d718af167c0"
+}

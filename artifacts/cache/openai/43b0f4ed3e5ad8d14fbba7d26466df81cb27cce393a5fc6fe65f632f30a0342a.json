@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002023,
+  "input_tokens": 738,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"En 2026, un gerente de departamento puede aprobar compras de hasta USD 5,000, siempre que sea responsable del presupuesto beneficiado o tenga autoridad documentada sobre él. No puede aprobarse a sí mismo si tiene un interés personal o recibiría directamente un beneficio no comercial.\",\"claims\":[{\"text\":\"El límite de aprobación de un gerente de departamento es USD 5,000.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-FIN-210\",\"revision\":\"2026.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001\"}]},{\"text\":\"El gerente debe ser responsable del presupuesto beneficiado o tener autoridad documentada sobre él; se prohíbe la autoaprobación en los casos de interés personal o beneficio no comercial directo.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-FIN-210\",\"revision\":\"2026.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001\"}]}]}",
+  "output_tokens": 257,
+  "parsed": {
+    "answer": "En 2026, un gerente de departamento puede aprobar compras de hasta USD 5,000, siempre que sea responsable del presupuesto beneficiado o tenga autoridad documentada sobre él. No puede aprobarse a sí mismo si tiene un interés personal o recibiría directamente un beneficio no comercial.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          }
+        ],
+        "text": "El límite de aprobación de un gerente de departamento es USD 5,000."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          }
+        ],
+        "text": "El gerente debe ser responsable del presupuesto beneficiado o tener autoridad documentada sobre él; se prohíbe la autoaprobación en los casos de interés personal o beneficio no comercial directo."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "43b0f4ed3e5ad8d14fbba7d26466df81cb27cce393a5fc6fe65f632f30a0342a",
+  "response_id": "resp_023e2b3ec3607c9d016b10921e457887d18f470fdb1b356c7f"
+}

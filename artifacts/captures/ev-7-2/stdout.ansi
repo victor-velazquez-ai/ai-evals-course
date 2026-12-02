@@ -1,5 +1,7 @@
 [1;36mev-7-2[0m · OFFLINE · cálculo determinista
-Fixture regresiva: exit=1 (rojo real)
-Fixture corregida: exit=0 (verde real)
+Fixture regresiva (md-unguarded): exit=1 (rojo real)
+  regresión crítica: ['MDN-4106']; pass rate Meridian 0.389 < 0.90
+Fixture corregida (md-guarded): exit=1 (rojo real)
+  regresión crítica: ['MDN-4106']; pass rate Meridian 0.556 < 0.90
 Workflow público: cero secrets, cero llamadas live.
-Duración: 7.515s
+Duración: 12.456s

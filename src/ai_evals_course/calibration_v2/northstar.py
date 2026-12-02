@@ -15,11 +15,12 @@ import math
 from dataclasses import asdict, dataclass
 from typing import Any
 
-from ..config import DATA_ROOT
+from ..config import DATA_ROOT, OPENAI_MODEL
 from ..data import northstar_chunks, northstar_gold, read_json
 from ..openai_client import structured_response
 
 BUILD_LESSON_ID = "ev-cal-v2-build"
+MAX_GENERATION_ATTEMPTS = 3
 BUILD_CAP_USD = 0.15
 
 # Configuraciones con nombre estable; la descripción viaja en cada output.
@@ -248,21 +249,63 @@ def _chunk_view(chunk_id: str) -> dict[str, Any]:
     }
 
 
-def _generate(question: str, entries: list[ContextEntry], live: bool) -> dict[str, Any]:
+def _generate(
+    question: str,
+    entries: list[ContextEntry],
+    live: bool,
+    *,
+    lesson_id: str = BUILD_LESSON_ID,
+    lesson_cap_usd: float = BUILD_CAP_USD,
+) -> dict[str, Any]:
+    """Una respuesta del generador; como el capstone del curso 03, hasta 3 intentos.
+
+    Solo se reintenta una respuesta que no se puede parsear (JSON inválido o truncado
+    por el tope de salida). Cada intento es una llamada independiente (la repetición
+    entra en la clave de caché). Si los tres fallan, el output es el fallo real
+    `generation_failed`, sin respuesta. Las citas inválidas no se reintentan: quedan
+    en el output como fallo visible, igual que en la calibración v2.
+    """
     system, user = generation_messages(question, entries)
-    response = structured_response(
-        lesson_id=BUILD_LESSON_ID,
-        instructions=system,
-        user_input=user,
-        schema_name="course03_answer",
-        schema=ANSWER_SCHEMA,
-        max_output_tokens=1024,
-        lesson_cap_usd=BUILD_CAP_USD,
-        live=live,
-    )
+    rejected: list[dict[str, Any]] = []
+    response = None
+    for attempt in range(1, MAX_GENERATION_ATTEMPTS + 1):
+        try:
+            response = structured_response(
+                lesson_id=lesson_id,
+                instructions=system,
+                user_input=user,
+                schema_name="course03_answer",
+                schema=ANSWER_SCHEMA,
+                max_output_tokens=1024,
+                lesson_cap_usd=lesson_cap_usd,
+                live=live,
+                repetition=attempt,
+            )
+            break
+        except json.JSONDecodeError as exc:
+            rejected.append(
+                {"attempt": attempt, "error_type": "invalid_or_truncated_json", "error": exc.msg}
+            )
+    if response is None:
+        return {
+            "generator_called": True,
+            "status": "generation_failed",
+            "answer": "",
+            "claims": [],
+            "citation_report": {
+                "valid": False,
+                "errors": [f"{len(rejected)} intentos sin JSON válido"],
+            },
+            "model_id": OPENAI_MODEL,
+            "request_hash": None,
+            "cache_hit": None,
+            "cost_usd": None,
+            "attempts": len(rejected),
+            "rejected_attempts": rejected,
+        }
     payload = response.parsed
     report = validate_citations(payload.get("claims", []), entries)
-    return {
+    result = {
         "generator_called": True,
         "status": payload["status"],
         "answer": payload["answer"],
@@ -275,9 +318,21 @@ def _generate(question: str, entries: list[ContextEntry], live: bool) -> dict[st
         "input_tokens": response.input_tokens,
         "output_tokens": response.output_tokens,
     }
+    if rejected:
+        result["attempts"] = len(rejected) + 1
+        result["rejected_attempts"] = rejected
+    return result
 
 
-def run_northstar(query_id: str, configuration: str, *, live: bool) -> dict[str, Any]:
+def run_northstar(
+    query_id: str,
+    configuration: str,
+    *,
+    live: bool,
+    lesson_id: str = BUILD_LESSON_ID,
+    lesson_cap_usd: float = BUILD_CAP_USD,
+) -> dict[str, Any]:
+    """El lesson_id solo atribuye llamadas nuevas en el ledger; no entra en la caché."""
     gold = {item["query_id"]: item for item in northstar_gold()}[query_id]
     if configuration == "ns-capstone":
         ranking = _rankings("retrieval-capstone.json")[query_id]
@@ -311,7 +366,9 @@ def run_northstar(query_id: str, configuration: str, *, live: bool) -> dict[str,
         else:
             budget = max(200, sum(estimate_tokens(item.text) + 50 for item in passages[:1]))
         entries, discarded = build_context(passages, token_budget=budget)
-        output = _generate(gold["question"], entries, live)
+        output = _generate(
+            gold["question"], entries, live, lesson_id=lesson_id, lesson_cap_usd=lesson_cap_usd
+        )
     return {
         "output_id": f"{configuration}:{query_id}",
         "system": "northstar",

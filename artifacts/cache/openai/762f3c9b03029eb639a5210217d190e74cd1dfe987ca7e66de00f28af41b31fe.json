@@ -1,0 +1,79 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0004252,
+  "input_tokens": 492,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El manual indica que cada coordinador completa trimestralmente el simulacro TRN-OPS-9 y adjunta la exportación de evidencia a la revisión mensual de preparación. El simulacro evalúa únicamente la coordinación operativa; usa sitios ficticios o datos de ejercicio claramente marcados y excluye información de pacientes, mensajes reales de emergencia y tickets de servicio en vivo no aprobados. Cada trimestre incluye al menos tres condiciones vinculadas —un hallazgo de preparación, una interrupción entre equipos y una transferencia de turno o responsabilidad—, y el ciclo anual cubre los escenarios operativos especificados. El facilitador comunica los límites de la simulación, las rutas de contacto permitidas, la hora de inicio y la palabra de parada; los participantes usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y etiquetan cada mensaje como simulacro. El contexto no describe un proceso de incorporación inicial distinto de estos requisitos de capacitación.\",\"claims\":[{\"text\":\"Cada coordinador completa trimestralmente el simulacro TRN-OPS-9 y adjunta la exportación de evidencia a la revisión mensual de preparación.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"El simulacro evalúa únicamente la coordinación operativa y usa sitios ficticios o datos de ejercicio claramente marcados; nunca incluye información de pacientes, mensajes reales de emergencia ni tickets de servicio en vivo no aprobados.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"Cada trimestre incluye al menos tres condiciones vinculadas: un hallazgo de preparación, una interrupción entre equipos y una transferencia de turno o responsabilidad. El ciclo anual cubre activación por interrupción, clasificación OPS-S, falta de acuse de recibo del deber, escalamiento a Facilities, acceso de proveedores, escasez de suministros, fallo de la comprobación de restauración y cierre.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"El facilitador comunica los límites de la simulación, las rutas de contacto permitidas, la hora de inicio y la palabra de parada. Los participantes usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y etiquetan cada mensaje como simulacro.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"El contexto proporcionado no especifica un proceso de incorporación inicial distinto de los requisitos de capacitación y simulacro descritos.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]}]}",
+  "output_tokens": 752,
+  "parsed": {
+    "answer": "El manual indica que cada coordinador completa trimestralmente el simulacro TRN-OPS-9 y adjunta la exportación de evidencia a la revisión mensual de preparación. El simulacro evalúa únicamente la coordinación operativa; usa sitios ficticios o datos de ejercicio claramente marcados y excluye información de pacientes, mensajes reales de emergencia y tickets de servicio en vivo no aprobados. Cada trimestre incluye al menos tres condiciones vinculadas —un hallazgo de preparación, una interrupción entre equipos y una transferencia de turno o responsabilidad—, y el ciclo anual cubre los escenarios operativos especificados. El facilitador comunica los límites de la simulación, las rutas de contacto permitidas, la hora de inicio y la palabra de parada; los participantes usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y etiquetan cada mensaje como simulacro. El contexto no describe un proceso de incorporación inicial distinto de estos requisitos de capacitación.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "Cada coordinador completa trimestralmente el simulacro TRN-OPS-9 y adjunta la exportación de evidencia a la revisión mensual de preparación."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El simulacro evalúa únicamente la coordinación operativa y usa sitios ficticios o datos de ejercicio claramente marcados; nunca incluye información de pacientes, mensajes reales de emergencia ni tickets de servicio en vivo no aprobados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "Cada trimestre incluye al menos tres condiciones vinculadas: un hallazgo de preparación, una interrupción entre equipos y una transferencia de turno o responsabilidad. El ciclo anual cubre activación por interrupción, clasificación OPS-S, falta de acuse de recibo del deber, escalamiento a Facilities, acceso de proveedores, escasez de suministros, fallo de la comprobación de restauración y cierre."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El facilitador comunica los límites de la simulación, las rutas de contacto permitidas, la hora de inicio y la palabra de parada. Los participantes usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y etiquetan cada mensaje como simulacro."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El contexto proporcionado no especifica un proceso de incorporación inicial distinto de los requisitos de capacitación y simulacro descritos."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "762f3c9b03029eb639a5210217d190e74cd1dfe987ca7e66de00f28af41b31fe",
+  "response_id": "resp_069da15949311749016b1092300e1887d1a8a8e42708ce9407"
+}

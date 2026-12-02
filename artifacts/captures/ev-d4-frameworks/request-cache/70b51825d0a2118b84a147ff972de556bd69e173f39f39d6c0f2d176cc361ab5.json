@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1309,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000334825,
+  "input_tokens": 1312,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context provides general information about facilities alerts, including closing unsafe operational spaces and coordinating a response, but it does not specify the FAC-RED designation, hotline category, reporting details, or roles described in the answer. It only partially supports the answer, and the key procedural specifics cannot be derived from it.\",\"verdict\":0}",
+  "output_tokens": 80,
+  "parsed": {
+    "reason": "The context provides general information about facilities alerts, including closing unsafe operational spaces and coordinating a response, but it does not specify the FAC-RED designation, hotline category, reporting details, or roles described in the answer. It only partially supports the answer, and the key procedural specifics cannot be derived from it.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "70b51825d0a2118b84a147ff972de556bd69e173f39f39d6c0f2d176cc361ab5",
+  "response_id": "resp_0fe01ffae2f93054016b109553d02087d1ab05a8429bba32fe"
+}

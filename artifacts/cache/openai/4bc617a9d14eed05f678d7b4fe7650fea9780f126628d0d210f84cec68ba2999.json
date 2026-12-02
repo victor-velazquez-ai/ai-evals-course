@@ -1,0 +1,55 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002501,
+  "input_tokens": 436,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Comienza la solicitud de ausencia con el formulario NSH-FRM-330. El formulario seguro se envía a Leave Administration, no al calendario de tu equipo ni a la cola de Payroll. Tu gerente puede necesitar conocer el horario previsto, pero no los detalles confidenciales de respaldo. No adivines el código: Leave Administration te explicará cómo registrar la LOA y cualquier PTO disponible. Si una entrada ya es incorrecta, solicita una corrección e incluye la referencia del caso de licencia.\",\"claims\":[{\"text\":\"Para iniciar una solicitud de ausencia, usa NSH-FRM-330; el formulario seguro se envía a Leave Administration, no al calendario del equipo ni a la cola de Payroll.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:74c52806e176:0004\"}]},{\"text\":\"El gerente puede necesitar el horario previsto, pero no los detalles confidenciales de respaldo.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:74c52806e176:0004\"}]},{\"text\":\"No adivines el código; Leave Administration explicará cómo registrar la LOA y cualquier PTO disponible. Si una entrada ya es incorrecta, solicita una corrección e incluye la referencia del caso de licencia.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:74c52806e176:0004\"}]}]}",
+  "output_tokens": 413,
+  "parsed": {
+    "answer": "Comienza la solicitud de ausencia con el formulario NSH-FRM-330. El formulario seguro se envía a Leave Administration, no al calendario de tu equipo ni a la cola de Payroll. Tu gerente puede necesitar conocer el horario previsto, pero no los detalles confidenciales de respaldo. No adivines el código: Leave Administration te explicará cómo registrar la LOA y cualquier PTO disponible. Si una entrada ya es incorrecta, solicita una corrección e incluye la referencia del caso de licencia.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:74c52806e176:0004"
+          }
+        ],
+        "text": "Para iniciar una solicitud de ausencia, usa NSH-FRM-330; el formulario seguro se envía a Leave Administration, no al calendario del equipo ni a la cola de Payroll."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:74c52806e176:0004"
+          }
+        ],
+        "text": "El gerente puede necesitar el horario previsto, pero no los detalles confidenciales de respaldo."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:74c52806e176:0004"
+          }
+        ],
+        "text": "No adivines el código; Leave Administration explicará cómo registrar la LOA y cualquier PTO disponible. Si una entrada ya es incorrecta, solicita una corrección e incluye la referencia del caso de licencia."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "4bc617a9d14eed05f678d7b4fe7650fea9780f126628d0d210f84cec68ba2999",
+  "response_id": "resp_0848300563ed3a75016b1091f55dc487d19607ba724823c19e"
+}

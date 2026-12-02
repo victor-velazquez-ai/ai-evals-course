@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001975,
+  "input_tokens": 650,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"No. Las 48 horas eran el plazo de una política histórica y no deben ofrecerse como alternativa vigente. Para un evento de 2025, se evalúa la regla que estaba en vigor entonces; cualquier obligación nueva o continuada se rige por la política activa.\",\"claims\":[{\"text\":\"El plazo de 48 horas pertenecía a una política histórica y no debe presentarse como una alternativa vigente.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-COMP-310-2025\",\"revision\":\"2025.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002\"}]},{\"text\":\"Un evento de 2025 se evalúa según la regla vigente entonces, mientras que una obligación nueva o continuada se rige por la política activa.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-COMP-310-2025\",\"revision\":\"2025.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002\"}]}]}",
+  "output_tokens": 265,
+  "parsed": {
+    "answer": "No. Las 48 horas eran el plazo de una política histórica y no deben ofrecerse como alternativa vigente. Para un evento de 2025, se evalúa la regla que estaba en vigor entonces; cualquier obligación nueva o continuada se rige por la política activa.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310-2025",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2025.2",
+            "span_id": "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002"
+          }
+        ],
+        "text": "El plazo de 48 horas pertenecía a una política histórica y no debe presentarse como una alternativa vigente."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310-2025",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2025.2",
+            "span_id": "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002"
+          }
+        ],
+        "text": "Un evento de 2025 se evalúa según la regla vigente entonces, mientras que una obligación nueva o continuada se rige por la política activa."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "92d40697877567f3c590bfcaa8a62e7009e38425bd6cd00c0094ec875f86a2c4",
+  "response_id": "resp_09f6f4d613a58709016b10921a2c0c87d1ab050481f50c8c96"
+}

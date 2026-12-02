@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1780,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0004323,
+  "input_tokens": 1783,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context describes monthly review and improvement-action documentation, but it does not provide the opening checklist details, EHR downtime procedures, or final closeout checkpoints stated in the answer. The answer is not supported by the context.\",\"verdict\":0}",
+  "output_tokens": 63,
+  "parsed": {
+    "reason": "The context describes monthly review and improvement-action documentation, but it does not provide the opening checklist details, EHR downtime procedures, or final closeout checkpoints stated in the answer. The answer is not supported by the context.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7820bd88ad151fb2f3b17fe226a5b5a09569faf2186e889e2601044b54c8ba43",
+  "response_id": "resp_03a0ceafde98023c016b109575e92c87d1883743ee80428a2c"
+}

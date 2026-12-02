@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 8.01e-05,
+  "input_tokens": 581,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"question\":\"What does MFA-042 mean, and does it indicate a wrong password or require removing the authentication method?\",\"noncommittal\":0}",
+  "output_tokens": 44,
+  "parsed": {
+    "noncommittal": 0,
+    "question": "What does MFA-042 mean, and does it indicate a wrong password or require removing the authentication method?"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "657fad078d6ca2a3f3142cd76ea2d4386c1ac4fc078891e27cb535af758cb02d",
+  "response_id": "resp_088db75861d85cb5016b1095639b3887d1a3b55636bd1ace14"
+}

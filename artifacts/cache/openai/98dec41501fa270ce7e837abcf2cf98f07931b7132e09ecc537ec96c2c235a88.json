@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001297,
+  "input_tokens": 792,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Facilities Duty Lead\",\"claims\":[{\"text\":\"La cobertura primaria en la semana 3 corresponde a Facilities Duty Lead.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002\"}]}]}",
+  "output_tokens": 101,
+  "parsed": {
+    "answer": "Facilities Duty Lead",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002"
+          }
+        ],
+        "text": "La cobertura primaria en la semana 3 corresponde a Facilities Duty Lead."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "98dec41501fa270ce7e837abcf2cf98f07931b7132e09ecc537ec96c2c235a88",
+  "response_id": "resp_007411803942f759016b10920fa54c87d1bded016f5db63890"
+}

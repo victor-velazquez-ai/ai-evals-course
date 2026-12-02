@@ -220,7 +220,15 @@ class CaseTools:
         return {"error": "unknown_tool", "name": name}
 
 
-def run_case(case_id: str, configuration: str, *, live: bool) -> dict[str, Any]:
+def run_case(
+    case_id: str,
+    configuration: str,
+    *,
+    live: bool,
+    lesson_id: str = BUILD_LESSON_ID,
+    lesson_cap_usd: float = BUILD_CAP_USD,
+) -> dict[str, Any]:
+    """El lesson_id solo atribuye llamadas nuevas en el ledger; no entra en la caché."""
     if configuration not in CONFIGURATIONS:
         raise ValueError(f"Configuración desconocida: {configuration}")
     data = backend()
@@ -238,11 +246,11 @@ def run_case(case_id: str, configuration: str, *, live: bool) -> dict[str, Any]:
     final: dict[str, Any] | None = None
     for turn in range(1, MAX_TURNS + 1):
         response = tool_step_response(
-            lesson_id=BUILD_LESSON_ID,
+            lesson_id=lesson_id,
             instructions=instructions,
             input_items=items,
             tools=TOOLS,
-            lesson_cap_usd=BUILD_CAP_USD,
+            lesson_cap_usd=lesson_cap_usd,
             live=live,
         )
         calls.append(

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001653,
+  "input_tokens": 518,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Según esta revisión, el plazo era de 10 días hábiles desde la fecha efectiva de separación. El contexto no indica si ese plazo sigue siendo el vigente actualmente.\",\"claims\":[{\"text\":\"La revisión citada establece un plazo de 10 días hábiles desde la fecha efectiva de separación.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-220-2025\",\"revision\":\"2025.3\",\"page\":3,\"span_id\":\"northstar-health:NSH-IT-220-2025:2025.3:9b12a4be63a3:0006\"}]},{\"text\":\"El contexto no confirma si ese plazo sigue vigente actualmente.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-220-2025\",\"revision\":\"2025.3\",\"page\":3,\"span_id\":\"northstar-health:NSH-IT-220-2025:2025.3:9b12a4be63a3:0006\"}]}]}",
+  "output_tokens": 227,
+  "parsed": {
+    "answer": "Según esta revisión, el plazo era de 10 días hábiles desde la fecha efectiva de separación. El contexto no indica si ese plazo sigue siendo el vigente actualmente.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220-2025",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2025.3",
+            "span_id": "northstar-health:NSH-IT-220-2025:2025.3:9b12a4be63a3:0006"
+          }
+        ],
+        "text": "La revisión citada establece un plazo de 10 días hábiles desde la fecha efectiva de separación."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-220-2025",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2025.3",
+            "span_id": "northstar-health:NSH-IT-220-2025:2025.3:9b12a4be63a3:0006"
+          }
+        ],
+        "text": "El contexto no confirma si ese plazo sigue vigente actualmente."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ce59dee770c7e7d5620d5b467a5b76498c73ab469fdb9c5c16f2f1a741e28fff",
+  "response_id": "resp_0ee2a4bcf3451086016b10921424e887d18b16e5a2a8640608"
+}

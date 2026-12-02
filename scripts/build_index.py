@@ -29,9 +29,9 @@ TITLES = {
     "ev-5-3": "Pairwise balanceado",
     "ev-6-1": "RAGAS 0.4.4",
     "ev-6-2": "DeepEval 4.3.7 offline",
-    "ev-6-3": "Respuesta plausible, trayectoria fallida",
+    "ev-6-3": "Trayectoria del agente y prueba del oráculo",
     "ev-7-1": "Experimento portable en dos vendors",
-    "ev-7-2": "CI gate rojo y verde",
+    "ev-7-2": "CI gate con las dos fixtures",
 }
 
 
@@ -70,9 +70,13 @@ def main() -> None:
         "**Calibración v2 (vigente):** 38 outputs reales (Northstar con el generador del curso 03; Meridian con un agente `gpt-6-luna`), etiquetas del equipo autor con rúbrica, auditadas en una muestra 6/38. No son etiquetas humanas. La v1 (30 stubs de plantilla) quedó retirada en `data/calibration/_v1/`.",
         "",
         f"- Generación de outputs reales `ev-cal-v2-build`: US${cost_by_lesson.get('ev-cal-v2-build', 0.0):.10f}.",
+        f"- Outputs reales de las lecciones `ev-lesson-outputs` (los que faltaban para 50 preguntas x 2 configuraciones Northstar; congelados en `data/lessons/`): US${cost_by_lesson.get('ev-lesson-outputs', 0.0):.10f}.",
         f"- Llamadas del judge que no alimentan las capturas vigentes (siguen en el ledger, no se narran): {len(retired)} entradas, US${retired_cost:.10f}: el judge v1 sobre stubs y las llamadas pairwise v2 con tope de 256 tokens que se reemplazaron ({sum(c.get('status') == 'invalid_or_truncated_json' for c in retired)} truncada). El costo por lección de `ev-5-2`/`ev-5-3` abajo incluye esas entradas.",
         "",
+        "**Outputs de las lecciones:** desde el 2-dic (ronda de outputs reales), ev-1-1, ev-1-2, ev-2-x, ev-4-x, ev-6-x, ev-7-1 y ev-7-2 leen outputs reales congelados en `data/lessons/` (Northstar v1 = dense top-1 sin router, v2 = capstone del curso 03; Meridian baseline = agente sin política ni middleware, candidato = con ambos). La selección se fijó antes de generar (`data/lessons/FROZEN.md`). Ninguna lección usa ya los outputs de plantilla de la ronda 1.",
+        "",
     ]
+    ragas_capture_cost = read_json(CAPTURES / "ev-6-1" / "ragas-results.json")["cost_usd"]
     for lesson in LESSONS:
         run = read_json(CAPTURES / lesson / "run.json")
         command = (CAPTURES / lesson / "command.txt").read_text(encoding="utf-8").strip()
@@ -94,7 +98,12 @@ def main() -> None:
                 f"- Comando: `{command}`",
                 f"- Modo: `{run.get('capture_mode', 'legacy')}`; provider/modelo: `{provider}` / `{model}`",
                 f"- UTC: `{run['timestamp_utc']}`; duración: `{run['duration_seconds']:.3f}s`",
-                f"- Costo OpenAI observado de la lección: `US${cost_by_lesson.get(lesson, 0.0):.10f}`",
+                f"- Costo OpenAI observado de la lección: `US${cost_by_lesson.get(lesson, 0.0):.10f}`"
+                + (
+                    f" (esta captura, requests únicos: `US${ragas_capture_cost:.10f}`; el resto es la corrida de la ronda 1 sobre outputs de plantilla y no se narra)"
+                    if lesson == "ev-6-1"
+                    else ""
+                ),
                 f"- Versiones relevantes: `{', '.join(selected) or 'base offline'}`",
                 f"- Valores narrables: `{values}`",
                 f"- Captura: `artifacts/captures/{lesson}/` y espejo `video-studio/assets/ev-es/{lesson}/`",
@@ -114,7 +123,7 @@ def main() -> None:
             "- `ev-d2-deterministic`: 50 + 18 resultados y fallos localizados.",
             "- `ev-d3-judge`: labels, caché, calibración, bias y pairwise.",
             "- `ev-d4-frameworks`: RAGAS, DeepEval, ledger, caché y versiones.",
-            "- `ev-d5-vendors-ci`: export vendor, comandos de UI y CI rojo/verde.",
+            "- `ev-d5-vendors-ci`: export vendor, comandos de UI y CI gate con las dos fixtures.",
             "",
             f"Screenshots reales presentes: **{screenshot_count}**. Mientras sea cero, el paso externo exacto está en `.coord/lead-run.md`; no existe una UI imitada.",
             "",

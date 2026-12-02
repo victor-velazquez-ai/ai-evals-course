@@ -1,0 +1,47 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 2025,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000624925,
+  "input_tokens": 2028,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"classifications\":[{\"statement\":\"People Operations classifies each position as full-time, part-time, temporary, or per diem and as exempt or nonexempt under wage-and-hour requirements.\",\"reason\":\"The context does not describe position classifications or exempt/nonexempt status.\",\"attributed\":0},{\"statement\":\"Managers may not promise a classification change.\",\"reason\":\"The context says managers cannot enlarge the carryover cap, but it does not discuss promising or changing employment classifications.\",\"attributed\":0},{\"statement\":\"A change becomes effective only after People Operations issues written confirmation and updates the HR record.\",\"reason\":\"The context mentions written corrections and People Operations processes in other matters, but does not state this rule about classification changes or HR records.\",\"attributed\":0},{\"statement\":\"Full-time employees receive 18 paid-time-off days per calendar year.\",\"reason\":\"The context gives no annual PTO allowance for full-time employees; it only specifies that at most 5 unused PTO days carry over.\",\"attributed\":0},{\"statement\":\"PTO is credited and displayed through the timekeeping system according to the employee's eligibility date.\",\"reason\":\"The context mentions the timekeeping system and a 2025 opening balance, but does not state that PTO is credited according to eligibility date or displayed on that basis.\",\"attributed\":0},{\"statement\":\"Part-time and temporary employees should consult their written eligibility notice; the full-time allowance must not be assumed for another category.\",\"reason\":\"The context says it does not replace an eligibility notice and directs employees to policy, but it does not discuss part-time or temporary employees or a full-time allowance.\",\"attributed\":0}]}",
+  "output_tokens": 338,
+  "parsed": {
+    "classifications": [
+      {
+        "attributed": 0,
+        "reason": "The context does not describe position classifications or exempt/nonexempt status.",
+        "statement": "People Operations classifies each position as full-time, part-time, temporary, or per diem and as exempt or nonexempt under wage-and-hour requirements."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says managers cannot enlarge the carryover cap, but it does not discuss promising or changing employment classifications.",
+        "statement": "Managers may not promise a classification change."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions written corrections and People Operations processes in other matters, but does not state this rule about classification changes or HR records.",
+        "statement": "A change becomes effective only after People Operations issues written confirmation and updates the HR record."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context gives no annual PTO allowance for full-time employees; it only specifies that at most 5 unused PTO days carry over.",
+        "statement": "Full-time employees receive 18 paid-time-off days per calendar year."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions the timekeeping system and a 2025 opening balance, but does not state that PTO is credited according to eligibility date or displayed on that basis.",
+        "statement": "PTO is credited and displayed through the timekeeping system according to the employee's eligibility date."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says it does not replace an eligibility notice and directs employees to policy, but it does not discuss part-time or temporary employees or a full-time allowance.",
+        "statement": "Part-time and temporary employees should consult their written eligibility notice; the full-time allowance must not be assumed for another category."
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "739fb88254e031b5ac8d9b2e9ce9ed9822e42a2c03f09e80d029ec1f220df0db",
+  "response_id": "resp_0f7e2de87dee3751016b10954c84f087d1aa31cea2a6a5f2d8"
+}

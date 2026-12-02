@@ -1,0 +1,50 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002307,
+  "input_tokens": 832,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto no especifica cuánto tiempo debe estar caída la aplicación de registros antes de abrir el kit. Indica que los roles autorizados lo abren según la regla de activación o por instrucción anticipada documentada del Site Lead.\",\"claims\":[{\"text\":\"El contexto no especifica un plazo de caída de la aplicación antes de abrir el kit.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000\"},{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":21,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040\"}]},{\"text\":\"Los roles autorizados abren el kit según la regla de activación o por instrucción anticipada documentada del Site Lead.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":21,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040\"}]}]}",
+  "output_tokens": 295,
+  "parsed": {
+    "answer": "El contexto no especifica cuánto tiempo debe estar caída la aplicación de registros antes de abrir el kit. Indica que los roles autorizados lo abren según la regla de activación o por instrucción anticipada documentada del Site Lead.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000"
+          },
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 21,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040"
+          }
+        ],
+        "text": "El contexto no especifica un plazo de caída de la aplicación antes de abrir el kit."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 21,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040"
+          }
+        ],
+        "text": "Los roles autorizados abren el kit según la regla de activación o por instrucción anticipada documentada del Site Lead."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "65eb163748f853fb6d3a8567211e9da4e8c20f63dc51b3d68d56b684646eb2b0",
+  "response_id": "resp_00ac7c3905486533016b1091d9443487d1803bd07c8f3b7634"
+}

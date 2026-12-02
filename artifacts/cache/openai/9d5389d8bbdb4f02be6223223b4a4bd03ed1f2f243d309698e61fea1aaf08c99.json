@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001027,
+  "input_tokens": 392,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"The context identifies TRN-PHISH-2 as remediation, but does not specify what gets assigned after it.\",\"claims\":[{\"text\":\"The summary says TRN-PHISH-2 is remediation; it does not identify a subsequent assignment.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-TRN-110\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-TRN-110:2026.1:904b73fe3729:0015\"}]}]}",
+  "output_tokens": 127,
+  "parsed": {
+    "answer": "The context identifies TRN-PHISH-2 as remediation, but does not specify what gets assigned after it.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:904b73fe3729:0015"
+          }
+        ],
+        "text": "The summary says TRN-PHISH-2 is remediation; it does not identify a subsequent assignment."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "9d5389d8bbdb4f02be6223223b4a4bd03ed1f2f243d309698e61fea1aaf08c99",
+  "response_id": "resp_0c1f35638decef2e016b109205136887d1bfebf116cd5936cd"
+}

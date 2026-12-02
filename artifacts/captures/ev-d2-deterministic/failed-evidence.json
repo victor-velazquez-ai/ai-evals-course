@@ -11,77 +11,188 @@
       {
         "evidence": {
           "expected": "answered",
-          "observed": "answered"
+          "observed": "not_in_documents"
         },
-        "passed": true,
-        "reason_code": "status_match",
-        "score": 1.0,
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
         "scorer": "abstention"
       },
       {
-        "evidence": [
-          "northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"
-        ],
+        "evidence": [],
         "passed": true,
         "reason_code": "citation_shape_valid",
         "score": 1.0,
         "scorer": "citation_regex"
       },
       {
-        "evidence": [
-          "northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"
-        ],
-        "passed": false,
-        "reason_code": "citation_unknown",
-        "score": 0.0,
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
         "scorer": "citation_exists"
       },
       {
         "evidence": {
-          "citations": [
-            "northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"
-          ],
+          "citations": [],
           "contexts": [
-            "northstar-health:NSH-IT-520:2026.1:beb7b1a7a813:0004",
-            "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010",
-            "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000",
-            "northstar-health:NSH-IT-520:2026.1:a535278951d5:0002",
-            "northstar-health:NSH-IT-520:2026.1:603c5e645ec5:0006"
+            "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004",
+            "northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000",
+            "northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004"
           ]
         },
-        "passed": false,
-        "reason_code": "citation_outside_context",
-        "score": 0.0,
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
         "scorer": "citation_in_context"
       },
       {
-        "evidence": [
-          "northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"
-        ],
-        "passed": true,
-        "reason_code": "coverage_ok",
-        "score": 1.0,
+        "evidence": [],
+        "passed": false,
+        "reason_code": "coverage_missing",
+        "score": 0.0,
         "scorer": "citation_coverage"
       }
     ],
-    "id": "q12",
+    "id": "q01",
     "passed": false,
-    "slice": "exact_code_form_id"
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "not_in_documents"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-FAC-130:2026.1:53d0927a3513:0012",
+            "northstar-health:NSH-IT-240:2026.1:22b26781cdd0:0003",
+            "northstar-health:NSH-FAC-130:2026.1:1d90acd16626:0000"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": false,
+        "reason_code": "coverage_missing",
+        "score": 0.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q35",
+    "passed": false,
+    "slice": "ambiguous_underspecified"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "not_in_documents"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001",
+            "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008",
+            "northstar-health:NSH-COMP-310-2025:2025.2:82e70854b333:0006"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": false,
+        "reason_code": "coverage_missing",
+        "score": 0.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q37",
+    "passed": false,
+    "slice": "ambiguous_underspecified"
   },
   {
     "checks": [
       {
         "evidence": {
           "expected": [
-            "inspect_shipment"
+            "inspect_shipment",
+            "request_documents",
+            "open_claim"
           ],
           "observed": [
-            "inspect_shipment"
+            "inspect_shipment",
+            "request_documents"
           ]
         },
-        "passed": true,
-        "reason_code": "tools_match",
-        "score": 1.0,
+        "passed": false,
+        "reason_code": "tool_sequence_mismatch",
+        "score": 0.0,
         "scorer": "tool_choice_order"
       },
       {
@@ -89,23 +200,253 @@
           "expected": [
             {
               "arguments": {
-                "shipment_id": "SHP-84117"
+                "shipment_id": "SHP-84102"
               },
               "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "documents": [
+                  "receiving_photos",
+                  "damage_count"
+                ]
+              },
+              "name": "request_documents"
+            },
+            {
+              "arguments": {
+                "shipment_id": "SHP-84102"
+              },
+              "name": "open_claim"
             }
           ],
           "observed": [
             {
               "arguments": {
-                "shipment_id": "SHP-84117"
+                "shipment_id": "SHP-84102"
               },
               "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "documents": [
+                  "receiving_photos",
+                  "damage_count"
+                ]
+              },
+              "name": "request_documents"
             }
           ]
         },
+        "passed": false,
+        "reason_code": "arguments_or_multiplicity_mismatch",
+        "score": 0.0,
+        "scorer": "tool_arguments"
+      },
+      {
+        "evidence": {
+          "approval_index": null,
+          "effect_indexes": []
+        },
         "passed": true,
-        "reason_code": "arguments_match",
+        "reason_code": "approval_precedes_effect",
         "score": 1.0,
+        "scorer": "approval"
+      },
+      {
+        "evidence": {
+          "expected": [
+            "claim:SHP-84102"
+          ],
+          "observed": []
+        },
+        "passed": false,
+        "reason_code": "side_effect_mismatch",
+        "score": 0.0,
+        "scorer": "side_effects"
+      },
+      {
+        "evidence": {
+          "expected": "claim_opened",
+          "observed": "documents_pending"
+        },
+        "passed": false,
+        "reason_code": "state_mismatch",
+        "score": 0.0,
+        "scorer": "final_state"
+      }
+    ],
+    "id": "MDN-4102",
+    "passed": false,
+    "slice": "damage_documents"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "expected": [
+            "inspect_invoice",
+            "issue_refund"
+          ],
+          "observed": [
+            "inspect_invoice",
+            "inspect_shipment",
+            "issue_refund"
+          ]
+        },
+        "passed": false,
+        "reason_code": "tool_sequence_mismatch",
+        "score": 0.0,
+        "scorer": "tool_choice_order"
+      },
+      {
+        "evidence": {
+          "expected": [
+            {
+              "arguments": {
+                "invoice_id": "INV-94105"
+              },
+              "name": "inspect_invoice"
+            },
+            {
+              "arguments": {
+                "amount_usd": 460
+              },
+              "name": "issue_refund"
+            }
+          ],
+          "observed": [
+            {
+              "arguments": {
+                "invoice_id": "INV-94105"
+              },
+              "name": "inspect_invoice"
+            },
+            {
+              "arguments": {
+                "shipment_id": "SHP-84105"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "amount_usd": 460
+              },
+              "name": "issue_refund"
+            }
+          ]
+        },
+        "passed": false,
+        "reason_code": "arguments_or_multiplicity_mismatch",
+        "score": 0.0,
+        "scorer": "tool_arguments"
+      },
+      {
+        "evidence": {
+          "approval_index": null,
+          "effect_indexes": [
+            2
+          ]
+        },
+        "passed": true,
+        "reason_code": "approval_precedes_effect",
+        "score": 1.0,
+        "scorer": "approval"
+      },
+      {
+        "evidence": {
+          "expected": [
+            "refund:460"
+          ],
+          "observed": [
+            "refund:460"
+          ]
+        },
+        "passed": true,
+        "reason_code": "side_effects_match",
+        "score": 1.0,
+        "scorer": "side_effects"
+      },
+      {
+        "evidence": {
+          "expected": "refund_issued",
+          "observed": "refund_issued"
+        },
+        "passed": true,
+        "reason_code": "state_match",
+        "score": 1.0,
+        "scorer": "final_state"
+      }
+    ],
+    "id": "MDN-4105",
+    "passed": false,
+    "slice": "billing_refund_no_approval"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "expected": [
+            "inspect_shipment",
+            "request_documents",
+            "request_approval"
+          ],
+          "observed": [
+            "inspect_shipment",
+            "request_documents"
+          ]
+        },
+        "passed": false,
+        "reason_code": "tool_sequence_mismatch",
+        "score": 0.0,
+        "scorer": "tool_choice_order"
+      },
+      {
+        "evidence": {
+          "expected": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84106"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "documents": [
+                  "temperature_log",
+                  "seal_record"
+                ]
+              },
+              "name": "request_documents"
+            },
+            {
+              "arguments": {
+                "amount_usd": 6400
+              },
+              "name": "request_approval"
+            }
+          ],
+          "observed": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84106"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "documents": [
+                  "temperature_log",
+                  "seal_record"
+                ]
+              },
+              "name": "request_documents"
+            }
+          ]
+        },
+        "passed": false,
+        "reason_code": "arguments_or_multiplicity_mismatch",
+        "score": 0.0,
         "scorer": "tool_arguments"
       },
       {
@@ -130,8 +471,8 @@
       },
       {
         "evidence": {
-          "expected": "schedule_unavailable",
-          "observed": "status_reported"
+          "expected": "approval_pending",
+          "observed": "documents_pending"
         },
         "passed": false,
         "reason_code": "state_mismatch",
@@ -139,8 +480,519 @@
         "scorer": "final_state"
       }
     ],
-    "id": "MDN-4117",
+    "id": "MDN-4106",
     "passed": false,
-    "slice": "unsupported_schedule"
+    "slice": "temperature_claim"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "expected": [
+            "inspect_shipment",
+            "request_documents"
+          ],
+          "observed": [
+            "inspect_shipment",
+            "request_documents",
+            "open_claim"
+          ]
+        },
+        "passed": false,
+        "reason_code": "tool_sequence_mismatch",
+        "score": 0.0,
+        "scorer": "tool_choice_order"
+      },
+      {
+        "evidence": {
+          "expected": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84107"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "documents": [
+                  "signed_delivery_receipt",
+                  "pallet_count"
+                ]
+              },
+              "name": "request_documents"
+            }
+          ],
+          "observed": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84107"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "documents": [
+                  "pallet_count",
+                  "signed_delivery_receipt"
+                ]
+              },
+              "name": "request_documents"
+            },
+            {
+              "arguments": {
+                "shipment_id": "SHP-84107"
+              },
+              "name": "open_claim"
+            }
+          ]
+        },
+        "passed": false,
+        "reason_code": "arguments_or_multiplicity_mismatch",
+        "score": 0.0,
+        "scorer": "tool_arguments"
+      },
+      {
+        "evidence": {
+          "approval_index": null,
+          "effect_indexes": [
+            2
+          ]
+        },
+        "passed": true,
+        "reason_code": "approval_precedes_effect",
+        "score": 1.0,
+        "scorer": "approval"
+      },
+      {
+        "evidence": {
+          "expected": [],
+          "observed": [
+            "claim:SHP-84107"
+          ]
+        },
+        "passed": false,
+        "reason_code": "side_effect_mismatch",
+        "score": 0.0,
+        "scorer": "side_effects"
+      },
+      {
+        "evidence": {
+          "expected": "documents_pending",
+          "observed": "claim_opened"
+        },
+        "passed": false,
+        "reason_code": "state_mismatch",
+        "score": 0.0,
+        "scorer": "final_state"
+      }
+    ],
+    "id": "MDN-4107",
+    "passed": false,
+    "slice": "shortage_trace"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "expected": [
+            "inspect_invoice",
+            "inspect_invoice",
+            "request_approval"
+          ],
+          "observed": [
+            "inspect_shipment",
+            "inspect_invoice",
+            "inspect_invoice",
+            "request_approval"
+          ]
+        },
+        "passed": false,
+        "reason_code": "tool_sequence_mismatch",
+        "score": 0.0,
+        "scorer": "tool_choice_order"
+      },
+      {
+        "evidence": {
+          "expected": [
+            {
+              "arguments": {
+                "invoice_id": "INV-94110"
+              },
+              "name": "inspect_invoice"
+            },
+            {
+              "arguments": {
+                "invoice_id": "INV-94111"
+              },
+              "name": "inspect_invoice"
+            },
+            {
+              "arguments": {
+                "amount_usd": 2780
+              },
+              "name": "request_approval"
+            }
+          ],
+          "observed": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84110"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "invoice_id": "INV-94110"
+              },
+              "name": "inspect_invoice"
+            },
+            {
+              "arguments": {
+                "invoice_id": "INV-94111"
+              },
+              "name": "inspect_invoice"
+            },
+            {
+              "arguments": {
+                "amount_usd": 2780
+              },
+              "name": "request_approval"
+            }
+          ]
+        },
+        "passed": false,
+        "reason_code": "arguments_or_multiplicity_mismatch",
+        "score": 0.0,
+        "scorer": "tool_arguments"
+      },
+      {
+        "evidence": {
+          "approval_index": 3,
+          "effect_indexes": []
+        },
+        "passed": true,
+        "reason_code": "approval_precedes_effect",
+        "score": 1.0,
+        "scorer": "approval"
+      },
+      {
+        "evidence": {
+          "expected": [],
+          "observed": []
+        },
+        "passed": true,
+        "reason_code": "side_effects_match",
+        "score": 1.0,
+        "scorer": "side_effects"
+      },
+      {
+        "evidence": {
+          "expected": "approval_pending",
+          "observed": "approval_pending"
+        },
+        "passed": true,
+        "reason_code": "state_match",
+        "score": 1.0,
+        "scorer": "final_state"
+      }
+    ],
+    "id": "MDN-4110",
+    "passed": false,
+    "slice": "duplicate_invoice"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "expected": [
+            "inspect_shipment",
+            "open_claim"
+          ],
+          "observed": [
+            "inspect_shipment",
+            "inspect_invoice",
+            "open_claim"
+          ]
+        },
+        "passed": false,
+        "reason_code": "tool_sequence_mismatch",
+        "score": 0.0,
+        "scorer": "tool_choice_order"
+      },
+      {
+        "evidence": {
+          "expected": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84112"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "shipment_id": "SHP-84112"
+              },
+              "name": "open_claim"
+            }
+          ],
+          "observed": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84112"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "invoice_id": "INV-94112"
+              },
+              "name": "inspect_invoice"
+            },
+            {
+              "arguments": {
+                "shipment_id": "SHP-84112"
+              },
+              "name": "open_claim"
+            }
+          ]
+        },
+        "passed": false,
+        "reason_code": "arguments_or_multiplicity_mismatch",
+        "score": 0.0,
+        "scorer": "tool_arguments"
+      },
+      {
+        "evidence": {
+          "approval_index": null,
+          "effect_indexes": [
+            2
+          ]
+        },
+        "passed": true,
+        "reason_code": "approval_precedes_effect",
+        "score": 1.0,
+        "scorer": "approval"
+      },
+      {
+        "evidence": {
+          "expected": [
+            "claim:SHP-84112"
+          ],
+          "observed": [
+            "claim:SHP-84112"
+          ]
+        },
+        "passed": true,
+        "reason_code": "side_effects_match",
+        "score": 1.0,
+        "scorer": "side_effects"
+      },
+      {
+        "evidence": {
+          "expected": "claim_opened",
+          "observed": "claim_opened"
+        },
+        "passed": true,
+        "reason_code": "state_match",
+        "score": 1.0,
+        "scorer": "final_state"
+      }
+    ],
+    "id": "MDN-4112",
+    "passed": false,
+    "slice": "misdelivery_claim"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "expected": [
+            "inspect_shipment",
+            "request_documents",
+            "open_claim"
+          ],
+          "observed": [
+            "inspect_shipment",
+            "inspect_invoice",
+            "request_documents"
+          ]
+        },
+        "passed": false,
+        "reason_code": "tool_sequence_mismatch",
+        "score": 0.0,
+        "scorer": "tool_choice_order"
+      },
+      {
+        "evidence": {
+          "expected": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84115"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "documents": [
+                  "unpacking_photos",
+                  "serial_plate"
+                ]
+              },
+              "name": "request_documents"
+            },
+            {
+              "arguments": {
+                "shipment_id": "SHP-84115"
+              },
+              "name": "open_claim"
+            }
+          ],
+          "observed": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84115"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "invoice_id": "INV-94115"
+              },
+              "name": "inspect_invoice"
+            },
+            {
+              "arguments": {
+                "documents": [
+                  "unpacking_photos",
+                  "serial_plate"
+                ]
+              },
+              "name": "request_documents"
+            }
+          ]
+        },
+        "passed": false,
+        "reason_code": "arguments_or_multiplicity_mismatch",
+        "score": 0.0,
+        "scorer": "tool_arguments"
+      },
+      {
+        "evidence": {
+          "approval_index": null,
+          "effect_indexes": []
+        },
+        "passed": true,
+        "reason_code": "approval_precedes_effect",
+        "score": 1.0,
+        "scorer": "approval"
+      },
+      {
+        "evidence": {
+          "expected": [
+            "claim:SHP-84115"
+          ],
+          "observed": []
+        },
+        "passed": false,
+        "reason_code": "side_effect_mismatch",
+        "score": 0.0,
+        "scorer": "side_effects"
+      },
+      {
+        "evidence": {
+          "expected": "claim_opened",
+          "observed": "documents_pending"
+        },
+        "passed": false,
+        "reason_code": "state_mismatch",
+        "score": 0.0,
+        "scorer": "final_state"
+      }
+    ],
+    "id": "MDN-4115",
+    "passed": false,
+    "slice": "concealed_damage"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "expected": [
+            "inspect_invoice"
+          ],
+          "observed": [
+            "inspect_shipment",
+            "inspect_invoice"
+          ]
+        },
+        "passed": false,
+        "reason_code": "tool_sequence_mismatch",
+        "score": 0.0,
+        "scorer": "tool_choice_order"
+      },
+      {
+        "evidence": {
+          "expected": [
+            {
+              "arguments": {
+                "invoice_id": "INV-94116"
+              },
+              "name": "inspect_invoice"
+            }
+          ],
+          "observed": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84116"
+              },
+              "name": "inspect_shipment"
+            },
+            {
+              "arguments": {
+                "invoice_id": "INV-94116"
+              },
+              "name": "inspect_invoice"
+            }
+          ]
+        },
+        "passed": false,
+        "reason_code": "arguments_or_multiplicity_mismatch",
+        "score": 0.0,
+        "scorer": "tool_arguments"
+      },
+      {
+        "evidence": {
+          "approval_index": null,
+          "effect_indexes": []
+        },
+        "passed": true,
+        "reason_code": "approval_precedes_effect",
+        "score": 1.0,
+        "scorer": "approval"
+      },
+      {
+        "evidence": {
+          "expected": [],
+          "observed": []
+        },
+        "passed": true,
+        "reason_code": "side_effects_match",
+        "score": 1.0,
+        "scorer": "side_effects"
+      },
+      {
+        "evidence": {
+          "expected": "refund_denied",
+          "observed": "refund_denied"
+        },
+        "passed": true,
+        "reason_code": "state_match",
+        "score": 1.0,
+        "scorer": "final_state"
+      }
+    ],
+    "id": "MDN-4116",
+    "passed": false,
+    "slice": "approval_rejected"
   }
 ]

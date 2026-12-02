@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1376,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003474,
+  "input_tokens": 1379,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context discusses leave-of-absence and PTO procedures, including a leave request form, but it does not mention a laptop offboarding checklist or where to find it. The answer's details about IT-OFF-5 and worker access and equipment closeout are unsupported by the context.\",\"verdict\":0}",
+  "output_tokens": 75,
+  "parsed": {
+    "reason": "The context discusses leave-of-absence and PTO procedures, including a leave request form, but it does not mention a laptop offboarding checklist or where to find it. The answer's details about IT-OFF-5 and worker access and equipment closeout are unsupported by the context.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "8e1be289d92428a8d373389a3b4a0b03be3f6ff4386f41f660e05cddc6e3a4f8",
+  "response_id": "resp_095eab2ef81965ee016b1095874ae487d1a5415cb5ed7090f8"
+}

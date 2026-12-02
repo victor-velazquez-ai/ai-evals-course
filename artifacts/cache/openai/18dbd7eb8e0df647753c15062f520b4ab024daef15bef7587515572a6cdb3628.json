@@ -1,0 +1,87 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1485,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000622925,
+  "input_tokens": 1488,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[{\"statement\":\"La información autorizada describe el cierre final.\",\"reason\":\"El contexto describe el fin operativo y los pasos para completar y almacenar el registro final.\",\"verdict\":1},{\"statement\":\"La información autorizada no especifica los checkpoints de apertura.\",\"reason\":\"El contexto menciona una revisión mensual de listas de apertura, pero no detalla checkpoints específicos de apertura.\",\"verdict\":1},{\"statement\":\"La información autorizada no especifica los checkpoints de downtime del EHR.\",\"reason\":\"El contexto no menciona el downtime del EHR ni checkpoints relacionados.\",\"verdict\":1},{\"statement\":\"El Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración.\",\"reason\":\"El contexto afirma explícitamente que el Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración.\",\"verdict\":1},{\"statement\":\"El coordinador registra la referencia final de IT.\",\"reason\":\"El contexto indica que el coordinador ingresa la referencia final de IT.\",\"verdict\":1},{\"statement\":\"El coordinador registra los resultados de verificación por función.\",\"reason\":\"El contexto indica que el coordinador ingresa los resultados de verificación por función.\",\"verdict\":1},{\"statement\":\"El coordinador registra la disposición de materiales temporales.\",\"reason\":\"El contexto indica que el coordinador ingresa la disposición de materiales temporales.\",\"verdict\":1},{\"statement\":\"El coordinador registra el estado del kit.\",\"reason\":\"El contexto indica que el coordinador ingresa el estado del kit.\",\"verdict\":1},{\"statement\":\"El coordinador registra las acciones de suministros pendientes.\",\"reason\":\"El contexto indica que el coordinador ingresa las acciones de suministros restantes.\",\"verdict\":1},{\"statement\":\"El coordinador registra los problemas de instalaciones o personal sin resolver.\",\"reason\":\"El contexto indica que el coordinador ingresa los problemas de instalaciones o personal sin resolver.\",\"verdict\":1},{\"statement\":\"Cada asunto abierto debe tener un responsable y una fecha límite.\",\"reason\":\"El contexto establece que la entrada final nombra al responsable y la fecha límite de cada asunto abierto.\",\"verdict\":1},{\"statement\":\"El registro completo se guarda en el repositorio interno aprobado.\",\"reason\":\"El contexto instruye guardar el registro de operaciones completado en el repositorio interno aprobado.\",\"verdict\":1},{\"statement\":\"El registro completo no incluye diagnósticos de IT ni registros controlados por otra función.\",\"reason\":\"El contexto indica que no se adjunten diagnósticos de IT ni registros controlados por otra función.\",\"verdict\":1},{\"statement\":\"Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310.\",\"reason\":\"El contexto afirma que un asunto de Compliance se presenta por separado bajo NSH-COMP-310.\",\"verdict\":1}]}",
+  "output_tokens": 577,
+  "parsed": {
+    "statements": [
+      {
+        "reason": "El contexto describe el fin operativo y los pasos para completar y almacenar el registro final.",
+        "statement": "La información autorizada describe el cierre final.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto menciona una revisión mensual de listas de apertura, pero no detalla checkpoints específicos de apertura.",
+        "statement": "La información autorizada no especifica los checkpoints de apertura.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto no menciona el downtime del EHR ni checkpoints relacionados.",
+        "statement": "La información autorizada no especifica los checkpoints de downtime del EHR.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto afirma explícitamente que el Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración.",
+        "statement": "El Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto indica que el coordinador ingresa la referencia final de IT.",
+        "statement": "El coordinador registra la referencia final de IT.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto indica que el coordinador ingresa los resultados de verificación por función.",
+        "statement": "El coordinador registra los resultados de verificación por función.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto indica que el coordinador ingresa la disposición de materiales temporales.",
+        "statement": "El coordinador registra la disposición de materiales temporales.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto indica que el coordinador ingresa el estado del kit.",
+        "statement": "El coordinador registra el estado del kit.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto indica que el coordinador ingresa las acciones de suministros restantes.",
+        "statement": "El coordinador registra las acciones de suministros pendientes.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto indica que el coordinador ingresa los problemas de instalaciones o personal sin resolver.",
+        "statement": "El coordinador registra los problemas de instalaciones o personal sin resolver.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto establece que la entrada final nombra al responsable y la fecha límite de cada asunto abierto.",
+        "statement": "Cada asunto abierto debe tener un responsable y una fecha límite.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto instruye guardar el registro de operaciones completado en el repositorio interno aprobado.",
+        "statement": "El registro completo se guarda en el repositorio interno aprobado.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto indica que no se adjunten diagnósticos de IT ni registros controlados por otra función.",
+        "statement": "El registro completo no incluye diagnósticos de IT ni registros controlados por otra función.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto afirma que un asunto de Compliance se presenta por separado bajo NSH-COMP-310.",
+        "statement": "Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310.",
+        "verdict": 1
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "18dbd7eb8e0df647753c15062f520b4ab024daef15bef7587515572a6cdb3628",
+  "response_id": "resp_0d26477f643fc010016b1095821c6c87d1a6bfa84da4021d84"
+}

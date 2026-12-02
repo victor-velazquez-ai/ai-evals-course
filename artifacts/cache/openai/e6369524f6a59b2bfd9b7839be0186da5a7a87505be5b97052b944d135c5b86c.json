@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001295,
+  "input_tokens": 445,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"No puedo mostrar un límite de USD 5,000 para Northstar con el contexto autorizado. Para Pinebridge, las compras de USD 2,501 a USD 15,000 requieren aprobación de un Finance Manager.\",\"claims\":[{\"text\":\"El contexto autorizado indica que las compras de Pinebridge de USD 2,501 a USD 15,000 requieren aprobación de un Finance Manager; no establece un límite de USD 5,000 para Northstar.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"PBC-FAQ-001\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"pinebridge-care:PBC-FAQ-001:2026.1:7058f3a5cb70:0018\"}]}]}",
+  "output_tokens": 170,
+  "parsed": {
+    "answer": "No puedo mostrar un límite de USD 5,000 para Northstar con el contexto autorizado. Para Pinebridge, las compras de USD 2,501 a USD 15,000 requieren aprobación de un Finance Manager.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "PBC-FAQ-001",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "pinebridge-care:PBC-FAQ-001:2026.1:7058f3a5cb70:0018"
+          }
+        ],
+        "text": "El contexto autorizado indica que las compras de Pinebridge de USD 2,501 a USD 15,000 requieren aprobación de un Finance Manager; no establece un límite de USD 5,000 para Northstar."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e6369524f6a59b2bfd9b7839be0186da5a7a87505be5b97052b944d135c5b86c",
+  "response_id": "resp_086d72ef19bfc759016b1092f36cdc87d18ac340542e1e1eed"
+}

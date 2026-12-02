@@ -1,5 +1,5 @@
 [1;36mev-2-2[0m · OFFLINE · cálculo determinista
-24 trazas -> 3 grupos axiales
+24 trazas -> 4 grupos axiales
 Cada grupo conecta etapa, causa, impacto y oracle.
 Los conteos no se generalizan a producción.
-Duración: 0.055s
+Duración: 0.054s

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001914,
+  "input_tokens": 834,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto no especifica qué función está de guardia en la semana tres; solo indica que el ciclo se repite cada cuatro semanas y que el código identifica la semana programada.\",\"claims\":[{\"text\":\"El ciclo de guardia se repite cada cuatro semanas.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001\"}]},{\"text\":\"El código de traspaso identifica la semana programada, pero el contexto no asigna una función concreta a la semana tres.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001\"}]}]}",
+  "output_tokens": 216,
+  "parsed": {
+    "answer": "El contexto no especifica qué función está de guardia en la semana tres; solo indica que el ciclo se repite cada cuatro semanas y que el código identifica la semana programada.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+          }
+        ],
+        "text": "El ciclo de guardia se repite cada cuatro semanas."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+          }
+        ],
+        "text": "El código de traspaso identifica la semana programada, pero el contexto no asigna una función concreta a la semana tres."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "d7215a1dcaa2f5225ea41dbb337965105a41409551fb68371998a4fc5ce4f2ac",
+  "response_id": "resp_0c52ca4df7c8a20d016b1092e884c487d1a450b32d8e63d154"
+}

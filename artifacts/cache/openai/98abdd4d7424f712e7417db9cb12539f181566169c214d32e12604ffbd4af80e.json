@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 8.17e-05,
+  "input_tokens": 477,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"La checklist técnica está en IT-OFF-5.\",\"Para obtener instrucciones, contacta a HR/People Operations.\",\"IT usa la checklist para desactivar cuentas.\",\"IT usa la checklist para conciliar dispositivos.\",\"IT usa la checklist para completar el manejo técnico.\"]}",
+  "output_tokens": 68,
+  "parsed": {
+    "statements": [
+      "La checklist técnica está en IT-OFF-5.",
+      "Para obtener instrucciones, contacta a HR/People Operations.",
+      "IT usa la checklist para desactivar cuentas.",
+      "IT usa la checklist para conciliar dispositivos.",
+      "IT usa la checklist para completar el manejo técnico."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "98abdd4d7424f712e7417db9cb12539f181566169c214d32e12604ffbd4af80e",
+  "response_id": "resp_0b9cbe227e269985016b10958bd7d087d1b2c57fdb4f7be59e"
+}

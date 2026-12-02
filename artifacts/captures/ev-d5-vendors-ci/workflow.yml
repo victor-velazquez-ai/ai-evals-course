@@ -3,6 +3,7 @@ name: evals-offline
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -22,6 +23,23 @@ jobs:
         run: uv sync --locked --group dev
       - name: Lint
         run: uv run --no-sync ruff check .
-      - name: Gate sin proveedores
-        run: uv run --no-sync pytest -m "not live and not vendor and not optional and not heavy"
+      - name: Suite sin proveedores
+        run: uv run --no-sync pytest -m "not live and not vendor and not optional and not heavy and not gate"
 
+  gate:
+    # El gate decide si el candidato se puede entregar: corre en cada pull request
+    # y a mano. Con los outputs congelados actuales bloquea (ver captura ev-7-2).
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+        with:
+          version: "0.10.5"
+          python-version: "3.12.12"
+          enable-cache: true
+      - name: Instalar base y desarrollo
+        run: uv sync --locked --group dev
+      - name: CI gate del candidato
+        run: uv run --no-sync pytest -m gate

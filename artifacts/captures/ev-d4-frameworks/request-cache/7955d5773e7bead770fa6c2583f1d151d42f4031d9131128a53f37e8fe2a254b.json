@@ -1,0 +1,167 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 2440,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0013813,
+  "input_tokens": 2443,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"classifications\":[{\"statement\":\"The opening coordinator completes OPS-OPEN-7 before the public operating time.\",\"reason\":\"The context does not mention OPS-OPEN-7, an opening coordinator, or a deadline tied to public operating time.\",\"attributed\":0},{\"statement\":\"Work through the checklist in order so an early finding can change later preparations.\",\"reason\":\"The context mentions opening checklists in the monthly review but does not specify their order or how findings affect preparations.\",\"attributed\":0},{\"statement\":\"Begin with exterior access and facility notices, then check the badge panel, occupied-area readiness, shared workstations, communication channels, supply staging, scheduled vendors, and room-status board.\",\"reason\":\"None of these opening-checklist steps or this sequence is provided in the context.\",\"attributed\":0},{\"statement\":\"The badge-panel check confirms the console is online, the expected opening schedule is loaded, and no unresolved overnight access alarm is displayed.\",\"reason\":\"The context does not discuss a badge panel, console status, opening schedules, or overnight access alarms.\",\"attributed\":0},{\"statement\":\"The coordinator does not clear an alarm or change a schedule without Facilities authority.\",\"reason\":\"The context does not state this rule about alarms, schedules, or Facilities authority.\",\"attributed\":0},{\"statement\":\"Record the panel state and contact the Facilities Duty Lead for exceptions.\",\"reason\":\"The context does not mention recording a panel state or contacting a Facilities Duty Lead.\",\"attributed\":0},{\"statement\":\"A site is ready when required entrances, shared work areas, administrative systems, communications, and core supplies support the planned opening.\",\"reason\":\"The context does not define site readiness using these criteria or describe a planned opening readiness determination.\",\"attributed\":0},{\"statement\":\"Cosmetic issues and nonurgent maintenance may remain open when they do not affect access, safe use of space, or the operating plan.\",\"reason\":\"The context mentions unresolved facility issues and room constraints but does not establish this rule for cosmetic issues or nonurgent maintenance.\",\"attributed\":0},{\"statement\":\"The Site Lead decides whether a constraint is acceptable and notes the temporary arrangement.\",\"reason\":\"The context says the Site Lead confirms site planning effects and determines whether approved materials can be obtained from another site, but it does not say the Site Lead accepts constraints or records temporary arrangements in this way.\",\"attributed\":0},{\"statement\":\"If readiness cannot be confirmed, protect the area, contact the owning function, and give the Site Lead a statement of the finding, effect, available alternative, and next update.\",\"reason\":\"The context does not provide this readiness escalation procedure or require this specific information to be given to the Site Lead.\",\"attributed\":0},{\"statement\":\"Do not mark an item complete merely because a work order exists.\",\"reason\":\"The context does not state this rule about work orders and completion status.\",\"attributed\":0},{\"statement\":\"After 8 minutes of confirmed EHR unavailability, open downtime kit DT-12, start OPS-DT-LOG, and post status every 15 minutes.\",\"reason\":\"The context does not mention EHR downtime, an eight-minute threshold, kit DT-12, OPS-DT-LOG, or a 15-minute status cadence.\",\"attributed\":0},{\"statement\":\"Measure from the confirmation in Chapter 20, not the first user report.\",\"reason\":\"The context does not mention Chapter 20 or define how to measure an EHR downtime interval.\",\"attributed\":0},{\"statement\":\"The Site Lead may direct earlier preparation, but early kit opening is time-stamped with the authorizing role.\",\"reason\":\"The context does not describe early downtime-kit preparation or its timestamping requirements.\",\"attributed\":0},{\"statement\":\"Announce activation through the duty channel with site, confirmed start, IT reference, and next update.\",\"reason\":\"The context mentions duty-channel tests and entering a final IT reference, but does not specify this activation announcement or its required contents.\",\"attributed\":0},{\"statement\":\"Open the kit and record its seal.\",\"reason\":\"The context mentions kit status and kit seals as review topics, but does not instruct staff to open a kit and record its seal during downtime activation.\",\"attributed\":0},{\"statement\":\"Compare contents and identify shortages without delaying available materials.\",\"reason\":\"The context mentions kit status and supply actions but does not provide this kit-content comparison procedure or the instruction not to delay materials.\",\"attributed\":0},{\"statement\":\"Create the first log entry using site time and zone.\",\"reason\":\"The context requires a final operations-log entry with specified information but does not state this first-entry procedure or require site time and zone.\",\"attributed\":0},{\"statement\":\"Keep patient details out.\",\"reason\":\"The context says operational counts contain no patient or individual performance information and prohibits attaching certain records, but it does not specifically state this instruction for the downtime log.\",\"attributed\":0},{\"statement\":\"Distribute approved routing aids, signs, and administrative supplies to listed areas.\",\"reason\":\"The context does not mention distributing routing aids, signs, or supplies to areas during downtime.\",\"attributed\":0},{\"statement\":\"Ask supervisors to acknowledge receipt and report staffing, room, or supply constraints.\",\"reason\":\"The context mentions unresolved staffing issues, room constraints, and supply actions, but does not require supervisors to acknowledge receipt or report these constraints in this manner.\",\"attributed\":0},{\"statement\":\"Confirm the Site Lead and IT Duty Manager know who maintains the operations timeline.\",\"reason\":\"The context does not mention an IT Duty Manager or assigning and confirming responsibility for an operations timeline.\",\"attributed\":0},{\"statement\":\"Within 2 business days of restoration, the Site Lead reconciles OPS-DT-LOG, closes OPS-INC-3, and records one improvement owner.\",\"reason\":\"The context says the Site Lead confirms the operational end after required functions accept restoration and describes final log contents, but it does not specify a two-business-day deadline, these named records, or this closeout sequence.\",\"attributed\":0},{\"statement\":\"The deadline begins at the accepted operational restoration time.\",\"reason\":\"The context refers to required functions accepting restoration but does not establish this deadline or its start time.\",\"attributed\":0},{\"statement\":\"If one site remains constrained, record separate restoration states and keep the affected workstream open.\",\"reason\":\"The context does not describe separate restoration states or keeping a workstream open when a site remains constrained.\",\"attributed\":0},{\"statement\":\"Compare activation, severity history, status cadence, shift acceptances, duty acknowledgments, restoration checks, kit inventory, room state, vendor references, Facilities and IT records, executive updates, and evidence-package index.\",\"reason\":\"The context mentions verification results by function, kit status, facility or staffing issues, duty acknowledgments, vendor access problems, and IT references, but it does not prescribe this comparison list or an evidence-package index.\",\"attributed\":0},{\"statement\":\"Explain timestamp differences rather than silently choosing one source.\",\"reason\":\"The context says missed status entries are corrected when discovered and labeled late, without changing prior timestamps, but does not state this procedure for reconciling timestamp differences across sources.\",\"attributed\":0},{\"statement\":\"Confirm temporary messages, signs, routes, and barriers were removed or assigned.\",\"reason\":\"The context requires recording the disposition of temporary materials, which supports accounting for temporary materials generally, but it does not specify messages, signs, routes, barriers, or this removal-or-assignment confirmation. Therefore the statement as written is not attributable.\",\"attributed\":0},{\"statement\":\"Verify that separate compliance or security obligations were routed to their owners without copying restricted evidence into the operations package.\",\"reason\":\"The context supports the compliance portion: a compliance matter is submitted separately under NSH-COMP-310, and IT diagnostics or records controlled by another function must not be attached. However, it does not mention security obligations or routing them to owners, so the full statement is not supported as written.\",\"attributed\":0},{\"statement\":\"A cross-reference proves routing, not completion of the other function's process.\",\"reason\":\"The context says a compliance matter is submitted separately and that the final entry names owners and due dates for open items, but it does not state what a cross-reference proves or distinguish routing from completion of another function's process.\",\"attributed\":0}]}",
+  "output_tokens": 1664,
+  "parsed": {
+    "classifications": [
+      {
+        "attributed": 0,
+        "reason": "The context does not mention OPS-OPEN-7, an opening coordinator, or a deadline tied to public operating time.",
+        "statement": "The opening coordinator completes OPS-OPEN-7 before the public operating time."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions opening checklists in the monthly review but does not specify their order or how findings affect preparations.",
+        "statement": "Work through the checklist in order so an early finding can change later preparations."
+      },
+      {
+        "attributed": 0,
+        "reason": "None of these opening-checklist steps or this sequence is provided in the context.",
+        "statement": "Begin with exterior access and facility notices, then check the badge panel, occupied-area readiness, shared workstations, communication channels, supply staging, scheduled vendors, and room-status board."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not discuss a badge panel, console status, opening schedules, or overnight access alarms.",
+        "statement": "The badge-panel check confirms the console is online, the expected opening schedule is loaded, and no unresolved overnight access alarm is displayed."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not state this rule about alarms, schedules, or Facilities authority.",
+        "statement": "The coordinator does not clear an alarm or change a schedule without Facilities authority."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not mention recording a panel state or contacting a Facilities Duty Lead.",
+        "statement": "Record the panel state and contact the Facilities Duty Lead for exceptions."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not define site readiness using these criteria or describe a planned opening readiness determination.",
+        "statement": "A site is ready when required entrances, shared work areas, administrative systems, communications, and core supplies support the planned opening."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions unresolved facility issues and room constraints but does not establish this rule for cosmetic issues or nonurgent maintenance.",
+        "statement": "Cosmetic issues and nonurgent maintenance may remain open when they do not affect access, safe use of space, or the operating plan."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says the Site Lead confirms site planning effects and determines whether approved materials can be obtained from another site, but it does not say the Site Lead accepts constraints or records temporary arrangements in this way.",
+        "statement": "The Site Lead decides whether a constraint is acceptable and notes the temporary arrangement."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not provide this readiness escalation procedure or require this specific information to be given to the Site Lead.",
+        "statement": "If readiness cannot be confirmed, protect the area, contact the owning function, and give the Site Lead a statement of the finding, effect, available alternative, and next update."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not state this rule about work orders and completion status.",
+        "statement": "Do not mark an item complete merely because a work order exists."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not mention EHR downtime, an eight-minute threshold, kit DT-12, OPS-DT-LOG, or a 15-minute status cadence.",
+        "statement": "After 8 minutes of confirmed EHR unavailability, open downtime kit DT-12, start OPS-DT-LOG, and post status every 15 minutes."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not mention Chapter 20 or define how to measure an EHR downtime interval.",
+        "statement": "Measure from the confirmation in Chapter 20, not the first user report."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not describe early downtime-kit preparation or its timestamping requirements.",
+        "statement": "The Site Lead may direct earlier preparation, but early kit opening is time-stamped with the authorizing role."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions duty-channel tests and entering a final IT reference, but does not specify this activation announcement or its required contents.",
+        "statement": "Announce activation through the duty channel with site, confirmed start, IT reference, and next update."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions kit status and kit seals as review topics, but does not instruct staff to open a kit and record its seal during downtime activation.",
+        "statement": "Open the kit and record its seal."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions kit status and supply actions but does not provide this kit-content comparison procedure or the instruction not to delay materials.",
+        "statement": "Compare contents and identify shortages without delaying available materials."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context requires a final operations-log entry with specified information but does not state this first-entry procedure or require site time and zone.",
+        "statement": "Create the first log entry using site time and zone."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says operational counts contain no patient or individual performance information and prohibits attaching certain records, but it does not specifically state this instruction for the downtime log.",
+        "statement": "Keep patient details out."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not mention distributing routing aids, signs, or supplies to areas during downtime.",
+        "statement": "Distribute approved routing aids, signs, and administrative supplies to listed areas."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions unresolved staffing issues, room constraints, and supply actions, but does not require supervisors to acknowledge receipt or report these constraints in this manner.",
+        "statement": "Ask supervisors to acknowledge receipt and report staffing, room, or supply constraints."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not mention an IT Duty Manager or assigning and confirming responsibility for an operations timeline.",
+        "statement": "Confirm the Site Lead and IT Duty Manager know who maintains the operations timeline."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says the Site Lead confirms the operational end after required functions accept restoration and describes final log contents, but it does not specify a two-business-day deadline, these named records, or this closeout sequence.",
+        "statement": "Within 2 business days of restoration, the Site Lead reconciles OPS-DT-LOG, closes OPS-INC-3, and records one improvement owner."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context refers to required functions accepting restoration but does not establish this deadline or its start time.",
+        "statement": "The deadline begins at the accepted operational restoration time."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not describe separate restoration states or keeping a workstream open when a site remains constrained.",
+        "statement": "If one site remains constrained, record separate restoration states and keep the affected workstream open."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions verification results by function, kit status, facility or staffing issues, duty acknowledgments, vendor access problems, and IT references, but it does not prescribe this comparison list or an evidence-package index.",
+        "statement": "Compare activation, severity history, status cadence, shift acceptances, duty acknowledgments, restoration checks, kit inventory, room state, vendor references, Facilities and IT records, executive updates, and evidence-package index."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says missed status entries are corrected when discovered and labeled late, without changing prior timestamps, but does not state this procedure for reconciling timestamp differences across sources.",
+        "statement": "Explain timestamp differences rather than silently choosing one source."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context requires recording the disposition of temporary materials, which supports accounting for temporary materials generally, but it does not specify messages, signs, routes, barriers, or this removal-or-assignment confirmation. Therefore the statement as written is not attributable.",
+        "statement": "Confirm temporary messages, signs, routes, and barriers were removed or assigned."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context supports the compliance portion: a compliance matter is submitted separately under NSH-COMP-310, and IT diagnostics or records controlled by another function must not be attached. However, it does not mention security obligations or routing them to owners, so the full statement is not supported as written.",
+        "statement": "Verify that separate compliance or security obligations were routed to their owners without copying restricted evidence into the operations package."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says a compliance matter is submitted separately and that the final entry names owners and due dates for open items, but it does not state what a cross-reference proves or distinguish routing from completion of another function's process.",
+        "statement": "A cross-reference proves routing, not completion of the other function's process."
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7955d5773e7bead770fa6c2583f1d151d42f4031d9131128a53f37e8fe2a254b",
+  "response_id": "resp_0458611544729e19016b109577158487d1a0d20798057335ee"
+}

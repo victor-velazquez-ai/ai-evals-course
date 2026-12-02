@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000114,
+  "input_tokens": 490,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El gerente del departamento puede aprobar una compra regular de USD 4,000; la ruta es STD-MGR.\",\"claims\":[{\"text\":\"Una compra ordinaria de USD 4,000 requiere la aprobación del gerente del departamento y sigue la ruta STD-MGR.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-220\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-PROC-220:2026.1:6f1026e33544:0009\"}]}]}",
+  "output_tokens": 130,
+  "parsed": {
+    "answer": "El gerente del departamento puede aprobar una compra regular de USD 4,000; la ruta es STD-MGR.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-220",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-220:2026.1:6f1026e33544:0009"
+          }
+        ],
+        "text": "Una compra ordinaria de USD 4,000 requiere la aprobación del gerente del departamento y sigue la ruta STD-MGR."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e979674baf1529815a7d987f4519d186fc04bea35f33ffdcd258b8177123bfd9",
+  "response_id": "resp_0cc4c1a362402543016b1091eca07887d184689948f33c4581"
+}

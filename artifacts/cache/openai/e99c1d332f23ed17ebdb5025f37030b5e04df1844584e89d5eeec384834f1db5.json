@@ -1,0 +1,57 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1926,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00068765,
+  "input_tokens": 1929,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"classifications\":[{\"statement\":\"This checklist guides Information Technology through the technical closeout of a worker's access and assigned equipment.\",\"reason\":\"The context says IT-OFF-5 contains the technical checklist and that IT uses it to disable accounts, reconcile devices, and complete technical handling. This statement is a reasonable summary of that purpose.\",\"attributed\":1},{\"statement\":\"It is used after People Operations authorizes a separation and is designed to leave a traceable record of account disablement, credential recovery, device isolation, and follow-up ownership.\",\"reason\":\"The context says People Operations coordinates instructions and that access disablement is based on the separation instruction. It does not state that the checklist is used after authorization or that it records credential recovery, device isolation, or follow-up ownership.\",\"attributed\":0},{\"statement\":\"It does not replace the employee-facing return process in NSH-IT-220.\",\"reason\":\"The context does not mention NSH-IT-220 or describe an employee-facing return process.\",\"attributed\":0},{\"statement\":\"Only IT administrators assigned to offboarding may execute or close this checklist.\",\"reason\":\"The context says IT uses the checklist for technical handling, but does not specify who may execute or close it or restrict this to assigned IT administrators.\",\"attributed\":0},{\"statement\":\"The source notice must come through the approved People Operations workflow.\",\"reason\":\"The context says People Operations coordinates instructions and that access disablement is based on the separation instruction, but it does not specify an approved workflow for a source notice.\",\"attributed\":0},{\"statement\":\"A manager's email may provide context but is not sufficient authorization to disable an account unless Information Security is directing urgent containment.\",\"reason\":\"The context distinguishes the manager from the decision maker for protected leave eligibility, but says nothing about manager emails, account-disablement authorization, or urgent containment by Information Security.\",\"attributed\":0},{\"statement\":\"The working checklist is created from template IT-OFF-5.\",\"reason\":\"The context identifies IT-OFF-5 as containing the technical checklist, but does not say that a working checklist is created from a template.\",\"attributed\":0},{\"statement\":\"The template supplies required tasks and verification fields; the assigned administrator adds system-specific subtasks when the worker owns integrations, privileged roles, or shared resources.\",\"reason\":\"The context does not describe template contents, verification fields, assigned administrators, or system-specific subtasks for integrations, privileged roles, or shared resources.\",\"attributed\":0}]}",
+  "output_tokens": 508,
+  "parsed": {
+    "classifications": [
+      {
+        "attributed": 1,
+        "reason": "The context says IT-OFF-5 contains the technical checklist and that IT uses it to disable accounts, reconcile devices, and complete technical handling. This statement is a reasonable summary of that purpose.",
+        "statement": "This checklist guides Information Technology through the technical closeout of a worker's access and assigned equipment."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says People Operations coordinates instructions and that access disablement is based on the separation instruction. It does not state that the checklist is used after authorization or that it records credential recovery, device isolation, or follow-up ownership.",
+        "statement": "It is used after People Operations authorizes a separation and is designed to leave a traceable record of account disablement, credential recovery, device isolation, and follow-up ownership."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not mention NSH-IT-220 or describe an employee-facing return process.",
+        "statement": "It does not replace the employee-facing return process in NSH-IT-220."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says IT uses the checklist for technical handling, but does not specify who may execute or close it or restrict this to assigned IT administrators.",
+        "statement": "Only IT administrators assigned to offboarding may execute or close this checklist."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says People Operations coordinates instructions and that access disablement is based on the separation instruction, but it does not specify an approved workflow for a source notice.",
+        "statement": "The source notice must come through the approved People Operations workflow."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context distinguishes the manager from the decision maker for protected leave eligibility, but says nothing about manager emails, account-disablement authorization, or urgent containment by Information Security.",
+        "statement": "A manager's email may provide context but is not sufficient authorization to disable an account unless Information Security is directing urgent containment."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context identifies IT-OFF-5 as containing the technical checklist, but does not say that a working checklist is created from a template.",
+        "statement": "The working checklist is created from template IT-OFF-5."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not describe template contents, verification fields, assigned administrators, or system-specific subtasks for integrations, privileged roles, or shared resources.",
+        "statement": "The template supplies required tasks and verification fields; the assigned administrator adds system-specific subtasks when the worker owns integrations, privileged roles, or shared resources."
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e99c1d332f23ed17ebdb5025f37030b5e04df1844584e89d5eeec384834f1db5",
+  "response_id": "resp_01386e914f7c0d0b016b109588802c87d1b9448ced5b1bf26c"
+}

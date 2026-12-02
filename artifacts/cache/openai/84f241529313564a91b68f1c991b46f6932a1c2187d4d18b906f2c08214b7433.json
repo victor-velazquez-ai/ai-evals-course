@@ -1,0 +1,79 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0004012,
+  "input_tokens": 642,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Document the activation and restoration times, severity history, required handoffs, timer results, outstanding-work owners, and Site Lead acceptance. Reconcile differing timestamps with explanatory notes. The coordination lead assembles the package, and the Site Lead reviews its operational completeness; Compliance may review within its authorized role but does not take ownership of operational corrections. Store the final index in the approved operations repository and link the package from the closeout entry so the final improvement owner can trace supporting decisions. At closeout, confirm delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions; ensure the evidence map gives every request item a disposition. Transfer open operational improvements to named owners and tracked systems before closing the audit workspace. Record scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership in the closeout summary.\",\"claims\":[{\"text\":\"The downtime record should include activation and restoration times, severity history, required handoffs, timer results, owners for outstanding work, and Site Lead acceptance; differing timestamps should be reconciled with explanatory notes.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":38,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075\"}]},{\"text\":\"The coordination lead assembles the package, the Site Lead reviews operational completeness, and Compliance review does not transfer ownership of operational corrections.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":38,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075\"}]},{\"text\":\"Store the final index in the approved operations repository and link the package from the closeout entry so the final improvement owner can trace supporting decisions.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":38,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075\"}]},{\"text\":\"At closeout, confirm delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions; the evidence map must show a disposition for every request item.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-COMP-900\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012\"}]},{\"text\":\"Open operational improvements transfer to named owners and tracked systems before the audit workspace closes; the closeout summary records scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-COMP-900\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012\"}]}]}",
+  "output_tokens": 674,
+  "parsed": {
+    "answer": "Document the activation and restoration times, severity history, required handoffs, timer results, outstanding-work owners, and Site Lead acceptance. Reconcile differing timestamps with explanatory notes. The coordination lead assembles the package, and the Site Lead reviews its operational completeness; Compliance may review within its authorized role but does not take ownership of operational corrections. Store the final index in the approved operations repository and link the package from the closeout entry so the final improvement owner can trace supporting decisions. At closeout, confirm delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions; ensure the evidence map gives every request item a disposition. Transfer open operational improvements to named owners and tracked systems before closing the audit workspace. Record scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership in the closeout summary.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 38,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075"
+          }
+        ],
+        "text": "The downtime record should include activation and restoration times, severity history, required handoffs, timer results, owners for outstanding work, and Site Lead acceptance; differing timestamps should be reconciled with explanatory notes."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 38,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075"
+          }
+        ],
+        "text": "The coordination lead assembles the package, the Site Lead reviews operational completeness, and Compliance review does not transfer ownership of operational corrections."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 38,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075"
+          }
+        ],
+        "text": "Store the final index in the approved operations repository and link the package from the closeout entry so the final improvement owner can trace supporting decisions."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-900",
+            "page": 5,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012"
+          }
+        ],
+        "text": "At closeout, confirm delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions; the evidence map must show a disposition for every request item."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-900",
+            "page": 5,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012"
+          }
+        ],
+        "text": "Open operational improvements transfer to named owners and tracked systems before the audit workspace closes; the closeout summary records scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "84f241529313564a91b68f1c991b46f6932a1c2187d4d18b906f2c08214b7433",
+  "response_id": "resp_05124f9f2b3b0774016b10922c6eb087d1adc35ff7f77581a1"
+}

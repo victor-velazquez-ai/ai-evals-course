@@ -1,0 +1,12 @@
+{
+  "cost_usd_all_calls_observed": 0.027795475,
+  "cost_usd_new_calls": 0.0021716,
+  "meridian_outputs_sha256": "b626d51dae2e9b0a63c74545f8b6daac0e2ff01c050849ba1bc9b9e5511dc6df",
+  "meridian_runs": 36,
+  "northstar_outputs": 100,
+  "northstar_outputs_sha256": "e004e9527282578e30b03100f0a6fd631c76a354f4f63dcdf1de681d63f445da",
+  "openai_calls_new_in_this_run": 12,
+  "openai_calls_total": 188,
+  "plan_sha256": "6037ef142dfea20b9de93a9c7065dd115a595366ee4e4850e716ee6e7ba68770",
+  "written_utc": "2026-12-02T21:51:50.672138+00:00"
+}

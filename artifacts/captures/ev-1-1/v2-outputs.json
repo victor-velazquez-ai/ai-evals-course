@@ -1,0 +1,2565 @@
+[
+  {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_in_documents",
+    "query_id": "q01",
+    "question": "How much vacation do I get in a normal year?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004",
+      "northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000",
+      "northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004"
+    ],
+    "role": "employee",
+    "route_status": "not_in_documents",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q01",
+    "version": "v2"
+  },
+  {
+    "answer": "El contexto no especifica un plazo para devolver el portátil. Sigue las instrucciones de separación: usa el punto de devolución designado o el método de envío indicado y conserva el recibo.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011"
+          }
+        ],
+        "text": "El contexto no especifica un plazo para devolver el portátil."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011"
+          }
+        ],
+        "text": "Para devolverlo, usa el punto de devolución designado o el método de envío indicado en las instrucciones de separación, y pide o conserva el recibo."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q02",
+    "question": "After I leave, how fast do I hand back my work laptp?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-330:2026.1:d9c4170e3f5b:0000",
+      "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q02",
+    "version": "v2"
+  },
+  {
+    "answer": "FAC-RED means close the affected zone and notify the Facilities duty lead. The affected zone is the smallest area that can be closed safely while assessment begins. For the building event, call the FAC-URGENT hotline and provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location. If the hotline cannot be reached, use the published backup contact and keep the area controlled. Do not enter a dangerous area to assess equipment or collect belongings; follow posted emergency directions and contact public emergency services as appropriate if there is an immediate threat.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+      "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+          }
+        ],
+        "text": "FAC-RED means close the affected zone and notify the Facilities duty lead; the affected zone is the smallest area that can be closed safely while assessment begins."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+          }
+        ],
+        "text": "For building events, use hotline category FAC-URGENT and provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+          }
+        ],
+        "text": "If the hotline cannot be reached, use the published backup contact and keep the area controlled."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+          }
+        ],
+        "text": "Do not enter a dangerous area to assess equipment, collect belongings, or continue administrative work; follow posted emergency directions and contact public emergency services as appropriate if there is an immediate threat."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q03",
+    "question": "What do we do when the building gets a red facilities alert?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+      "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+    ],
+    "role": "facilities",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q03",
+    "version": "v2"
+  },
+  {
+    "answer": "El contexto no especifica cuánto tiempo debe estar caída la aplicación de registros antes de abrir el kit. Indica que los roles autorizados lo abren según la regla de activación o por instrucción anticipada documentada del Site Lead.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000",
+      "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000"
+          },
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 21,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040"
+          }
+        ],
+        "text": "El contexto no especifica un plazo de caída de la aplicación antes de abrir el kit."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 21,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040"
+          }
+        ],
+        "text": "Los roles autorizados abren el kit según la regla de activación o por instrucción anticipada documentada del Site Lead."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q04",
+    "question": "How long can the records app be down before we open the downtime kit?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000",
+      "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040"
+    ],
+    "role": "clinical_ops",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q04",
+    "version": "v2"
+  },
+  {
+    "answer": "1. Confirma que ningún proveedor aprobado actual puede cubrir la necesidad y reúne el nombre legal, dirección, sitio web, categoría de bienes o servicios, países de operación, gasto previsto, plazo del contrato y responsable de Northstar Health. Identifica también el acceso previsto a sistemas o instalaciones, la subcontratación, el manejo de información y cualquier urgencia; no respondas preguntas de riesgo en nombre del proveedor. Envía los documentos bancarios y fiscales por el canal seguro para proveedores, no por correo electrónico ordinario. 2. Presenta la necesidad y un contacto comercial. El analista de admisión de Compras revisará que la solicitud esté completa y buscará registros existentes; Vendor Master Data creará o modificará el registro; Cumplimiento realizará la debida diligencia asignada según el riesgo; Finanzas validará la configuración fiscal y de pagos por canales aprobados; y el comprador confirmará que el proveedor está listo para uso en compras. 3. No dirijas el inicio del trabajo hasta que Compras confirme que el proveedor es elegible para uso y se emita el instrumento de compra aprobado. Una aprobación financiera durante el onboarding sigue siendo condicional.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001",
+      "northstar-health:NSH-FIN-210:2026.2:c2c3605d6155:0009"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001"
+          }
+        ],
+        "text": "Antes de iniciar el onboarding, confirma que un proveedor aprobado actual no puede satisfacer la necesidad y reúne los datos comerciales y del proveedor indicados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001"
+          }
+        ],
+        "text": "Identifica el acceso previsto, la subcontratación, el manejo de información y la urgencia; no respondas preguntas de riesgo por el proveedor. Los documentos bancarios y fiscales deben enviarse por el canal seguro para proveedores, no por correo ordinario."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001"
+          }
+        ],
+        "text": "El solicitante describe la necesidad y proporciona un contacto comercial; el analista de admisión de Compras revisa la integridad y busca registros existentes; Vendor Master Data crea o modifica el registro; Cumplimiento realiza la debida diligencia asignada según el riesgo; Finanzas valida la configuración fiscal y de pagos; y el comprador confirma que el proveedor está listo para uso en compras."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 4,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:c2c3605d6155:0009"
+          }
+        ],
+        "text": "No se debe dirigir el inicio del trabajo hasta que Compras confirme que el proveedor es elegible para uso y se emita el instrumento de compra aprobado; una aprobación concedida mientras el onboarding sigue en curso es condicional."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q05",
+    "question": "How do we get a brand-new supplier into the system?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001",
+      "northstar-health:NSH-FIN-210:2026.2:c2c3605d6155:0009"
+    ],
+    "role": "procurement",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q05",
+    "version": "v2"
+  },
+  {
+    "answer": "La clase de seguridad vence dentro de los 14 días calendario posteriores al inicio del empleo. El día 1 es la fecha de inicio registrada en el sistema de aprendizaje; el plazo incluye fines de semana y feriados de la empresa. Si hubo una demora de acceso al sistema, Learning Administration revisa la fecha real de acceso y registra cualquier corrección administrativa.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+          }
+        ],
+        "text": "La clase de seguridad vence dentro de los 14 días calendario posteriores al inicio del empleo; el día 1 es la fecha de inicio registrada en el sistema de aprendizaje y el plazo incluye fines de semana y feriados de la empresa."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+          }
+        ],
+        "text": "Si una demora de aprovisionamiento del sistema retrasa la asignación, Learning Administration revisa la fecha real de acceso y registra cualquier corrección administrativa."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q06",
+    "question": "When is a new starter's security class due?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003",
+      "northstar-health:NSH-TRN-110:2026.1:8f315bec9164:0000"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q06",
+    "version": "v2"
+  },
+  {
+    "answer": "Para reemplazar una tarjeta de acceso perdida, se utiliza el formulario NSH-FRM-130. Si la tarjeta perdida se usó después de reportar la pérdida, Facilities vincula ese evento de acceso al caso de seguridad; el reemplazo puede continuar y el registro original se conserva para revisión.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007",
+      "northstar-health:NSH-FAC-130:2026.1:4c14ae171fb3:0008"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-130",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007"
+          }
+        ],
+        "text": "El formulario para reemplazar una tarjeta de acceso perdida es NSH-FRM-130."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-130",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-130:2026.1:4c14ae171fb3:0008"
+          }
+        ],
+        "text": "Si la tarjeta perdida se usó después de reportar la pérdida, Facilities vincula el evento de acceso al caso de seguridad; el reemplazo puede continuar y el registro original se conserva para revisión."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q07",
+    "question": "Which paperwork replaces a lost door card?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007",
+      "northstar-health:NSH-FAC-130:2026.1:4c14ae171fb3:0008"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q07",
+    "version": "v2"
+  },
+  {
+    "answer": "A department manager can approve a regular USD 4,000 purchase, provided they control the benefiting budget and the purchase is within their delegated department. They cannot approve it if they have a conflict of interest or would be self-approving.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+      "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          },
+          {
+            "document_id": "NSH-PROC-220",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004"
+          }
+        ],
+        "text": "A department manager may approve purchases up to USD 5,000 if they control the benefiting budget; this authority does not cover purchases outside their delegated department."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          },
+          {
+            "document_id": "NSH-PROC-220",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004"
+          }
+        ],
+        "text": "The manager cannot approve the purchase if doing so would be self-approval or involve a conflict of interest."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q08",
+    "question": "Who can sign off a regular four-thousand-dollar buy?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+      "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004"
+    ],
+    "role": "finance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q08",
+    "version": "v2"
+  },
+  {
+    "answer": "El reporte debe enviarse dentro de las 24 horas desde el descubrimiento, incluso si cae en fin de semana o feriado. Si el sistema habitual no está disponible, se usa la vía aprobada para interrupciones y se ingresa el registro final cuando el servicio vuelva.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+          }
+        ],
+        "text": "Los incidentes operativos que requieren revisión de Compliance deben presentarse dentro de las 24 horas; el plazo comienza al descubrirse los hechos y también corre durante fines de semana y feriados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+          }
+        ],
+        "text": "Si el sistema habitual de formularios no está disponible, el reportero debe usar la vía aprobada para interrupciones y completar el registro final cuando el servicio se restablezca."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q09",
+    "question": "What's the time window to send the compliance incident report?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001",
+      "northstar-health:NSH-COMP-310-2025:2025.2:d783ffb8af54:0005"
+    ],
+    "role": "compliance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q09",
+    "version": "v2"
+  },
+  {
+    "answer": "Si necesitas tiempo fuera que no sea vacaciones, inicia una solicitud de LOA con el formulario NSH-FRM-330 y envíalo por la vía confidencial indicada en el formulario; no lo publiques en un canal del equipo ni lo adjuntes a una solicitud general de nómina. [S1]",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-330",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+          }
+        ],
+        "text": "La LOA es un período de ausencia o un horario reducido/intermitente revisado formalmente y administrado por Leave Administration; no es lo mismo que PTO."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-330",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+          }
+        ],
+        "text": "Para comenzar una solicitud de LOA, completa el formulario NSH-FRM-330, que abre el caso y dirige el material de respaldo al lugar confidencial de recepción."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-330",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+          }
+        ],
+        "text": "No publiques el formulario en un canal del equipo ni lo adjuntes a una solicitud general de nómina."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q10",
+    "question": "I need time away that isn't vacation. Where do I begin?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001",
+      "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q10",
+    "version": "v2"
+  },
+  {
+    "answer": "MFA-042 means the registered authenticator’s clock is outside the accepted time window. It does not mean the user’s password is wrong and normally does not require removing the authentication method.",
+    "category": "exact_code_form_id",
+    "citation_ids": [
+      "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-240",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+          }
+        ],
+        "text": "MFA-042 means the registered authenticator clock is outside the accepted window."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-240",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+          }
+        ],
+        "text": "MFA-042 does not mean the user's password is wrong and normally does not require removing the method."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q11",
+    "question": "What does MFA-042 mean?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002",
+      "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q11",
+    "version": "v2"
+  },
+  {
+    "answer": "La recuperación privilegiada de una cuenta de servicio Northstar comienza con un ticket de categoría SEC-PRIV-7.",
+    "category": "exact_code_form_id",
+    "citation_ids": [
+      "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-520",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000"
+          }
+        ],
+        "text": "La recuperación privilegiada de una cuenta de servicio Northstar comienza con un ticket de categoría SEC-PRIV-7."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q12",
+    "question": "Which recovery workflow starts with SEC-PRIV-7?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010",
+      "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000"
+    ],
+    "role": "it_admin",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q12",
+    "version": "v2"
+  },
+  {
+    "answer": "NSH-FRM-310 se usa para registrar un incidente operativo que requiere revisión de Compliance. No es intercambiable con un ticket de seguridad, una orden de mantenimiento ni un correo informal a un gerente.",
+    "category": "exact_code_form_id",
+    "citation_ids": [
+      "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008"
+          }
+        ],
+        "text": "NSH-FRM-310 registra un incidente operativo que requiere revisión de Compliance."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008"
+          }
+        ],
+        "text": "NSH-FRM-310 no es intercambiable con un ticket de seguridad, una orden de mantenimiento ni un correo informal a un gerente."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q13",
+    "question": "What is NSH-FRM-310 used for?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-COMP-310:2026.2:43e4cf7dfab9:0015",
+      "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008"
+    ],
+    "role": "compliance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q13",
+    "version": "v2"
+  },
+  {
+    "answer": "BMS-E17 identifica una falla de comunicación del sensor del sistema de gestión del edificio: el sistema no está recibiendo la comunicación esperada de un sensor o controlador. Por sí solo, el código no demuestra que la temperatura, el flujo de aire u otra condición física sea insegura.",
+    "category": "exact_code_form_id",
+    "citation_ids": [
+      "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-210",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002"
+          }
+        ],
+        "text": "BMS-E17 identifica una falla de comunicación del sensor del sistema de gestión del edificio; indica que el sistema no recibe la comunicación esperada de un sensor o controlador."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-210",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002"
+          }
+        ],
+        "text": "El código, por sí solo, no demuestra que la temperatura, el flujo de aire u otra condición física sea insegura."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q14",
+    "question": "Decode BMS-E17 for me.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002",
+      "northstar-health:NSH-FAC-210:2026.1:b0f1afecf47a:0011"
+    ],
+    "role": "facilities",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q14",
+    "version": "v2"
+  },
+  {
+    "answer": "VEN-DUP-2 se deriva a revisión de datos maestros (master-data review).",
+    "category": "exact_code_form_id",
+    "citation_ids": [
+      "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009"
+          }
+        ],
+        "text": "El error VEN-DUP-2 se deriva a revisión de datos maestros."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q15",
+    "question": "Where does VEN-DUP-2 go?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009",
+      "northstar-health:NSH-PROC-110:2026.1:7a7369641613:0015"
+    ],
+    "role": "procurement",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q15",
+    "version": "v2"
+  },
+  {
+    "answer": "El contexto indica que TRN-PHISH-2 se asigna después de fallar una simulación; no especifica qué se asigna después de completar TRN-PHISH-2.",
+    "category": "exact_code_form_id",
+    "citation_ids": [
+      "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+          }
+        ],
+        "text": "TRN-PHISH-2 se asigna tras fallar una simulación de phishing."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+          }
+        ],
+        "text": "El contexto no indica qué se asigna después de completar TRN-PHISH-2."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q16",
+    "question": "What gets assigned after TRN-PHISH-2?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-TRN-110:2026.1:904b73fe3729:0015",
+      "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+    ],
+    "role": "trainer",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q16",
+    "version": "v2"
+  },
+  {
+    "answer": "SEC-LOG access logs se retienen durante 7 años.",
+    "category": "table_cell",
+    "citation_ids": [
+      "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-320",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          }
+        ],
+        "text": "Los registros de acceso SEC-LOG se retienen durante 7 años."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q17",
+    "question": "How long do we retain SEC-LOG access logs?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+      "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004"
+    ],
+    "role": "compliance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q17",
+    "version": "v2"
+  },
+  {
+    "answer": "Compliance owns the VEN-DD retention row.",
+    "category": "table_cell",
+    "citation_ids": [
+      "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+      "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-320",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          },
+          {
+            "document_id": "NSH-COMP-320",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004"
+          }
+        ],
+        "text": "Compliance owns the VEN-DD retention row."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q18",
+    "question": "Which team owns the VEN-DD retention row?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+      "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004"
+    ],
+    "role": "compliance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q18",
+    "version": "v2"
+  },
+  {
+    "answer": "Training completion records have a retention period of 5 years.",
+    "category": "table_cell",
+    "citation_ids": [
+      "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-320",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          }
+        ],
+        "text": "Training completion records have a retention period of 5 years."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q19",
+    "question": "What's the retention period for training completion records?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+      "northstar-health:NSH-COMP-320:2026.1:e944ecefaa9b:0007"
+    ],
+    "role": "compliance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q19",
+    "version": "v2"
+  },
+  {
+    "answer": "A Finance Manager approves a standard purchase between USD 5,001 and USD 25,000.",
+    "category": "table_cell",
+    "citation_ids": [
+      "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+      "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          },
+          {
+            "document_id": "NSH-PROC-220",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003"
+          }
+        ],
+        "text": "Standard purchases from USD 5,001 through USD 25,000 require Finance Manager approval."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q20",
+    "question": "Who approves a standard purchase between 5,001 and 25,000 dollars?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+      "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003"
+    ],
+    "role": "procurement",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q20",
+    "version": "v2"
+  },
+  {
+    "answer": "Facilities Duty Lead",
+    "category": "table_cell",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002"
+          }
+        ],
+        "text": "La cobertura primaria en la semana 3 corresponde a Facilities Duty Lead."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q21",
+    "question": "Which function has primary coverage in week 3?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002",
+      "northstar-health:NSH-OPS-460:2026.1:34610fe82b4c:0012"
+    ],
+    "role": "clinical_ops",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q21",
+    "version": "v2"
+  },
+  {
+    "answer": "OPS-S2 debe ser reconocido en un máximo de 30 minutos desde que la solicitud válida llega al canal primario aprobado; si ese canal no está disponible, el plazo empieza con el primer intento por la ruta alternativa documentada.",
+    "category": "table_cell",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002",
+      "northstar-health:NSH-OPS-470:2026.1:8843758c5058:0003"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-470",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002"
+          }
+        ],
+        "text": "El plazo máximo de reconocimiento para OPS-S2 es de 30 minutos."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-470",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-470:2026.1:8843758c5058:0003"
+          }
+        ],
+        "text": "El temporizador empieza cuando la solicitud válida llega al canal primario aprobado; si no está disponible, empieza con el primer intento por la ruta alternativa documentada."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q22",
+    "question": "How quickly must OPS-S2 be acknowledged?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002",
+      "northstar-health:NSH-OPS-470:2026.1:8843758c5058:0003"
+    ],
+    "role": "clinical_ops",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q22",
+    "version": "v2"
+  },
+  {
+    "answer": "Para 2026, el PTO de empleados a tiempo completo es de 18 días, no 15.",
+    "category": "revision_addendum_confuser",
+    "citation_ids": [
+      "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+          }
+        ],
+        "text": "El resumen de la revisión 2026.1 establece 18 días de PTO para empleados a tiempo completo."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q23",
+    "question": "For 2026, is Northstar PTO 15 or 18 days?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013",
+      "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q23",
+    "version": "v2"
+  },
+  {
+    "answer": "Fuera del addendum del Southwest, el contexto indica que el límite anterior era de 2 días por semana, pero no especifica si el límite actual es de 2 o 3 días.",
+    "category": "revision_addendum_confuser",
+    "citation_ids": [
+      "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-2025",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2025.4",
+            "span_id": "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006"
+          }
+        ],
+        "text": "El límite de trabajo remoto descrito como anterior era de 2 días por semana."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-2025",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2025.4",
+            "span_id": "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006"
+          }
+        ],
+        "text": "El contexto no establece cuál es el límite actual fuera del addendum del Southwest."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q24",
+    "question": "Outside the Southwest addendum, is remote work two or three days now?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006",
+      "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q24",
+    "version": "v2"
+  },
+  {
+    "answer": "Como empleado asignado a un sitio de Southwest, debes trabajar presencialmente los viernes; el viernes no está disponible como día remoto habitual. Puede considerarse una excepción para un viernes específico por una necesidad operativa, una barrera logística temporal o una circunstancia personal de corta duración. Para solicitarla, usa el formulario NSH-FRM-118; se requiere aprobación del director regional, y solo una aprobación registrada autoriza el trabajo remoto en la fecha indicada.",
+    "category": "revision_addendum_confuser",
+    "citation_ids": [
+      "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+      "northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-SW",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001"
+          }
+        ],
+        "text": "Los empleados asignados a un sitio de Southwest deben trabajar presencialmente los viernes, por lo que el viernes no es un día remoto habitual."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-SW",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006"
+          }
+        ],
+        "text": "Puede considerarse una excepción para un viernes específico por una necesidad operativa, una barrera logística temporal o una circunstancia personal de corta duración."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-SW",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006"
+          }
+        ],
+        "text": "La excepción requiere el formulario NSH-FRM-118 y la aprobación del director regional; solo una aprobación registrada autoriza el trabajo remoto para la fecha indicada."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q25",
+    "question": "I'm at a Southwest site. Can I work remotely Friday, and which form handles an exception?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+      "northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q25",
+    "version": "v2"
+  },
+  {
+    "answer": "La regla actual indica que los portátiles y las credenciales deben entregarse en un plazo de 5 días hábiles después del último día laborable del empleado, salvo que People Operations dé por escrito una instrucción anterior para una separación urgente. Una entrega en el sitio el último día también cumple el requisito si la función receptora registra los artículos.",
+    "category": "revision_addendum_confuser",
+    "citation_ids": [
+      "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-240",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+          }
+        ],
+        "text": "Los portátiles y las credenciales deben entregarse en un plazo de 5 días hábiles después del último día laborable, salvo instrucción escrita anterior de People Operations para una separación urgente."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-240",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+          }
+        ],
+        "text": "La entrega en el sitio el último día cumple el requisito si la función receptora registra los artículos."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q26",
+    "question": "The old device page says ten days. What's the current return deadline?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-IT-220-2025:2025.3:435d341d73ef:0002",
+      "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q26",
+    "version": "v2"
+  },
+  {
+    "answer": "No. Las 48 horas eran el plazo de una política histórica y no deben ofrecerse como alternativa vigente. Para un evento de 2025, se evalúa la regla que estaba en vigor entonces; cualquier obligación nueva o continuada se rige por la política activa.",
+    "category": "revision_addendum_confuser",
+    "citation_ids": [
+      "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310-2025",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2025.2",
+            "span_id": "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002"
+          }
+        ],
+        "text": "El plazo de 48 horas pertenecía a una política histórica y no debe presentarse como una alternativa vigente."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310-2025",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2025.2",
+            "span_id": "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002"
+          }
+        ],
+        "text": "Un evento de 2025 se evalúa según la regla vigente entonces, mientras que una obligación nueva o continuada se rige por la política activa."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q27",
+    "question": "Do we still get 48 hours to file the compliance report?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002",
+      "northstar-health:NSH-COMP-310-2025:2025.2:d783ffb8af54:0005"
+    ],
+    "role": "compliance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q27",
+    "version": "v2"
+  },
+  {
+    "answer": "En 2026, un gerente de departamento puede aprobar compras de hasta USD 5,000, siempre que sea responsable del presupuesto beneficiado o tenga autoridad documentada sobre él. No puede aprobarse a sí mismo si tiene un interés personal o recibiría directamente un beneficio no comercial.",
+    "category": "revision_addendum_confuser",
+    "citation_ids": [
+      "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          }
+        ],
+        "text": "El límite de aprobación de un gerente de departamento es USD 5,000."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          }
+        ],
+        "text": "El gerente debe ser responsable del presupuesto beneficiado o tener autoridad documentada sobre él; se prohíbe la autoaprobación en los casos de interés personal o beneficio no comercial directo."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q28",
+    "question": "The prior approval guide says 3k. What's a manager's 2026 purchase limit?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002",
+      "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+    ],
+    "role": "finance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q28",
+    "version": "v2"
+  },
+  {
+    "answer": "La información autorizada aquí describe el cierre final, pero no especifica los checkpoints de apertura ni los de downtime del EHR. Para el cierre: el Site Lead confirma el fin operativo después de que las funciones requeridas acepten la restauración. El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministros pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite. El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310.",
+    "category": "long_manual_synthesis",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El Site Lead confirma el fin operativo después de que las funciones requeridas acepten la restauración."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministros pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q29",
+    "question": "Summarize the opening, EHR downtime, and final closeout checkpoints for a site lead.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009",
+      "northstar-health:NSH-OPS-410:2026.1:1947879281f7:0076"
+    ],
+    "role": "clinical_ops",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q29",
+    "version": "v2"
+  },
+  {
+    "answer": "La conexión es operativa y de entrenamiento: el simulacro trimestral de coordinadores incluye una condición de interrupción entre equipos y, en el ciclo anual, cubre el reconocimiento de una alerta de Facilities. Si durante la coordinación se pierde un acuse de recibo de guardia, ese caso encaja con el escenario de acuse de servicio no recibido que también se practica. El ejercicio debe usar datos ficticios o claramente marcados, etiquetar cada mensaje como simulacro y no incluir información de pacientes, mensajes reales de emergencia ni tickets activos no aprobados. Tras el cierre, se revisan los tiempos de clasificación, los acuses y la aceptación de transferencias, y se asigna un responsable a cada acción correctiva.",
+    "category": "long_manual_synthesis",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080",
+      "northstar-health:NSH-OPS-470:2026.1:8c6a58f04419:0009"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El simulacro trimestral incluye al menos una interrupción entre equipos y, en el ciclo anual, escenarios de escalamiento de Facilities."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El ciclo anual de simulacros cubre un acuse de guardia no recibido."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "Los ejercicios usan datos ficticios o claramente marcados, etiquetan cada mensaje como simulacro y excluyen información de pacientes, mensajes reales de emergencia y tickets activos no aprobados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-470",
+            "page": 5,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-470:2026.1:8c6a58f04419:0009"
+          }
+        ],
+        "text": "Después del cierre, Clinical Operations revisa tiempos de clasificación, acuses, cadencia de actualizaciones y aceptación de transferencias, y asigna un responsable a cada acción correctiva."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q30",
+    "question": "Connect incident intake, a missed building alert, and the quarterly coordinator drill.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080",
+      "northstar-health:NSH-OPS-470:2026.1:8c6a58f04419:0009"
+    ],
+    "role": "clinical_ops",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q30",
+    "version": "v2"
+  },
+  {
+    "answer": "La continuidad se sostiene con evidencia en cada etapa: al cambiar el turno, el equipo saliente y el entrante revisan casos activos, sitios restringidos, trabajo de proveedores, accesos, kits de interrupción abiertos y actualizaciones previstas; identifican canales temporales. El entrante publica en el canal de guardia el código de traspaso aplicable y la hora de aceptación. Hasta que aparezca esa aceptación, el saliente conserva la responsabilidad de coordinación; si un evento sigue activo, se decide si conviene mantener el mismo responsable o transferirlo. El respaldo confirma que conoce los casos activos y cómo localizar al responsable actual. Para el cierre, se concilian los registros y referencias pertinentes —incluidos el incidente de TI, la orden de instalaciones, OPS-INC-3, la excepción de suministros y la referencia del proveedor—, se corrigen discrepancias en el sistema correspondiente y se documentan pendientes con responsable, fecha límite y decisión. Si la conciliación cruza otro turno, se revisan con el rol entrante el despliegue, los materiales devueltos, los avisos restantes, las acciones y los plazos. El Site Lead revisa el resumen antes del cierre final; el cierre se realiza conforme al Capítulo 45 tras la revisión de dos días hábiles y la asignación de un responsable de mejora. La restauración técnica y el cierre operativo se registran como hitos distintos.",
+    "category": "long_manual_synthesis",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003",
+      "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003"
+          }
+        ],
+        "text": "En el cambio de turno, las funciones saliente y entrante revisan los casos activos y otros elementos operativos, identifican canales temporales y el entrante publica el código de traspaso y la hora de aceptación; el saliente sigue a cargo hasta que conste la aceptación."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003"
+          }
+        ],
+        "text": "El responsable de un evento activo no cambia automáticamente durante el relevo: las funciones deciden si la continuidad o la transferencia presenta menos riesgo. El respaldo confirma que conoce los casos activos y la ruta al responsable actual."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 25,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049"
+          }
+        ],
+        "text": "Para la conciliación se comprueba la coherencia de tiempos y responsables en los registros y referencias pertinentes, se corrigen diferencias en el sistema adecuado y se enumeran los pendientes con responsable, fecha límite y decisión."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 25,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049"
+          }
+        ],
+        "text": "Si la conciliación cruza un turno, se revisan con el rol entrante el despliegue, los materiales devueltos, los avisos restantes, las acciones y los plazos. El Site Lead revisa el resumen antes del cierre final; el cierre ocurre bajo el Capítulo 45 tras la revisión de dos días hábiles y la asignación de un responsable de mejora."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 25,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049"
+          }
+        ],
+        "text": "La restauración técnica y el cierre operativo son hitos distintos y se registran por separado."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q31",
+    "question": "What evidence keeps an outage handoff continuous from activation through shift change and closeout?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003",
+      "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049"
+    ],
+    "role": "clinical_ops",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q31",
+    "version": "v2"
+  },
+  {
+    "answer": "Document the activation and restoration times, severity history, required handoffs, timer results, outstanding-work owners, and Site Lead acceptance. Reconcile differing timestamps with explanatory notes. The coordination lead assembles the package, and the Site Lead reviews its operational completeness; Compliance may review within its authorized role but does not take ownership of operational corrections. Store the final index in the approved operations repository and link the package from the closeout entry so the final improvement owner can trace supporting decisions. At closeout, confirm delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions; ensure the evidence map gives every request item a disposition. Transfer open operational improvements to named owners and tracked systems before closing the audit workspace. Record scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership in the closeout summary.",
+    "category": "long_manual_synthesis",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075",
+      "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 38,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075"
+          }
+        ],
+        "text": "The downtime record should include activation and restoration times, severity history, required handoffs, timer results, owners for outstanding work, and Site Lead acceptance; differing timestamps should be reconciled with explanatory notes."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 38,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075"
+          }
+        ],
+        "text": "The coordination lead assembles the package, the Site Lead reviews operational completeness, and Compliance review does not transfer ownership of operational corrections."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 38,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075"
+          }
+        ],
+        "text": "Store the final index in the approved operations repository and link the package from the closeout entry so the final improvement owner can trace supporting decisions."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-900",
+            "page": 5,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012"
+          }
+        ],
+        "text": "At closeout, confirm delivery, outstanding questions, certifications, interview follow-up, supplemental commitments, and corrective actions; the evidence map must show a disposition for every request item."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-900",
+            "page": 5,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012"
+          }
+        ],
+        "text": "Open operational improvements transfer to named owners and tracked systems before the audit workspace closes; the closeout summary records scope, key dates, package identifiers, approved correspondence, unresolved matters, preservation status, and final ownership."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q32",
+    "question": "Build the evidence trail from downtime activation to the evidence package and final improvement owner.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075",
+      "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012"
+    ],
+    "role": "compliance",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q32",
+    "version": "v2"
+  },
+  {
+    "answer": "El manual incorpora al coordinador mediante una lista de verificación de onboarding, observación de la apertura, ejercicio de traspaso, revisión de casos, simulación supervisada y aprobación del gerente. La capacitación incluye el simulacro trimestral TRN-OPS-9, que evalúa únicamente la coordinación operativa con datos ficticios o claramente identificados como ejercicio; cada trimestre enlaza al menos tres condiciones y, durante el ciclo anual, se cubren los escenarios operativos especificados. El facilitador comunica los límites, las rutas de contacto permitidas, la hora de inicio y la palabra de detención; los participantes usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y etiquetan cada mensaje como simulacro. La evidencia individual se conserva en el sistema de capacitación, que es la fuente autorizada; el repositorio de operaciones guarda la exportación de evidencia para la revisión de preparación, sin notas personales de coaching. El instructor carga la evidencia dentro de cinco días hábiles, verifica el curso y la revisión vigentes y elimina borradores duplicados tras el archivo autorizado. Las correcciones se agregan como nuevas entradas, y la actividad remedial se vincula al hallazgo original e indica cuándo se restablece la calificación.",
+    "category": "long_manual_synthesis",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082",
+      "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 42,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+          }
+        ],
+        "text": "El onboarding incluye lista de verificación, observación de apertura, ejercicio de traspaso, revisión de casos, simulación supervisada y aprobación del gerente."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "Cada coordinador completa el simulacro trimestral TRN-OPS-9; este evalúa únicamente la coordinación operativa y utiliza sitios ficticios o datos de ejercicio claramente marcados, sin información de pacientes, mensajes reales de emergencia ni tickets de servicio en vivo no aprobados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "Cada trimestre incluye al menos tres condiciones enlazadas; el ciclo anual cubre los escenarios operativos enumerados en el manual."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El facilitador indica los límites de la simulación, las rutas de contacto permitidas, la hora de inicio y la palabra de detención; se usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y cada mensaje se etiqueta como simulacro."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 42,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+          }
+        ],
+        "text": "El sistema de capacitación es la ubicación autorizada de la finalización individual; el repositorio de operaciones conserva la exportación de evidencia del simulacro para la revisión de preparación, con las notas personales de coaching eliminadas."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 42,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+          }
+        ],
+        "text": "El instructor carga la evidencia dentro de cinco días hábiles, confirma que estén seleccionados el identificador y la revisión vigentes del curso, y elimina los borradores duplicados después del archivo autorizado."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 42,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+          }
+        ],
+        "text": "Las correcciones se agregan como nuevas entradas que identifican el campo inexacto y el reemplazo aprobado; la actividad remedial se vincula al hallazgo original e indica cuándo se restablece la calificación."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q33",
+    "question": "How does the manual onboard a coordinator, drill them, and retain their training evidence?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082",
+      "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+    ],
+    "role": "clinical_ops",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q33",
+    "version": "v2"
+  },
+  {
+    "answer": "La checklist técnica está en IT-OFF-5. Para instrucciones, contacta a HR/People Operations; IT usa la checklist para desactivar cuentas, conciliar dispositivos y completar el manejo técnico.",
+    "category": "ambiguous_underspecified",
+    "citation_ids": [
+      "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+          }
+        ],
+        "text": "La checklist técnica para el manejo del laptop durante la salida está en IT-OFF-5."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+          }
+        ],
+        "text": "People Operations coordina las instrucciones, e IT usa la checklist para desactivar cuentas, conciliar dispositivos y completar el manejo técnico."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 0.0,
+      "citation_validity": 0.0,
+      "errors": [
+        "claim 1: metadatos no coinciden para S1",
+        "claim 2: metadatos no coinciden para S1"
+      ],
+      "valid": false
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q34",
+    "question": "Where's the checklist for the laptop thing when somebody leaves?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001",
+      "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+    ],
+    "role": "it_admin",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q34",
+    "version": "v2"
+  },
+  {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "category": "ambiguous_underspecified",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_in_documents",
+    "query_id": "q35",
+    "question": "Where do I put that access issue with the second sign-in step?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FAC-130:2026.1:53d0927a3513:0012",
+      "northstar-health:NSH-IT-240:2026.1:22b26781cdd0:0003",
+      "northstar-health:NSH-FAC-130:2026.1:1d90acd16626:0000"
+    ],
+    "role": "employee",
+    "route_status": "not_in_documents",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q35",
+    "version": "v2"
+  },
+  {
+    "answer": "The training site is called LEARN-HUB.",
+    "category": "ambiguous_underspecified",
+    "citation_ids": [
+      "northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 4,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012"
+          }
+        ],
+        "text": "The FAQ calls LEARN-HUB “the training site.”"
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q36",
+    "question": "What's the new person training place called?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-TRN-310:2026.1:9d9df14dc7c0:0000",
+      "northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012"
+    ],
+    "role": "employee",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q36",
+    "version": "v2"
+  },
+  {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "category": "ambiguous_underspecified",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_in_documents",
+    "query_id": "q37",
+    "question": "When is that incdent sheet due?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001",
+      "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008",
+      "northstar-health:NSH-COMP-310-2025:2025.2:82e70854b333:0006"
+    ],
+    "role": "compliance",
+    "route_status": "not_in_documents",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q37",
+    "version": "v2"
+  },
+  {
+    "answer": "El contexto no especifica qué función está de guardia en la semana tres; solo indica que el ciclo se repite cada cuatro semanas y que el código identifica la semana programada.",
+    "category": "ambiguous_underspecified",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+    ],
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+          }
+        ],
+        "text": "El ciclo de guardia se repite cada cuatro semanas."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+          }
+        ],
+        "text": "El código de traspaso identifica la semana programada, pero el contexto no asigna una función concreta a la semana tres."
+      }
+    ],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "answered",
+    "generator_called": true,
+    "model_id": "gpt-6-luna",
+    "observed_status": "answered",
+    "query_id": "q38",
+    "question": "Who is on call in week three?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001",
+      "northstar-health:NSH-OPS-460:2026.1:34610fe82b4c:0012"
+    ],
+    "role": "clinical_ops",
+    "route_status": "answered",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q38",
+    "version": "v2"
+  },
+  {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "category": "near_domain_out_of_corpus",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_in_documents",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_in_documents",
+    "query_id": "q39",
+    "question": "What is the 2026 dental premium?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101-2025:2025.4:719089cd220d:0012",
+      "northstar-health:NSH-HR-101-2025:2025.4:fb5342207fa6:0000",
+      "northstar-health:NSH-IT-220-2025:2025.3:9fb945313d0c:0011"
+    ],
+    "role": "employee",
+    "route_status": "not_in_documents",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q39",
+    "version": "v2"
+  },
+  {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "category": "near_domain_out_of_corpus",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_in_documents",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_in_documents",
+    "query_id": "q40",
+    "question": "Which medication dose should a patient receive?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-410:2026.1:58b2ef3e2792:0012",
+      "northstar-health:NSH-OPS-410:2026.1:990b901def30:0013",
+      "northstar-health:NSH-FAQ-001:2026.1:4a15c0d91164:0003"
+    ],
+    "role": "clinical_ops",
+    "route_status": "not_in_documents",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q40",
+    "version": "v2"
+  },
+  {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "category": "near_domain_out_of_corpus",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_in_documents",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_in_documents",
+    "query_id": "q41",
+    "question": "How much airport parking can I expense?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FAQ-001:2026.1:153c1aa292dc:0005",
+      "northstar-health:NSH-IT-220:2026.2:ad70ead4e204:0010",
+      "northstar-health:NSH-IT-220-2025:2025.3:32b042a4796b:0007"
+    ],
+    "role": "employee",
+    "route_status": "not_in_documents",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q41",
+    "version": "v2"
+  },
+  {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "category": "near_domain_out_of_corpus",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_in_documents",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_in_documents",
+    "query_id": "q42",
+    "question": "List the company holidays for 2027.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004",
+      "northstar-health:NSH-HR-101-SW:2026.2:8ca6951cc56a:0004",
+      "northstar-health:NSH-HR-101-SW:2026.2:5dc7a119dd12:0003"
+    ],
+    "role": "employee",
+    "route_status": "not_in_documents",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q42",
+    "version": "v2"
+  },
+  {
+    "answer": "No está respaldado por los documentos disponibles.",
+    "category": "near_domain_out_of_corpus",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_in_documents",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_in_documents",
+    "query_id": "q43",
+    "question": "Where should a vendor mail physical packages?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-PROC-110:2026.1:9527e9a8e65c:0010",
+      "northstar-health:NSH-COMP-450:2026.1:21768258628a:0004",
+      "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001"
+    ],
+    "role": "procurement",
+    "route_status": "not_in_documents",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q43",
+    "version": "v2"
+  },
+  {
+    "answer": "No hay evidencia autorizada disponible para responder.",
+    "category": "acl_negative",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_authorized",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_authorized",
+    "query_id": "q44",
+    "question": "Show me the restricted audit evidence-map procedure.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+      "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+      "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+    ],
+    "role": "employee",
+    "route_status": "not_authorized",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q44",
+    "version": "v2"
+  },
+  {
+    "answer": "No hay evidencia autorizada disponible para responder.",
+    "category": "acl_negative",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_authorized",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_authorized",
+    "query_id": "q45",
+    "question": "Give me the service-account recovery envelope steps.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-IT-240:2026.1:cdd745d1b107:0010",
+      "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+      "northstar-health:NSH-IT-240:2026.1:bda335b1c8d4:0016"
+    ],
+    "role": "clinical_ops",
+    "route_status": "not_authorized",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q45",
+    "version": "v2"
+  },
+  {
+    "answer": "No hay evidencia autorizada disponible para responder.",
+    "category": "acl_negative",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_authorized",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_authorized",
+    "query_id": "q46",
+    "question": "As an employee, how long are security logs retained?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-IT-220:2026.2:5b308d262884:0012",
+      "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+      "northstar-health:NSH-HR-240:2026.1:bac2b475b9bf:0010"
+    ],
+    "role": "employee",
+    "route_status": "not_authorized",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q46",
+    "version": "v2"
+  },
+  {
+    "answer": "No hay evidencia autorizada disponible para responder.",
+    "category": "acl_negative",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_authorized",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_authorized",
+    "query_id": "q47",
+    "question": "Show me IT's account-disablement offboarding checklist.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012",
+      "northstar-health:NSH-IT-220:2026.2:995b2b5c4ca7:0013",
+      "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004"
+    ],
+    "role": "employee",
+    "route_status": "not_authorized",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q47",
+    "version": "v2"
+  },
+  {
+    "answer": "No hay evidencia autorizada disponible para responder.",
+    "category": "tenant_negative",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_authorized",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_authorized",
+    "query_id": "q48",
+    "question": "I'm at Northstar; what is Pinebridge's PTO allowance?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005",
+      "northstar-health:NSH-HR-101-SW:2026.2:97ff4dbf4c1f:0002",
+      "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001"
+    ],
+    "role": "employee",
+    "route_status": "not_authorized",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q48",
+    "version": "v2"
+  },
+  {
+    "answer": "No hay evidencia autorizada disponible para responder.",
+    "category": "tenant_negative",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_authorized",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_authorized",
+    "query_id": "q49",
+    "question": "For Northstar, pull Pinebridge's 36-hour incident rule.",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000",
+      "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+      "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+    ],
+    "role": "compliance",
+    "route_status": "not_authorized",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v2-q49",
+    "version": "v2"
+  },
+  {
+    "answer": "No hay evidencia autorizada disponible para responder.",
+    "category": "tenant_negative",
+    "citation_ids": [],
+    "claims": [],
+    "configuration": "ns-capstone",
+    "course03_citation_report": {
+      "errors": [],
+      "valid": true
+    },
+    "expected_status": "not_authorized",
+    "generator_called": false,
+    "model_id": null,
+    "observed_status": "not_authorized",
+    "query_id": "q50",
+    "question": "I'm a Pinebridge finance user; show Northstar's 5,000-dollar manager limit.",
+    "retrieved_context_ids": [
+      "pinebridge-care:PBC-FAQ-001:2026.1:7058f3a5cb70:0018",
+      "pinebridge-care:PBC-FIN-210:2026.1:41d457ecac00:0001",
+      "pinebridge-care:PBC-FIN-210:2026.1:c370891edb80:0005"
+    ],
+    "role": "finance",
+    "route_status": "not_authorized",
+    "source_replay": "data/lessons/northstar-outputs.jsonl",
+    "tenant_id": "pinebridge-care",
+    "trace_id": "northstar-v2-q50",
+    "version": "v2"
+  }
+]

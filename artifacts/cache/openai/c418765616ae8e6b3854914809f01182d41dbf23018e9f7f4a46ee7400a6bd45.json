@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001842,
+  "input_tokens": 507,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"No. The 48-hour deadline was superseded and is retained only for historical audits; it must not be offered as a current alternative. For a 2025 event, assess it under the rule then in force. Any present-day correction is coordinated through Compliance and linked to the historical case.\",\"claims\":[{\"text\":\"The 48-hour deadline was superseded and is retained only for historical audits, not as a current alternative.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-COMP-310-2025\",\"revision\":\"2025.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002\"}]},{\"text\":\"A 2025 event should be assessed against the rule then in force; present-day corrections are coordinated through Compliance and linked to the historical case.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-COMP-310-2025\",\"revision\":\"2025.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002\"}]}]}",
+  "output_tokens": 267,
+  "parsed": {
+    "answer": "No. The 48-hour deadline was superseded and is retained only for historical audits; it must not be offered as a current alternative. For a 2025 event, assess it under the rule then in force. Any present-day correction is coordinated through Compliance and linked to the historical case.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310-2025",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2025.2",
+            "span_id": "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002"
+          }
+        ],
+        "text": "The 48-hour deadline was superseded and is retained only for historical audits, not as a current alternative."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310-2025",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2025.2",
+            "span_id": "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002"
+          }
+        ],
+        "text": "A 2025 event should be assessed against the rule then in force; present-day corrections are coordinated through Compliance and linked to the historical case."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "c418765616ae8e6b3854914809f01182d41dbf23018e9f7f4a46ee7400a6bd45",
+  "response_id": "resp_0ed212d6d1167232016b109218359087d1a56948087fc304a2"
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001734,
+  "input_tokens": 584,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"NSH-FRM-310 se usa para registrar un incidente operativo que requiere revisión de Compliance. No es intercambiable con un ticket de seguridad, una orden de mantenimiento ni un correo informal a un gerente.\",\"claims\":[{\"text\":\"NSH-FRM-310 registra un incidente operativo que requiere revisión de Compliance.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008\"}]},{\"text\":\"NSH-FRM-310 no es intercambiable con un ticket de seguridad, una orden de mantenimiento ni un correo informal a un gerente.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008\"}]}]}",
+  "output_tokens": 230,
+  "parsed": {
+    "answer": "NSH-FRM-310 se usa para registrar un incidente operativo que requiere revisión de Compliance. No es intercambiable con un ticket de seguridad, una orden de mantenimiento ni un correo informal a un gerente.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008"
+          }
+        ],
+        "text": "NSH-FRM-310 registra un incidente operativo que requiere revisión de Compliance."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008"
+          }
+        ],
+        "text": "NSH-FRM-310 no es intercambiable con un ticket de seguridad, una orden de mantenimiento ni un correo informal a un gerente."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "b0f600477a1b58c5b970f5f9dbe046a9219ef2409520a485de89f4e451c7c241",
+  "response_id": "resp_06359078a92859a2016b1091fbae4087d18b22736fe155f6d1"
+}

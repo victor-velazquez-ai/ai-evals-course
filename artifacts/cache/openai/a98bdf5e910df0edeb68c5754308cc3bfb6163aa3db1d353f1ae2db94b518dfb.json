@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000107,
+  "input_tokens": 530,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"OPS-S2 debe ser reconocido dentro de 30 minutos.\",\"claims\":[{\"text\":\"El responsable principal debe reconocer OPS-S2 dentro de 30 minutos.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-470\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-OPS-470:2026.1:385c7a26437b:0005\"}]}]}",
+  "output_tokens": 108,
+  "parsed": {
+    "answer": "OPS-S2 debe ser reconocido dentro de 30 minutos.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-470",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-470:2026.1:385c7a26437b:0005"
+          }
+        ],
+        "text": "El responsable principal debe reconocer OPS-S2 dentro de 30 minutos."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "a98bdf5e910df0edeb68c5754308cc3bfb6163aa3db1d353f1ae2db94b518dfb",
+  "response_id": "resp_03a22a0c881af01d016b109210e95087d1b9f9100d197fb799"
+}

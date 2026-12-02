@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1796,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0004424,
+  "input_tokens": 1799,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context provides final closeout requirements, including restoration acceptance, required log fields, ownership and due dates for open items, repository storage, and restrictions on attachments. It does not provide the opening or EHR downtime checkpoints described in the answer, so it only partially supports the requested summary.\",\"verdict\":1}",
+  "output_tokens": 76,
+  "parsed": {
+    "reason": "The context provides final closeout requirements, including restoration acceptance, required log fields, ownership and due dates for open items, repository storage, and restrictions on attachments. It does not provide the opening or EHR downtime checkpoints described in the answer, so it only partially supports the requested summary.",
+    "verdict": 1
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "eabc2cd8ffa1bf672aa272cb94a12d5df37de38680274be74c19b17fd070af36",
+  "response_id": "resp_078eae88c0e7cff7016b10957497b087d1a9b2098cd8e53a64"
+}

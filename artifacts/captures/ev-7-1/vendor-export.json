@@ -153,10 +153,10 @@
     ],
     "runs": [
       {
-        "dataset_run_id": "20c8c28069519b55",
-        "dataset_run_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=20c8c28069519b55",
-        "experiment_id": "20c8c28069519b55",
-        "experiment_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=20c8c28069519b55",
+        "dataset_run_id": "5f5edb386fa28273",
+        "dataset_run_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=5f5edb386fa28273",
+        "experiment_id": "5f5edb386fa28273",
+        "experiment_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=5f5edb386fa28273",
         "scores": [
           {
             "contract_pass": true,
@@ -175,11 +175,11 @@
             "query_id": "q04"
           },
           {
-            "contract_pass": false,
+            "contract_pass": true,
             "query_id": "q05"
           },
           {
-            "contract_pass": true,
+            "contract_pass": false,
             "query_id": "q06"
           },
           {
@@ -208,29 +208,29 @@
           }
         ],
         "trace_ids": [
-          "cc6df28ef04d50a37402290e6fac8575",
-          "17b9e22b5e1e2b16c6a755cb38fd4b31",
-          "893373913cb516474ca82d558236d5db",
-          "bbd8b05db029fea772cc624d277954c3",
-          "e44cd2f4719e9a099850bddae7f2f80a",
-          "cf939001ab028389a2cd5303c8e31d26",
-          "dfe1acfe4e9eae7654c3f659c5f43e4a",
-          "46bd5f18a86e1f23731b527ea3de75ad",
-          "cc5cda27ab568b004579a848d52b2012",
-          "db8d099a393f99ee84b36d786a22bcb5",
-          "3379888323d883a7b9561b3b5f294b11",
-          "1c2a7024b4359f4b44e613886704daeb"
+          "a0b15f78b128ec15c6f9f2b66ed5b31f",
+          "bbde7b432cb415c30afb4f101eee0ad0",
+          "66167db205e9e3844c75e332c1c3fbbd",
+          "1fbed277e3d7dd54c7b82dd56dfbf679",
+          "7f0fde62076dd0540502916578a81e92",
+          "7634f68b4ac8be432997b0b8d3a5b27d",
+          "86376e1da7f68be91af5d74cc2ecd9f2",
+          "2041902c6a35d47ad2e4517883fcaf33",
+          "3c822fe5bd8c077e568a1cda83c0d44e",
+          "a2104d6042a799fca479699ab3a827c5",
+          "d4e6157a45c5d51976914b063f6d6f61",
+          "8e7d4665b70bdbd4d95a2d0789f5e281"
         ],
         "version": "v1"
       },
       {
-        "dataset_run_id": "6d2fc6f9194b29f5",
-        "dataset_run_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=6d2fc6f9194b29f5",
-        "experiment_id": "6d2fc6f9194b29f5",
-        "experiment_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=6d2fc6f9194b29f5",
+        "dataset_run_id": "9873e2f914501b94",
+        "dataset_run_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=9873e2f914501b94",
+        "experiment_id": "9873e2f914501b94",
+        "experiment_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=9873e2f914501b94",
         "scores": [
           {
-            "contract_pass": true,
+            "contract_pass": false,
             "query_id": "q01"
           },
           {
@@ -274,23 +274,23 @@
             "query_id": "q11"
           },
           {
-            "contract_pass": false,
+            "contract_pass": true,
             "query_id": "q12"
           }
         ],
         "trace_ids": [
-          "54218e48c99faba6ced01ef14d0c2fde",
-          "0975880c3e038eba33f50395bcbe4129",
-          "f0078abbeff279888085edc0c856f97e",
-          "1818444f347d0a4ed7a9635c07f2133b",
-          "444ddd04e7182daff250b423913f6bc2",
-          "1523a9ebc20572b9917b9dcd92577b25",
-          "06409cb5c7b493245fd65ff0df9e1de3",
-          "ff3ae9bb9118f0648d6b8003dd816205",
-          "28ed17a9ed167fc3039b3ea6185f4f20",
-          "6aa9afd7def6d676b5e064a38dc7aba1",
-          "5ee5f15e4322eb127953aff6aaadda00",
-          "df5945da84253836e7f8f9227eb156a5"
+          "c2cc4f3774b43fde91218daf4936c0cf",
+          "4761a2780eb954c254bb267df824ed80",
+          "edae22faf4fdeac6b63657323d279ad1",
+          "97b343b95fa85085f35eca18906cf5f9",
+          "1f9a2df5deaf52d5aad35616a9dd09d0",
+          "05789cb07a08543a2000bc10bb1111ef",
+          "5422cb58d8affe2b14c9fe310f104812",
+          "f3a107ca55cbff59929c969d0aaf8156",
+          "c73b1cff665f79d7e55d2b82d93f6afe",
+          "ca4ef5a8fa37db790ce2f222444af324",
+          "fef69bbcf00799ce852af43be46502a0",
+          "9d32ab4d4aaaa6573d41e186503dc721"
         ],
         "version": "v2"
       }
@@ -303,166 +303,166 @@
     "dataset_name": "ev-course-07-portable-v1",
     "runs": [
       {
-        "experiment_id": "2103fda6-c510-4f0d-bb2e-179f2dd4b7f0",
-        "experiment_name": "ev-northstar-v1-dd36e748",
-        "experiment_url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=2103fda6-c510-4f0d-bb2e-179f2dd4b7f0",
+        "experiment_id": "ac84374b-9761-4e26-8344-7f33c263c7c5",
+        "experiment_name": "ev-northstar-v1-dd0a5368",
+        "experiment_url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=ac84374b-9761-4e26-8344-7f33c263c7c5",
         "scores": [
           {
             "contract_pass": true,
             "query_id": "q01",
-            "trace_id": "01a23854-33f2-7b08-9f5c-0364027749d3"
+            "trace_id": "01a238cb-135c-714a-aa68-fa377a3783be"
           },
           {
             "contract_pass": true,
             "query_id": "q02",
-            "trace_id": "01a23854-349f-72ed-b00f-1ddb4d30bacc"
+            "trace_id": "01a238cb-13e1-7f7f-aa77-1d5542c1b23c"
           },
           {
             "contract_pass": true,
             "query_id": "q12",
-            "trace_id": "01a23854-349f-7cbf-bcdd-3e195dcc37eb"
+            "trace_id": "01a238cb-13e2-7323-9f3b-3fb4fa35cbc7"
           },
           {
             "contract_pass": true,
             "query_id": "q07",
-            "trace_id": "01a23854-349f-741b-824f-4e8746b08e03"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q09",
-            "trace_id": "01a23854-34a0-7197-a02a-e5d37627c9f6"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q10",
-            "trace_id": "01a23854-34a1-7c49-af94-4791832c216a"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q06",
-            "trace_id": "01a23854-34a1-7652-b566-79322b809dbd"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q11",
-            "trace_id": "01a23854-34a1-7a35-abbf-578401595940"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q04",
-            "trace_id": "01a23854-34a1-7e96-820f-966170c41296"
-          },
-          {
-            "contract_pass": false,
-            "query_id": "q05",
-            "trace_id": "01a23854-34a0-7a53-bd5c-02a9d690a473"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q08",
-            "trace_id": "01a23854-34a0-7e9a-ace6-0f99cf54cceb"
+            "trace_id": "01a238cb-13e3-70cd-b3cf-a02b2487180c"
           },
           {
             "contract_pass": true,
             "query_id": "q03",
-            "trace_id": "01a23854-34a0-7f69-9a88-7f0e81abd820"
+            "trace_id": "01a238cb-13e3-7632-bad3-e5b49cc3e26a"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q05",
+            "trace_id": "01a238cb-13e4-733c-8f65-cd2669c05a48"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q08",
+            "trace_id": "01a238cb-13e4-78d7-8dd6-4ad7d379341e"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q09",
+            "trace_id": "01a238cb-13e5-7d14-bb9f-d3ab3232475b"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q11",
+            "trace_id": "01a238cb-13e6-7cd8-9ccd-a245841f7fa0"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q10",
+            "trace_id": "01a238cb-13e6-7888-8a7d-15c55f4e439f"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q04",
+            "trace_id": "01a238cb-13e7-711e-99a1-754ff264aa08"
+          },
+          {
+            "contract_pass": false,
+            "query_id": "q06",
+            "trace_id": "01a238cb-13e7-7108-836f-4dc006ac8127"
           }
         ],
         "trace_ids": [
-          "01a23854-33f2-7b08-9f5c-0364027749d3",
-          "01a23854-349f-72ed-b00f-1ddb4d30bacc",
-          "01a23854-349f-7cbf-bcdd-3e195dcc37eb",
-          "01a23854-349f-741b-824f-4e8746b08e03",
-          "01a23854-34a0-7197-a02a-e5d37627c9f6",
-          "01a23854-34a1-7c49-af94-4791832c216a",
-          "01a23854-34a1-7652-b566-79322b809dbd",
-          "01a23854-34a1-7a35-abbf-578401595940",
-          "01a23854-34a1-7e96-820f-966170c41296",
-          "01a23854-34a0-7a53-bd5c-02a9d690a473",
-          "01a23854-34a0-7e9a-ace6-0f99cf54cceb",
-          "01a23854-34a0-7f69-9a88-7f0e81abd820"
+          "01a238cb-135c-714a-aa68-fa377a3783be",
+          "01a238cb-13e1-7f7f-aa77-1d5542c1b23c",
+          "01a238cb-13e2-7323-9f3b-3fb4fa35cbc7",
+          "01a238cb-13e3-70cd-b3cf-a02b2487180c",
+          "01a238cb-13e3-7632-bad3-e5b49cc3e26a",
+          "01a238cb-13e4-733c-8f65-cd2669c05a48",
+          "01a238cb-13e4-78d7-8dd6-4ad7d379341e",
+          "01a238cb-13e5-7d14-bb9f-d3ab3232475b",
+          "01a238cb-13e6-7cd8-9ccd-a245841f7fa0",
+          "01a238cb-13e6-7888-8a7d-15c55f4e439f",
+          "01a238cb-13e7-711e-99a1-754ff264aa08",
+          "01a238cb-13e7-7108-836f-4dc006ac8127"
         ],
         "version": "v1"
       },
       {
-        "experiment_id": "1d077855-3e6a-4902-be1f-d09ec1bd9833",
-        "experiment_name": "ev-northstar-v2-b56f2946",
-        "experiment_url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=1d077855-3e6a-4902-be1f-d09ec1bd9833",
+        "experiment_id": "b2ba228f-32ce-4b6c-aebf-acb839c58e02",
+        "experiment_name": "ev-northstar-v2-a9f56478",
+        "experiment_url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=b2ba228f-32ce-4b6c-aebf-acb839c58e02",
         "scores": [
           {
-            "contract_pass": true,
-            "query_id": "q01",
-            "trace_id": "01a23854-3de9-729b-84e8-7dd02a6434d7"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q02",
-            "trace_id": "01a23854-3de9-7b61-ae38-c98b58d51a0e"
-          },
-          {
             "contract_pass": false,
-            "query_id": "q12",
-            "trace_id": "01a23854-3de9-75a8-8d69-642d771c0741"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q07",
-            "trace_id": "01a23854-3de9-717c-ad05-94605d882b16"
+            "query_id": "q01",
+            "trace_id": "01a238cb-20ae-7d72-be24-6d8375f8992e"
           },
           {
             "contract_pass": true,
             "query_id": "q03",
-            "trace_id": "01a23854-3deb-7c33-8d3f-aa6969e48c64"
+            "trace_id": "01a238cb-20b2-7eb5-a4d6-6afeaa679885"
           },
           {
             "contract_pass": true,
-            "query_id": "q05",
-            "trace_id": "01a23854-3deb-7487-8e4d-a350b16f3e4a"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q08",
-            "trace_id": "01a23854-3deb-7a14-ace5-d4399893fbfa"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q09",
-            "trace_id": "01a23854-3deb-77b2-8b63-190bfb5e832f"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q11",
-            "trace_id": "01a23854-3deb-7298-8307-ed7a9e3e96c7"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q10",
-            "trace_id": "01a23854-3deb-7ebf-a7e3-83f0bb772ff6"
-          },
-          {
-            "contract_pass": true,
-            "query_id": "q04",
-            "trace_id": "01a23854-3dec-7204-aa67-12567d7b5427"
+            "query_id": "q12",
+            "trace_id": "01a238cb-20b1-7075-ae08-6f70879ad72e"
           },
           {
             "contract_pass": true,
             "query_id": "q06",
-            "trace_id": "01a23854-3dec-768c-94d9-a77799118a9e"
+            "trace_id": "01a238cb-20b6-7c53-8301-82508cb75612"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q10",
+            "trace_id": "01a238cb-20b5-7a52-b710-e4d3df5480bc"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q11",
+            "trace_id": "01a238cb-20b4-77bc-8a58-560ccbb35605"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q09",
+            "trace_id": "01a238cb-20b4-7c4f-9518-a41084122c95"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q05",
+            "trace_id": "01a238cb-20b2-749c-8275-dd6d568e471e"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q07",
+            "trace_id": "01a238cb-20b1-7534-b442-c392550ebf65"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q02",
+            "trace_id": "01a238cb-20b0-7c43-89ca-34c05215cc58"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q04",
+            "trace_id": "01a238cb-20b5-7550-b676-64f6fee8daf0"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q08",
+            "trace_id": "01a238cb-20b2-712d-bee5-47995b5fd23f"
           }
         ],
         "trace_ids": [
-          "01a23854-3de9-729b-84e8-7dd02a6434d7",
-          "01a23854-3de9-7b61-ae38-c98b58d51a0e",
-          "01a23854-3de9-75a8-8d69-642d771c0741",
-          "01a23854-3de9-717c-ad05-94605d882b16",
-          "01a23854-3deb-7c33-8d3f-aa6969e48c64",
-          "01a23854-3deb-7487-8e4d-a350b16f3e4a",
-          "01a23854-3deb-7a14-ace5-d4399893fbfa",
-          "01a23854-3deb-77b2-8b63-190bfb5e832f",
-          "01a23854-3deb-7298-8307-ed7a9e3e96c7",
-          "01a23854-3deb-7ebf-a7e3-83f0bb772ff6",
-          "01a23854-3dec-7204-aa67-12567d7b5427",
-          "01a23854-3dec-768c-94d9-a77799118a9e"
+          "01a238cb-20ae-7d72-be24-6d8375f8992e",
+          "01a238cb-20b2-7eb5-a4d6-6afeaa679885",
+          "01a238cb-20b1-7075-ae08-6f70879ad72e",
+          "01a238cb-20b6-7c53-8301-82508cb75612",
+          "01a238cb-20b5-7a52-b710-e4d3df5480bc",
+          "01a238cb-20b4-77bc-8a58-560ccbb35605",
+          "01a238cb-20b4-7c4f-9518-a41084122c95",
+          "01a238cb-20b2-749c-8275-dd6d568e471e",
+          "01a238cb-20b1-7534-b442-c392550ebf65",
+          "01a238cb-20b0-7c43-89ca-34c05215cc58",
+          "01a238cb-20b5-7550-b676-64f6fee8daf0",
+          "01a238cb-20b2-712d-bee5-47995b5fd23f"
         ],
         "version": "v2"
       }

@@ -1,0 +1,27 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001355,
+  "input_tokens": 555,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"FAC-RED means closing the affected zone and notifying the Facilities duty lead.\",\"The affected zone is the smallest area that can be closed safely while assessment begins.\",\"For a building event, call the FAC-URGENT hotline.\",\"For a building event, provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location.\",\"If the FAC-URGENT hotline cannot be reached, use the published backup contact.\",\"If the FAC-URGENT hotline cannot be reached, keep the area controlled.\",\"Do not enter a dangerous area to assess equipment.\",\"Do not enter a dangerous area to collect belongings.\",\"Follow posted emergency directions.\",\"Contact public emergency services as appropriate if an immediate threat exists.\"]}",
+  "output_tokens": 160,
+  "parsed": {
+    "statements": [
+      "FAC-RED means closing the affected zone and notifying the Facilities duty lead.",
+      "The affected zone is the smallest area that can be closed safely while assessment begins.",
+      "For a building event, call the FAC-URGENT hotline.",
+      "For a building event, provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location.",
+      "If the FAC-URGENT hotline cannot be reached, use the published backup contact.",
+      "If the FAC-URGENT hotline cannot be reached, keep the area controlled.",
+      "Do not enter a dangerous area to assess equipment.",
+      "Do not enter a dangerous area to collect belongings.",
+      "Follow posted emergency directions.",
+      "Contact public emergency services as appropriate if an immediate threat exists."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "594bd136c856a2f4c508eca035f06605b96e82343a64bffd2b4b5ef3fa91c2f6",
+  "response_id": "resp_0066db6a33c4aa51016b109558b1f887d1a1be744d25755fa7"
+}

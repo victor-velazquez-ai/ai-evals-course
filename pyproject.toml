@@ -50,6 +50,7 @@ markers = [
   "vendor: requiere una cuenta de Langfuse o LangSmith",
   "optional: demostración complementaria",
   "heavy: requiere el lock compartido y memoria disponible",
+  "gate: CI gate predeclarado sobre el candidato; bloquea si no cumple",
 ]
 
 [tool.ruff]

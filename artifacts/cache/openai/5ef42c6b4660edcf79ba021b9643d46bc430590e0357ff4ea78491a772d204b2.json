@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001008,
+  "input_tokens": 433,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Se llama LEARN-HUB, el sitio de capacitación.\",\"claims\":[{\"text\":\"El FAQ llama a LEARN-HUB “the training site” (el sitio de capacitación).\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012\"}]}]}",
+  "output_tokens": 115,
+  "parsed": {
+    "answer": "Se llama LEARN-HUB, el sitio de capacitación.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012"
+          }
+        ],
+        "text": "El FAQ llama a LEARN-HUB “the training site” (el sitio de capacitación)."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "5ef42c6b4660edcf79ba021b9643d46bc430590e0357ff4ea78491a772d204b2",
+  "response_id": "resp_060f9a691fb969b3016b1092e1c10c87d187383f433ce9780b"
+}

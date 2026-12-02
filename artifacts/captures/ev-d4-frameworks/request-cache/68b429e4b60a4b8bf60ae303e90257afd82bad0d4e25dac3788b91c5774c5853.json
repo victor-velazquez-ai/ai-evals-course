@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.2e-05,
+  "input_tokens": 470,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"El contexto no especifica qué función está de guardia en la semana tres.\",\"El ciclo se repite cada cuatro semanas.\",\"El código identifica la semana programada.\"]}",
+  "output_tokens": 50,
+  "parsed": {
+    "statements": [
+      "El contexto no especifica qué función está de guardia en la semana tres.",
+      "El ciclo se repite cada cuatro semanas.",
+      "El código identifica la semana programada."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "68b429e4b60a4b8bf60ae303e90257afd82bad0d4e25dac3788b91c5774c5853",
+  "response_id": "resp_098d22606ba909da016b109597ce4087d1b8b08cc8f9eb8014"
+}

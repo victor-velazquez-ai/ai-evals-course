@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 9.61e-05,
+  "input_tokens": 401,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Use NSH-FRM-130 to replace a lost door card.\",\"claims\":[{\"text\":\"NSH-FRM-130 is the form used to replace a lost badge.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:b20effd0b4eb:0006\"}]}]}",
+  "output_tokens": 112,
+  "parsed": {
+    "answer": "Use NSH-FRM-130 to replace a lost door card.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:b20effd0b4eb:0006"
+          }
+        ],
+        "text": "NSH-FRM-130 is the form used to replace a lost badge."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "5146c8cf3765b0c6f93095739721549c996429c95cc45a4e9ce2f45b32637863",
+  "response_id": "resp_0eff0a4490b3ac36016b1091e8faa887d1bdbcde90a7162cea"
+}

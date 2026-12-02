@@ -1,10 +1,12 @@
 {
-  "ledger_calls": 94,
-  "observed_cost_usd": 0.02411579,
+  "earlier_ragas_run_calls": 75,
+  "earlier_ragas_run_cost_usd": 0.021427345,
+  "earlier_run_note": "Ronda 1 evaluó respuestas de plantilla; sus llamadas siguen en el ledger (incluida una truncada no reconciliada) y no se narran.",
+  "observed_cost_usd": 0.015563275,
   "source_capture_hashes": {
-    "ev-6-1": "617ac37d9048463faae9072479ee12d799bd389f4f2b3367f30f505ffa29cd5d",
-    "ev-6-2": "cae3f5ffb1238da0a3036f4f62ee0824106661c3bc55f407466435dacfe4dece"
+    "ev-6-1": "57b897bee895f225aa7c14796be243d249d2fd7d1a7b4f0a605f51475656117e",
+    "ev-6-2": "1772a9534da1ff92ef3c6e2e42a4228f8fba2365647f551befc51d108b3a2d5d"
   },
-  "unique_cached_responses": 92,
-  "unreconciled_truncated_call": 1
+  "unique_cached_responses": 65,
+  "unique_requests": 65
 }

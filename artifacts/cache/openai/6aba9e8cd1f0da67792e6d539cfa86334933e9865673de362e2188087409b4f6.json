@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001168,
+  "input_tokens": 418,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto autorizado no especifica cuánto puedes reclamar por estacionamiento en el aeropuerto. Indica que las consultas sobre reembolsos de gastos deben dirigirse al equipo responsable.\",\"claims\":[{\"text\":\"El contexto no especifica un importe para reclamar por estacionamiento en el aeropuerto; indica que las consultas sobre reembolsos de gastos deben dirigirse al equipo responsable.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:153c1aa292dc:0005\"}]}]}",
+  "output_tokens": 150,
+  "parsed": {
+    "answer": "El contexto autorizado no especifica cuánto puedes reclamar por estacionamiento en el aeropuerto. Indica que las consultas sobre reembolsos de gastos deben dirigirse al equipo responsable.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:153c1aa292dc:0005"
+          }
+        ],
+        "text": "El contexto no especifica un importe para reclamar por estacionamiento en el aeropuerto; indica que las consultas sobre reembolsos de gastos deben dirigirse al equipo responsable."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6aba9e8cd1f0da67792e6d539cfa86334933e9865673de362e2188087409b4f6",
+  "response_id": "resp_0f31a265942f7b91016b1092ea73f087d18c34fcc2a87f576c"
+}

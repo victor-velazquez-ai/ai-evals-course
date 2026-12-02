@@ -1,0 +1,38 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001693,
+  "input_tokens": 808,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"A Finance Manager approves a standard purchase between USD 5,001 and USD 25,000.\",\"claims\":[{\"text\":\"Standard purchases from USD 5,001 through USD 25,000 require Finance Manager approval.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FIN-210\",\"revision\":\"2026.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001\"},{\"ref\":\"S2\",\"document_id\":\"NSH-PROC-220\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003\"}]}]}",
+  "output_tokens": 177,
+  "parsed": {
+    "answer": "A Finance Manager approves a standard purchase between USD 5,001 and USD 25,000.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          },
+          {
+            "document_id": "NSH-PROC-220",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003"
+          }
+        ],
+        "text": "Standard purchases from USD 5,001 through USD 25,000 require Finance Manager approval."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "4295161a1e7edc6f2ae94014aab1af4b3ea4a15f4c0365ef035e998518ab16d3",
+  "response_id": "resp_0f3d893af27412d7016b10920cd1c487d19b0a3264c1e5e942"
+}

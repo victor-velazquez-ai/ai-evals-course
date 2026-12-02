@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001776,
+  "input_tokens": 496,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El límite anterior era de USD 3.000: un gerente de departamento podía aprobar compras de hasta ese importe si controlaba el presupuesto beneficiado y no tenía conflicto de interés. El contexto no indica cuál es el límite de compra de un gerente para 2026.\",\"claims\":[{\"text\":\"El límite anterior era de USD 3.000, sujeto a que el gerente controlara el presupuesto beneficiado y no tuviera conflicto de interés.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FIN-210-2025\",\"revision\":\"2025.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002\"}]},{\"text\":\"El contexto no especifica el límite de compra de un gerente para 2026.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FIN-210-2025\",\"revision\":\"2025.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002\"}]}]}",
+  "output_tokens": 256,
+  "parsed": {
+    "answer": "El límite anterior era de USD 3.000: un gerente de departamento podía aprobar compras de hasta ese importe si controlaba el presupuesto beneficiado y no tenía conflicto de interés. El contexto no indica cuál es el límite de compra de un gerente para 2026.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210-2025",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2025.1",
+            "span_id": "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002"
+          }
+        ],
+        "text": "El límite anterior era de USD 3.000, sujeto a que el gerente controlara el presupuesto beneficiado y no tuviera conflicto de interés."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210-2025",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2025.1",
+            "span_id": "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002"
+          }
+        ],
+        "text": "El contexto no especifica el límite de compra de un gerente para 2026."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "a03a8ce645c6592c821b47d2c017b6055ecd99882de7740bfda72660dcf281a2",
+  "response_id": "resp_0b3ba29db6263138016b10921c2ed087d1b59d7f418717314c"
+}

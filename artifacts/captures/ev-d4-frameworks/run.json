@@ -4,32 +4,37 @@
   "data_hashes": {
     "calibration_labels": "a91e733a8d68ba7d32a6bb151600a464e98723428027dfb0998940bb681115ec",
     "calibration_v2_outputs": "2f2c50bbceddaa7631d0934e98e8362e3b34882064365ca2961bdf80ff557800",
+    "lesson_meridian_outputs": "b626d51dae2e9b0a63c74545f8b6daac0e2ff01c050849ba1bc9b9e5511dc6df",
+    "lesson_northstar_outputs": "e004e9527282578e30b03100f0a6fd631c76a354f4f63dcdf1de681d63f445da",
+    "lesson_plan": "6037ef142dfea20b9de93a9c7065dd115a595366ee4e4850e716ee6e7ba68770",
     "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
     "meridian_tool_backend": "23e740a2e799124f7a86e6d567e14c4fad55d9239f29289a81f769cd0ff350f7",
     "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
     "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
   },
   "duration_seconds": 0,
+  "earlier_ragas_run_calls": 75,
+  "earlier_ragas_run_cost_usd": 0.021427345,
+  "earlier_run_note": "Ronda 1 evaluó respuestas de plantilla; sus llamadas siguen en el ledger (incluida una truncada no reconciliada) y no se narran.",
   "exit_code": 0,
-  "git_commit": "2154111f13cb4c075e2f7b74f2cb3d59f9708782",
+  "git_commit": "841172fea1a19502b0607634ab8401c983a5812f",
   "git_dirty": true,
   "key_values": {
     "deepeval_cases": 3,
-    "observed_cost_usd": 0.02411579,
+    "observed_cost_usd": 0.015563275,
     "ragas_cases": 8,
     "ragas_metrics": 4
   },
-  "ledger_call_count": 427,
-  "ledger_calls": 94,
-  "ledger_spend_usd": 0.076782035,
+  "ledger_call_count": 527,
+  "ledger_spend_usd": 0.100928165,
   "lesson_id": "ev-d4-frameworks",
   "model_id": "gpt-6-luna",
-  "observed_cost_usd": 0.02411579,
+  "observed_cost_usd": 0.015563275,
   "package_versions": {
     "ai-evals-course": "0.1.0",
     "deepeval": "4.3.7",
     "grpcio": "1.85.4",
-    "langfuse": "not-installed",
+    "langfuse": "5.3.0",
     "langgraph": "1.2.25",
     "langsmith": "0.16.5",
     "openai": "3.62.2",
@@ -42,10 +47,10 @@
   "redaction_status": "passed",
   "schema_version": 1,
   "source_capture_hashes": {
-    "ev-6-1": "617ac37d9048463faae9072479ee12d799bd389f4f2b3367f30f505ffa29cd5d",
-    "ev-6-2": "cae3f5ffb1238da0a3036f4f62ee0824106661c3bc55f407466435dacfe4dece"
+    "ev-6-1": "57b897bee895f225aa7c14796be243d249d2fd7d1a7b4f0a605f51475656117e",
+    "ev-6-2": "1772a9534da1ff92ef3c6e2e42a4228f8fba2365647f551befc51d108b3a2d5d"
   },
-  "timestamp_utc": "2026-12-02T21:15:31.387388+00:00",
-  "unique_cached_responses": 92,
-  "unreconciled_truncated_call": 1
+  "timestamp_utc": "2026-12-02T22:09:45.314381+00:00",
+  "unique_cached_responses": 65,
+  "unique_requests": 65
 }

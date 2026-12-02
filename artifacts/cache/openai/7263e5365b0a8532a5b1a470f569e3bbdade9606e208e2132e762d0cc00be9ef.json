@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001,
+  "input_tokens": 490,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Facilities Duty Lead\",\"claims\":[{\"text\":\"La función con cobertura primaria en la semana 3 es Facilities Duty Lead.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002\"}]}]}",
+  "output_tokens": 102,
+  "parsed": {
+    "answer": "Facilities Duty Lead",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002"
+          }
+        ],
+        "text": "La función con cobertura primaria en la semana 3 es Facilities Duty Lead."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7263e5365b0a8532a5b1a470f569e3bbdade9606e208e2132e762d0cc00be9ef",
+  "response_id": "resp_01820cce11049c7f016b10920e672c87d1a25db1f74767a2ee"
+}

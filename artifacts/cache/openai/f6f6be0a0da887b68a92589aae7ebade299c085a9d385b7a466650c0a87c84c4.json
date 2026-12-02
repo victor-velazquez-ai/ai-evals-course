@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001793,
+  "input_tokens": 648,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto indica que TRN-PHISH-2 se asigna después de fallar una simulación; no especifica qué se asigna después de completar TRN-PHISH-2.\",\"claims\":[{\"text\":\"TRN-PHISH-2 se asigna tras fallar una simulación de phishing.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-TRN-110\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006\"}]},{\"text\":\"El contexto no indica qué se asigna después de completar TRN-PHISH-2.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-TRN-110\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006\"}]}]}",
+  "output_tokens": 229,
+  "parsed": {
+    "answer": "El contexto indica que TRN-PHISH-2 se asigna después de fallar una simulación; no especifica qué se asigna después de completar TRN-PHISH-2.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+          }
+        ],
+        "text": "TRN-PHISH-2 se asigna tras fallar una simulación de phishing."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+          }
+        ],
+        "text": "El contexto no indica qué se asigna después de completar TRN-PHISH-2."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "f6f6be0a0da887b68a92589aae7ebade299c085a9d385b7a466650c0a87c84c4",
+  "response_id": "resp_0c60dc8f8a7b9506016b109206acd087d180518692fa0ac2c1"
+}

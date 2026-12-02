@@ -4,28 +4,33 @@
   "data_hashes": {
     "calibration_labels": "a91e733a8d68ba7d32a6bb151600a464e98723428027dfb0998940bb681115ec",
     "calibration_v2_outputs": "2f2c50bbceddaa7631d0934e98e8362e3b34882064365ca2961bdf80ff557800",
+    "lesson_meridian_outputs": "b626d51dae2e9b0a63c74545f8b6daac0e2ff01c050849ba1bc9b9e5511dc6df",
+    "lesson_northstar_outputs": "e004e9527282578e30b03100f0a6fd631c76a354f4f63dcdf1de681d63f445da",
+    "lesson_plan": "6037ef142dfea20b9de93a9c7065dd115a595366ee4e4850e716ee6e7ba68770",
     "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
     "meridian_tool_backend": "23e740a2e799124f7a86e6d567e14c4fad55d9239f29289a81f769cd0ff350f7",
     "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
     "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
   },
-  "duration_seconds": 7.514942,
+  "duration_seconds": 12.455991,
   "exit_code": 0,
-  "git_commit": "2154111f13cb4c075e2f7b74f2cb3d59f9708782",
+  "git_commit": "841172fea1a19502b0607634ab8401c983a5812f",
   "git_dirty": true,
   "heavy_lock": {
-    "available_memory_mb": 5081.97,
+    "available_memory_mb": 4285.33,
     "minimum_available_mb": 4000.0,
     "operation": "capture-ev-7-2"
   },
   "key_values": {
-    "green_exit_code": 0,
+    "fixed_exit_code": 1,
+    "fixed_gate_message": "regresión crítica: ['MDN-4106']; pass rate Meridian 0.556 < 0.90",
     "live_calls": 0,
-    "red_exit_code": 1,
+    "regressive_exit_code": 1,
+    "regressive_gate_message": "regresión crítica: ['MDN-4106']; pass rate Meridian 0.389 < 0.90",
     "secrets": 0
   },
-  "ledger_call_count": 427,
-  "ledger_spend_usd": 0.076782035,
+  "ledger_call_count": 527,
+  "ledger_spend_usd": 0.100928165,
   "lesson_id": "ev-7-2",
   "live_requested": false,
   "model_id": null,
@@ -33,7 +38,7 @@
     "ai-evals-course": "0.1.0",
     "deepeval": "4.3.7",
     "grpcio": "1.85.4",
-    "langfuse": "not-installed",
+    "langfuse": "5.3.0",
     "langgraph": "1.2.25",
     "langsmith": "0.16.5",
     "openai": "3.62.2",
@@ -45,5 +50,5 @@
   "provider": "none",
   "redaction_status": "passed",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T21:15:02.590762+00:00"
+  "timestamp_utc": "2026-12-02T22:09:26.438703+00:00"
 }

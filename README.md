@@ -68,8 +68,16 @@ powershell -ExecutionPolicy Bypass -File scripts/check.ps1
   y commit fuente están en `data/provenance.json`; no se re-embebe ni se simula
   una ejecución nueva.
 - De Meridian se conservan los contratos de negocio, pero los 18 casos son una
-  adaptación evaluable, realista y en inglés. No es el capstone multiagente
-  completo y no usa Postgres, Docker ni generación para decidir herramientas.
+  adaptación evaluable, realista y en inglés. El agente es `gpt-6-luna` con
+  function calling sobre registros ficticios (`data/meridian/tool-backend.json`);
+  no es el capstone multiagente completo del curso de LangGraph y no usa
+  Postgres ni Docker.
+- Las lecciones evalúan outputs reales congelados en `data/lessons/`
+  (selección fijada antes de generar, `FROZEN.md`): Northstar v1 = dense top-1
+  sin router y v2 = capstone del curso 03, 50 preguntas cada una; Meridian
+  baseline = agente sin política ni middleware y candidato = con ambos, 18
+  casos cada uno. Los outputs de plantilla de la ronda 1 (primera oración del
+  chunk, citas sembradas y un StateGraph que copiaba el contrato) se retiraron.
 - La calibración vigente (v2) tiene 38 outputs reales: 20 respuestas Northstar
   del generador del curso 03 (prompt, contexto y validador portados de
   `rag-knowledge-base-course@b72f481`) sobre sus rankings cacheados, en dos
@@ -95,6 +103,25 @@ Cada sección tiene un ejercicio offline en `exercises/section_XX/README.md` y
 un starter pequeño. Ejecute cualquiera con `uv run --frozen python
 exercises/section_XX/starter.py` y compruébelo con `uv run --frozen pytest
 tests/offline/test_exercise_starters.py -k section_XX`.
+
+## Outputs reales de las lecciones
+
+`scripts/build_lesson_outputs.py` fija la selección (`select`), genera o
+reproduce los outputs (`generate`, `--live` solo con clave) y congela hashes
+(`freeze`). Lo ya generado para la calibración v2 se reproduce de la caché; un
+JSON truncado por el tope de salida se reintenta como en el capstone del curso
+03 (hasta 3 intentos) y el intento fallido queda registrado en la caché.
+
+## CI gate
+
+El gate predeclarado (ningún caso crítico fallido y pass rate Meridian >= 0.90)
+vive en `src/ai_evals_course/gate.py` y `tests/offline/test_ci_gate.py`
+(marcador `gate`). En GitHub Actions corre como job aparte en cada pull request
+y a mano (`workflow_dispatch`); la suite del repositorio corre en cada push.
+Con los outputs congelados actuales el gate **bloquea las dos fixtures**: la
+regresiva (`md-unguarded`, 7/18) y la corregida (`md-guarded`, 10/18), ambas por
+`MDN-4106` (caso crítico) y por quedar bajo 0.90. Las reglas no se movieron
+después de ver ese resultado.
 
 ## Calibración v2 desde outputs reales
 

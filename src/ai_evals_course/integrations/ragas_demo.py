@@ -121,8 +121,14 @@ async def _score(live: bool) -> dict[str, Any]:
             )
         ).to_dict()
         rows.append({"query_id": item["query_id"], "metrics": values})
+    # Costo de esta captura: cada request único que usó, según su respuesta registrada
+    # (en replay la caché conserva el costo observado de la llamada original).
+    unique: dict[str, float] = {}
+    for item in llm.responses + embeddings.responses:
+        unique[item.request_hash] = float(item.cost_usd or 0)
     ledger = OpenAILedger().snapshot()
-    calls = [item for item in ledger["calls"] if item.get("lesson_id") == "ev-6-1"]
+    used = set(unique)
+    calls = [item for item in ledger["calls"] if item.get("request_hash") in used]
     return {
         "framework": "ragas",
         "version": "0.4.4",
@@ -132,8 +138,11 @@ async def _score(live: bool) -> dict[str, Any]:
         "rows": rows,
         "llm_calls": len(llm.responses),
         "embedding_calls": len(embeddings.responses),
-        "cost_usd": round(sum(float(item.get("cost_usd", 0)) for item in calls), 10),
+        "cost_usd": round(sum(unique.values()), 10),
+        "unique_requests": len(unique),
+        "ledger_calls_for_these_requests": len(calls),
         "request_hashes": [item.request_hash for item in llm.responses],
+        "embedding_request_hashes": [item.request_hash for item in embeddings.responses],
         "cache_hits": sum(item.cache_hit for item in llm.responses),
         "model_ids_returned": sorted({item.model_id for item in llm.responses}),
     }

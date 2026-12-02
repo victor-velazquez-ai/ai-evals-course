@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1261,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000377525,
+  "input_tokens": 1264,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[{\"statement\":\"La checklist técnica está en IT-OFF-5.\",\"reason\":\"El contexto indica que IT-OFF-5 contiene la checklist técnica.\",\"verdict\":1},{\"statement\":\"Para obtener instrucciones, contacta a HR/People Operations.\",\"reason\":\"El contexto dice que People Operations coordina las instrucciones y que la FAQ indica contactar a HR.\",\"verdict\":1},{\"statement\":\"IT usa la checklist para desactivar cuentas.\",\"reason\":\"El contexto afirma que IT usa su checklist para desactivar cuentas.\",\"verdict\":1},{\"statement\":\"IT usa la checklist para conciliar dispositivos.\",\"reason\":\"El contexto afirma que IT usa su checklist para conciliar dispositivos.\",\"verdict\":1},{\"statement\":\"IT usa la checklist para completar el manejo técnico.\",\"reason\":\"El contexto afirma que IT usa su checklist para completar el manejo técnico.\",\"verdict\":1}]}",
+  "output_tokens": 187,
+  "parsed": {
+    "statements": [
+      {
+        "reason": "El contexto indica que IT-OFF-5 contiene la checklist técnica.",
+        "statement": "La checklist técnica está en IT-OFF-5.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto dice que People Operations coordina las instrucciones y que la FAQ indica contactar a HR.",
+        "statement": "Para obtener instrucciones, contacta a HR/People Operations.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto afirma que IT usa su checklist para desactivar cuentas.",
+        "statement": "IT usa la checklist para desactivar cuentas.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto afirma que IT usa su checklist para conciliar dispositivos.",
+        "statement": "IT usa la checklist para conciliar dispositivos.",
+        "verdict": 1
+      },
+      {
+        "reason": "El contexto afirma que IT usa su checklist para completar el manejo técnico.",
+        "statement": "IT usa la checklist para completar el manejo técnico.",
+        "verdict": 1
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "746ab040d1a3d4078ffd984acf41bd35305c204e5981eb9df8e27b51255c215b",
+  "response_id": "resp_03059268187d3089016b10958ce6bc87d19b8f336620d2eb1c"
+}

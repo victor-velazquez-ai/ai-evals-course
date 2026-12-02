@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002003,
+  "input_tokens": 643,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El reporte debe enviarse dentro de las 24 horas desde el descubrimiento, incluso si cae en fin de semana o feriado. Si el sistema habitual no está disponible, se usa la vía aprobada para interrupciones y se ingresa el registro final cuando el servicio vuelva.\",\"claims\":[{\"text\":\"Los incidentes operativos que requieren revisión de Compliance deben presentarse dentro de las 24 horas; el plazo comienza al descubrirse los hechos y también corre durante fines de semana y feriados.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-COMP-310\",\"revision\":\"2026.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001\"}]},{\"text\":\"Si el sistema habitual de formularios no está disponible, el reportero debe usar la vía aprobada para interrupciones y completar el registro final cuando el servicio se restablezca.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-COMP-310\",\"revision\":\"2026.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001\"}]}]}",
+  "output_tokens": 272,
+  "parsed": {
+    "answer": "El reporte debe enviarse dentro de las 24 horas desde el descubrimiento, incluso si cae en fin de semana o feriado. Si el sistema habitual no está disponible, se usa la vía aprobada para interrupciones y se ingresa el registro final cuando el servicio vuelva.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+          }
+        ],
+        "text": "Los incidentes operativos que requieren revisión de Compliance deben presentarse dentro de las 24 horas; el plazo comienza al descubrirse los hechos y también corre durante fines de semana y feriados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-310",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+          }
+        ],
+        "text": "Si el sistema habitual de formularios no está disponible, el reportero debe usar la vía aprobada para interrupciones y completar el registro final cuando el servicio se restablezca."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6603b937776289a5692e340234ec594cde759363c40aac918633d6dddb999dcb",
+  "response_id": "resp_0c0112069d27e79c016b1091f3428487d18349a27005c7294d"
+}

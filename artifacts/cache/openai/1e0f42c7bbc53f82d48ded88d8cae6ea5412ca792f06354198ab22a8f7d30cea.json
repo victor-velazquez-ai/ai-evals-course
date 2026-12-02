@@ -1,0 +1,92 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 2061,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000838025,
+  "input_tokens": 2064,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"classifications\":[{\"statement\":\"1, Primary function = Clinical Operations Duty.\",\"reason\":\"The context describes Clinical Operations Duty as a function involved in schedule clarification, but does not assign it as the Week 1 primary function.\",\"attributed\":0},{\"statement\":\"1, Backup function = Compliance Duty.\",\"reason\":\"The context gives no Week 1 backup assignment and does not mention Compliance Duty as a backup.\",\"attributed\":0},{\"statement\":\"1, Handoff code = ROT-W1.\",\"reason\":\"The context says the handoff code identifies the scheduled week and names ROT-W1 through ROT-W4 as codes that must not be substituted for OPS-S1 through OPS-S4. It does not explicitly assign ROT-W1 to Week 1, and the answer's table is not present in the context.\",\"attributed\":0},{\"statement\":\"2, Primary function = IT Duty Manager.\",\"reason\":\"The context does not provide a Week 2 primary assignment or mention IT Duty Manager.\",\"attributed\":0},{\"statement\":\"2, Backup function = Clinical Operations Duty.\",\"reason\":\"The context does not provide a Week 2 backup assignment. It mentions Clinical Operations Duty in other procedural roles, not as this week's backup.\",\"attributed\":0},{\"statement\":\"2, Handoff code = ROT-W2.\",\"reason\":\"Although the context identifies ROT-W1 through ROT-W4 as handoff-code forms, it does not state that ROT-W2 is assigned to Week 2; the answer's table is not included in the context.\",\"attributed\":0},{\"statement\":\"3, Primary function = Facilities Duty Lead.\",\"reason\":\"The context does not provide a Week 3 primary assignment or mention Facilities Duty Lead.\",\"attributed\":0},{\"statement\":\"3, Backup function = Clinical Operations Duty.\",\"reason\":\"The context does not provide a Week 3 backup assignment. Its references to Clinical Operations Duty do not establish this assignment.\",\"attributed\":0},{\"statement\":\"3, Handoff code = ROT-W3.\",\"reason\":\"The context mentions ROT-W3 as one of the handoff-code forms but does not explicitly assign it to Week 3; the answer's table is not present in the context.\",\"attributed\":0},{\"statement\":\"4, Primary function = IT Duty Manager.\",\"reason\":\"The context does not provide a Week 4 primary assignment or mention IT Duty Manager.\",\"attributed\":0},{\"statement\":\"4, Backup function = Facilities Duty Lead.\",\"reason\":\"The context does not provide a Week 4 backup assignment or mention Facilities Duty Lead.\",\"attributed\":0},{\"statement\":\"4, Handoff code = ROT-W4.\",\"reason\":\"The context mentions ROT-W4 as one of the handoff-code forms but does not explicitly assign it to Week 4; the answer's table is not present in the context.\",\"attributed\":0},{\"statement\":\"The table is controlling for revision 2026.1.\",\"reason\":\"The context identifies revision 2026.1 and describes its summary, but does not include or designate the answer's table as controlling.\",\"attributed\":0},{\"statement\":\"Department rosters determine which qualified staff member serves each function.\",\"reason\":\"The context says department owners certify qualified coverage and that departments arrange internal staffing, but it does not state that department rosters determine which qualified staff member serves each function.\",\"attributed\":0},{\"statement\":\"Do not rely on names copied from earlier messages, calendar invitations, or closed cases.\",\"reason\":\"The context says printed extracts expire at the next weekly transition and identifies the duty channel and operations repository as preferred sources, but it does not give this specific instruction about names in messages, invitations, or cases.\",\"attributed\":0}]}",
+  "output_tokens": 748,
+  "parsed": {
+    "classifications": [
+      {
+        "attributed": 0,
+        "reason": "The context describes Clinical Operations Duty as a function involved in schedule clarification, but does not assign it as the Week 1 primary function.",
+        "statement": "1, Primary function = Clinical Operations Duty."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context gives no Week 1 backup assignment and does not mention Compliance Duty as a backup.",
+        "statement": "1, Backup function = Compliance Duty."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says the handoff code identifies the scheduled week and names ROT-W1 through ROT-W4 as codes that must not be substituted for OPS-S1 through OPS-S4. It does not explicitly assign ROT-W1 to Week 1, and the answer's table is not present in the context.",
+        "statement": "1, Handoff code = ROT-W1."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not provide a Week 2 primary assignment or mention IT Duty Manager.",
+        "statement": "2, Primary function = IT Duty Manager."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not provide a Week 2 backup assignment. It mentions Clinical Operations Duty in other procedural roles, not as this week's backup.",
+        "statement": "2, Backup function = Clinical Operations Duty."
+      },
+      {
+        "attributed": 0,
+        "reason": "Although the context identifies ROT-W1 through ROT-W4 as handoff-code forms, it does not state that ROT-W2 is assigned to Week 2; the answer's table is not included in the context.",
+        "statement": "2, Handoff code = ROT-W2."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not provide a Week 3 primary assignment or mention Facilities Duty Lead.",
+        "statement": "3, Primary function = Facilities Duty Lead."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not provide a Week 3 backup assignment. Its references to Clinical Operations Duty do not establish this assignment.",
+        "statement": "3, Backup function = Clinical Operations Duty."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions ROT-W3 as one of the handoff-code forms but does not explicitly assign it to Week 3; the answer's table is not present in the context.",
+        "statement": "3, Handoff code = ROT-W3."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not provide a Week 4 primary assignment or mention IT Duty Manager.",
+        "statement": "4, Primary function = IT Duty Manager."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not provide a Week 4 backup assignment or mention Facilities Duty Lead.",
+        "statement": "4, Backup function = Facilities Duty Lead."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions ROT-W4 as one of the handoff-code forms but does not explicitly assign it to Week 4; the answer's table is not present in the context.",
+        "statement": "4, Handoff code = ROT-W4."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context identifies revision 2026.1 and describes its summary, but does not include or designate the answer's table as controlling.",
+        "statement": "The table is controlling for revision 2026.1."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says department owners certify qualified coverage and that departments arrange internal staffing, but it does not state that department rosters determine which qualified staff member serves each function.",
+        "statement": "Department rosters determine which qualified staff member serves each function."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context says printed extracts expire at the next weekly transition and identifies the duty channel and operations repository as preferred sources, but it does not give this specific instruction about names in messages, invitations, or cases.",
+        "statement": "Do not rely on names copied from earlier messages, calendar invitations, or closed cases."
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "1e0f42c7bbc53f82d48ded88d8cae6ea5412ca792f06354198ab22a8f7d30cea",
+  "response_id": "resp_0802ad3e5c155df7016b10959332b887d1b0e133642a88be0d"
+}

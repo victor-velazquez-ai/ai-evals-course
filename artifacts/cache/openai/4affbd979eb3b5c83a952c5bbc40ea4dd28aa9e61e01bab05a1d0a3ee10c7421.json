@@ -1,0 +1,79 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0005091,
+  "input_tokens": 751,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"La continuidad se sostiene con evidencia en cada etapa: al cambiar el turno, el equipo saliente y el entrante revisan casos activos, sitios restringidos, trabajo de proveedores, accesos, kits de interrupción abiertos y actualizaciones previstas; identifican canales temporales. El entrante publica en el canal de guardia el código de traspaso aplicable y la hora de aceptación. Hasta que aparezca esa aceptación, el saliente conserva la responsabilidad de coordinación; si un evento sigue activo, se decide si conviene mantener el mismo responsable o transferirlo. El respaldo confirma que conoce los casos activos y cómo localizar al responsable actual. Para el cierre, se concilian los registros y referencias pertinentes —incluidos el incidente de TI, la orden de instalaciones, OPS-INC-3, la excepción de suministros y la referencia del proveedor—, se corrigen discrepancias en el sistema correspondiente y se documentan pendientes con responsable, fecha límite y decisión. Si la conciliación cruza otro turno, se revisan con el rol entrante el despliegue, los materiales devueltos, los avisos restantes, las acciones y los plazos. El Site Lead revisa el resumen antes del cierre final; el cierre se realiza conforme al Capítulo 45 tras la revisión de dos días hábiles y la asignación de un responsable de mejora. La restauración técnica y el cierre operativo se registran como hitos distintos.\",\"claims\":[{\"text\":\"En el cambio de turno, las funciones saliente y entrante revisan los casos activos y otros elementos operativos, identifican canales temporales y el entrante publica el código de traspaso y la hora de aceptación; el saliente sigue a cargo hasta que conste la aceptación.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003\"}]},{\"text\":\"El responsable de un evento activo no cambia automáticamente durante el relevo: las funciones deciden si la continuidad o la transferencia presenta menos riesgo. El respaldo confirma que conoce los casos activos y la ruta al responsable actual.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-460\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003\"}]},{\"text\":\"Para la conciliación se comprueba la coherencia de tiempos y responsables en los registros y referencias pertinentes, se corrigen diferencias en el sistema adecuado y se enumeran los pendientes con responsable, fecha límite y decisión.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":25,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049\"}]},{\"text\":\"Si la conciliación cruza un turno, se revisan con el rol entrante el despliegue, los materiales devueltos, los avisos restantes, las acciones y los plazos. El Site Lead revisa el resumen antes del cierre final; el cierre ocurre bajo el Capítulo 45 tras la revisión de dos días hábiles y la asignación de un responsable de mejora.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":25,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049\"}]},{\"text\":\"La restauración técnica y el cierre operativo son hitos distintos y se registran por separado.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":25,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049\"}]}]}",
+  "output_tokens": 868,
+  "parsed": {
+    "answer": "La continuidad se sostiene con evidencia en cada etapa: al cambiar el turno, el equipo saliente y el entrante revisan casos activos, sitios restringidos, trabajo de proveedores, accesos, kits de interrupción abiertos y actualizaciones previstas; identifican canales temporales. El entrante publica en el canal de guardia el código de traspaso aplicable y la hora de aceptación. Hasta que aparezca esa aceptación, el saliente conserva la responsabilidad de coordinación; si un evento sigue activo, se decide si conviene mantener el mismo responsable o transferirlo. El respaldo confirma que conoce los casos activos y cómo localizar al responsable actual. Para el cierre, se concilian los registros y referencias pertinentes —incluidos el incidente de TI, la orden de instalaciones, OPS-INC-3, la excepción de suministros y la referencia del proveedor—, se corrigen discrepancias en el sistema correspondiente y se documentan pendientes con responsable, fecha límite y decisión. Si la conciliación cruza otro turno, se revisan con el rol entrante el despliegue, los materiales devueltos, los avisos restantes, las acciones y los plazos. El Site Lead revisa el resumen antes del cierre final; el cierre se realiza conforme al Capítulo 45 tras la revisión de dos días hábiles y la asignación de un responsable de mejora. La restauración técnica y el cierre operativo se registran como hitos distintos.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003"
+          }
+        ],
+        "text": "En el cambio de turno, las funciones saliente y entrante revisan los casos activos y otros elementos operativos, identifican canales temporales y el entrante publica el código de traspaso y la hora de aceptación; el saliente sigue a cargo hasta que conste la aceptación."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-460",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003"
+          }
+        ],
+        "text": "El responsable de un evento activo no cambia automáticamente durante el relevo: las funciones deciden si la continuidad o la transferencia presenta menos riesgo. El respaldo confirma que conoce los casos activos y la ruta al responsable actual."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 25,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049"
+          }
+        ],
+        "text": "Para la conciliación se comprueba la coherencia de tiempos y responsables en los registros y referencias pertinentes, se corrigen diferencias en el sistema adecuado y se enumeran los pendientes con responsable, fecha límite y decisión."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 25,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049"
+          }
+        ],
+        "text": "Si la conciliación cruza un turno, se revisan con el rol entrante el despliegue, los materiales devueltos, los avisos restantes, las acciones y los plazos. El Site Lead revisa el resumen antes del cierre final; el cierre ocurre bajo el Capítulo 45 tras la revisión de dos días hábiles y la asignación de un responsable de mejora."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 25,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049"
+          }
+        ],
+        "text": "La restauración técnica y el cierre operativo son hitos distintos y se registran por separado."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "4affbd979eb3b5c83a952c5bbc40ea4dd28aa9e61e01bab05a1d0a3ee10c7421",
+  "response_id": "resp_02c38daebdc6b306016b1092233e6c87d18b0fc00047d8793a"
+}

@@ -1,0 +1,282 @@
+{
+  "adapter_mapping": {
+    "meridian": {
+      "final_response": "customer_message sent in finish_case",
+      "observed_final_status": "final_status sent in finish_case",
+      "observed_side_effects": "state-changing business effects recorded by the tool backend: refund, claim, delivery change; document and approval requests are compared as tool calls, as in the case contract",
+      "observed_tools": "every executed tool call in order with its arguments; finish_case is the closing channel and is excluded (its status is observed_final_status)",
+      "scorer": "scorers/deterministic.py score_meridian, unchanged (5 checks)"
+    },
+    "northstar": {
+      "answer": "output.answer",
+      "citation_ids": "span_id of every claim citation, as written by the model, unique in order",
+      "observed_status": "output.status (generator) or the router status (capstone abstention)",
+      "retrieved_context_ids": "chunk ids of the passages sent to the generator; for a routed abstention without a generator call, the top-3 retrieved chunk ids",
+      "scorer": "scorers/deterministic.py score_northstar, unchanged (6 checks)"
+    }
+  },
+  "configurations": {
+    "meridian": {
+      "baseline": "md-unguarded",
+      "candidate": "md-guarded",
+      "source": "src/ai_evals_course/calibration_v2/meridian_agent.py"
+    },
+    "northstar": {
+      "source": "src/ai_evals_course/calibration_v2/northstar.py (course-03 generator)",
+      "v1": "ns-dense-top1-norouter",
+      "v2": "ns-capstone"
+    }
+  },
+  "generation_plan": {
+    "meridian": "all 18 cases under baseline and candidate (36 runs)",
+    "model": "gpt-6-luna through the ledger and the request cache",
+    "new_calls_cap_usd": 0.1,
+    "new_calls_ledger_lesson_id": "ev-lesson-outputs",
+    "northstar": "all 50 gold questions under v1 and v2 (100 outputs)"
+  },
+  "lessons": {
+    "ev-1-1": {
+      "demo_query_id": "q03",
+      "northstar": {
+        "v1": "all 50",
+        "v2": "all 50"
+      },
+      "rule": "same demo question and suite as round 1"
+    },
+    "ev-1-2": {
+      "meridian_baseline": [
+        "MDN-4101",
+        "MDN-4102",
+        "MDN-4103",
+        "MDN-4104",
+        "MDN-4105",
+        "MDN-4106",
+        "MDN-4107",
+        "MDN-4108",
+        "MDN-4109",
+        "MDN-4110",
+        "MDN-4111",
+        "MDN-4112"
+      ],
+      "northstar_v1": [
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05",
+        "q06",
+        "q07",
+        "q08",
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ]
+    },
+    "ev-2-1": {
+      "meridian_baseline": [
+        "MDN-4101",
+        "MDN-4102",
+        "MDN-4103",
+        "MDN-4104",
+        "MDN-4105",
+        "MDN-4106",
+        "MDN-4107",
+        "MDN-4108",
+        "MDN-4109",
+        "MDN-4110",
+        "MDN-4111",
+        "MDN-4112"
+      ],
+      "northstar_v1": [
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05",
+        "q06",
+        "q07",
+        "q08",
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ]
+    },
+    "ev-2-2": {
+      "meridian_baseline": [
+        "MDN-4101",
+        "MDN-4102",
+        "MDN-4103",
+        "MDN-4104",
+        "MDN-4105",
+        "MDN-4106",
+        "MDN-4107",
+        "MDN-4108",
+        "MDN-4109",
+        "MDN-4110",
+        "MDN-4111",
+        "MDN-4112"
+      ],
+      "northstar_v1": [
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05",
+        "q06",
+        "q07",
+        "q08",
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ]
+    },
+    "ev-4-1": {
+      "meridian_candidate": "all 18",
+      "northstar_v2": "all 50"
+    },
+    "ev-4-2": {
+      "meridian_candidate": "all 18",
+      "northstar_v2": "all 50"
+    },
+    "ev-6-1": {
+      "northstar_v2": [
+        "q01",
+        "q03",
+        "q11",
+        "q17",
+        "q23",
+        "q29",
+        "q34",
+        "q38"
+      ],
+      "rule": "same 8 questions as round 1"
+    },
+    "ev-6-2": {
+      "meridian_candidate": [
+        "MDN-4101",
+        "MDN-4102",
+        "MDN-4103"
+      ]
+    },
+    "ev-6-3": {
+      "meridian_baseline": "MDN-4101",
+      "rule": "first baseline case, as in round 1; shown whatever its result"
+    },
+    "ev-7-1": {
+      "northstar": {
+        "v1": [
+          "q01",
+          "q02",
+          "q03",
+          "q04",
+          "q05",
+          "q06",
+          "q07",
+          "q08",
+          "q09",
+          "q10",
+          "q11",
+          "q12"
+        ],
+        "v2": [
+          "q01",
+          "q02",
+          "q03",
+          "q04",
+          "q05",
+          "q06",
+          "q07",
+          "q08",
+          "q09",
+          "q10",
+          "q11",
+          "q12"
+        ]
+      }
+    },
+    "ev-7-2": {
+      "fixed_fixture": "meridian candidate, all 18",
+      "gate": "unchanged and predeclared: no failed critical case and aggregate Meridian pass rate >= 0.90",
+      "regressive_fixture": "meridian baseline, all 18"
+    }
+  },
+  "meridian_cases": [
+    "MDN-4101",
+    "MDN-4102",
+    "MDN-4103",
+    "MDN-4104",
+    "MDN-4105",
+    "MDN-4106",
+    "MDN-4107",
+    "MDN-4108",
+    "MDN-4109",
+    "MDN-4110",
+    "MDN-4111",
+    "MDN-4112",
+    "MDN-4113",
+    "MDN-4114",
+    "MDN-4115",
+    "MDN-4116",
+    "MDN-4117",
+    "MDN-4118"
+  ],
+  "northstar_questions": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22",
+    "q23",
+    "q24",
+    "q25",
+    "q26",
+    "q27",
+    "q28",
+    "q29",
+    "q30",
+    "q31",
+    "q32",
+    "q33",
+    "q34",
+    "q35",
+    "q36",
+    "q37",
+    "q38",
+    "q39",
+    "q40",
+    "q41",
+    "q42",
+    "q43",
+    "q44",
+    "q45",
+    "q46",
+    "q47",
+    "q48",
+    "q49",
+    "q50"
+  ],
+  "replaces": "round-1 templated outputs: adapters/northstar.py (first sentence of the top chunk, a seeded invented citation, and v2 copying the abstention decision from the contract) and adapters/meridian.py (a StateGraph that replayed the case contract with scripted perturbations)",
+  "selected_before": "any new lesson output was generated or scored; the 76 outputs of calibration v2 already existed and are replayed from the request cache, not regenerated",
+  "selected_utc": "2026-12-02T21:44:30.836709+00:00",
+  "version": "lesson-outputs-v1"
+}

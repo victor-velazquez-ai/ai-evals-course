@@ -1,5 +1,5 @@
 ev-6-1 · REPLAY · caché por request hash
 RAGAS 0.4.4 Collections API
-n=8, métricas=4, llamadas LLM=88
-Costo observado ledger=US$0.02411579
-Duración: 6.091s
+n=8, métricas=4, llamadas LLM=65
+Costo observado ledger=US$0.01556327
+Duración: 6.803s

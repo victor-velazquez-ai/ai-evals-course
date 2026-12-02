@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.55e-05,
+  "input_tokens": 580,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"question\":\"¿Qué función está de guardia en la semana tres?\",\"noncommittal\":1}",
+  "output_tokens": 35,
+  "parsed": {
+    "noncommittal": 1,
+    "question": "¿Qué función está de guardia en la semana tres?"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "120e217c73fb92db143192e4a54e9de9453f3d7061c2c79bea9e63d359c2f2ee",
+  "response_id": "resp_0512a29482952ede016b10959a4f0487d18f6339152f6a403d"
+}

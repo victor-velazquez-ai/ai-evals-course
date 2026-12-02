@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002178,
+  "input_tokens": 818,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"La regla actual indica que los portátiles y las credenciales deben entregarse en un plazo de 5 días hábiles después del último día laborable del empleado, salvo que People Operations dé por escrito una instrucción anterior para una separación urgente. Una entrega en el sitio el último día también cumple el requisito si la función receptora registra los artículos.\",\"claims\":[{\"text\":\"Los portátiles y las credenciales deben entregarse en un plazo de 5 días hábiles después del último día laborable, salvo instrucción escrita anterior de People Operations para una separación urgente.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-HR-240\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005\"}]},{\"text\":\"La entrega en el sitio el último día cumple el requisito si la función receptora registra los artículos.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-HR-240\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005\"}]}]}",
+  "output_tokens": 272,
+  "parsed": {
+    "answer": "La regla actual indica que los portátiles y las credenciales deben entregarse en un plazo de 5 días hábiles después del último día laborable del empleado, salvo que People Operations dé por escrito una instrucción anterior para una separación urgente. Una entrega en el sitio el último día también cumple el requisito si la función receptora registra los artículos.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-240",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+          }
+        ],
+        "text": "Los portátiles y las credenciales deben entregarse en un plazo de 5 días hábiles después del último día laborable, salvo instrucción escrita anterior de People Operations para una separación urgente."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-240",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+          }
+        ],
+        "text": "La entrega en el sitio el último día cumple el requisito si la función receptora registra los artículos."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e326f3a1801fc7f6bdf30a5e11a91bc8f9b9e5f7688158a15cdfa55835a38a9a",
+  "response_id": "resp_0216967e55d68dc8016b10921602f087d1a7ac90111b7789b1"
+}

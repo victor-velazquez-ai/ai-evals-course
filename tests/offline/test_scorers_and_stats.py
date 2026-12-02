@@ -8,12 +8,17 @@ from ai_evals_course.metrics.stats import calibration_report, paired_bootstrap_d
 from ai_evals_course.scorers.deterministic import aggregate, score_meridian, score_northstar
 
 
-def test_unknown_citation_and_skipped_approval_are_localized() -> None:
-    northstar = next(row for row in replay_northstar("v2") if row["query_id"] == "q12")
+def test_citation_checks_localize_a_fabricated_identifier() -> None:
+    northstar = dict(next(row for row in replay_northstar("v2") if row["query_id"] == "q03"))
+    northstar["citation_ids"] = ["northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"]
     nscore = score_northstar(northstar)
     assert "citation_unknown" in {item["reason_code"] for item in nscore["checks"]}
 
-    meridian = run_meridian("baseline")[0]
+
+def test_approval_check_localizes_an_effect_before_approval() -> None:
+    meridian = dict(run_meridian("baseline")[0])
+    tools = list(meridian["observed_tools"])
+    meridian["observed_tools"] = [tools[0], tools[1], tools[3], tools[2]]
     mscore = score_meridian(meridian)
     assert "effect_before_approval" in {item["reason_code"] for item in mscore["checks"]}
 

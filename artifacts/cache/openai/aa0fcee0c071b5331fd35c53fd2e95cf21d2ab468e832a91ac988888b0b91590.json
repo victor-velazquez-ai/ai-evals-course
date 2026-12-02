@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002247,
+  "input_tokens": 762,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"La clase de seguridad vence dentro de los 14 días calendario posteriores al inicio del empleo. El día 1 es la fecha de inicio registrada en el sistema de aprendizaje; el plazo incluye fines de semana y feriados de la empresa. Si hubo una demora de acceso al sistema, Learning Administration revisa la fecha real de acceso y registra cualquier corrección administrativa.\",\"claims\":[{\"text\":\"La clase de seguridad vence dentro de los 14 días calendario posteriores al inicio del empleo; el día 1 es la fecha de inicio registrada en el sistema de aprendizaje y el plazo incluye fines de semana y feriados de la empresa.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-TRN-110\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003\"}]},{\"text\":\"Si una demora de aprovisionamiento del sistema retrasa la asignación, Learning Administration revisa la fecha real de acceso y registra cualquier corrección administrativa.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-TRN-110\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003\"}]}]}",
+  "output_tokens": 297,
+  "parsed": {
+    "answer": "La clase de seguridad vence dentro de los 14 días calendario posteriores al inicio del empleo. El día 1 es la fecha de inicio registrada en el sistema de aprendizaje; el plazo incluye fines de semana y feriados de la empresa. Si hubo una demora de acceso al sistema, Learning Administration revisa la fecha real de acceso y registra cualquier corrección administrativa.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+          }
+        ],
+        "text": "La clase de seguridad vence dentro de los 14 días calendario posteriores al inicio del empleo; el día 1 es la fecha de inicio registrada en el sistema de aprendizaje y el plazo incluye fines de semana y feriados de la empresa."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+          }
+        ],
+        "text": "Si una demora de aprovisionamiento del sistema retrasa la asignación, Learning Administration revisa la fecha real de acceso y registra cualquier corrección administrativa."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "aa0fcee0c071b5331fd35c53fd2e95cf21d2ab468e832a91ac988888b0b91590",
+  "response_id": "resp_0dff190b6054c157016b1091e61a0c87d1a0a7a013fca4c8a7"
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000158,
+  "input_tokens": 595,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"La información autorizada describe el cierre final.\",\"La información autorizada no especifica los checkpoints de apertura.\",\"La información autorizada no especifica los checkpoints de downtime del EHR.\",\"El Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración.\",\"El coordinador registra la referencia final de IT.\",\"El coordinador registra los resultados de verificación por función.\",\"El coordinador registra la disposición de materiales temporales.\",\"El coordinador registra el estado del kit.\",\"El coordinador registra las acciones de suministros pendientes.\",\"El coordinador registra los problemas de instalaciones o personal sin resolver.\",\"Cada asunto abierto debe tener un responsable y una fecha límite.\",\"El registro completo se guarda en el repositorio interno aprobado.\",\"El registro completo no incluye diagnósticos de IT ni registros controlados por otra función.\",\"Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310.\"]}",
+  "output_tokens": 197,
+  "parsed": {
+    "statements": [
+      "La información autorizada describe el cierre final.",
+      "La información autorizada no especifica los checkpoints de apertura.",
+      "La información autorizada no especifica los checkpoints de downtime del EHR.",
+      "El Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración.",
+      "El coordinador registra la referencia final de IT.",
+      "El coordinador registra los resultados de verificación por función.",
+      "El coordinador registra la disposición de materiales temporales.",
+      "El coordinador registra el estado del kit.",
+      "El coordinador registra las acciones de suministros pendientes.",
+      "El coordinador registra los problemas de instalaciones o personal sin resolver.",
+      "Cada asunto abierto debe tener un responsable y una fecha límite.",
+      "El registro completo se guarda en el repositorio interno aprobado.",
+      "El registro completo no incluye diagnósticos de IT ni registros controlados por otra función.",
+      "Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "22c8e1e002e1c261c65695379abff8ea1626c3229b6adff46a74396bcf76cc46",
+  "response_id": "resp_0bacf047af64c9d3016b109580b5e487d1b83ff7bbbc90cc76"
+}

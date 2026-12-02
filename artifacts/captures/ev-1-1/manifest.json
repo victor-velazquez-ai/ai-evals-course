@@ -6,14 +6,14 @@
       "sha256": "32e5ab0568e69775cc3363f2aad7a101955626c29707520883c3e026cb963724"
     },
     {
-      "bytes": 2210,
+      "bytes": 4304,
       "path": "demo-vs-suite.json",
-      "sha256": "694d6f2593a23ce134b6e1679753996398ce244c1290bba77f0b3870728ef55c"
+      "sha256": "4139ea12a923bc3815eeafd2da53d5eeaacd4835053997bd515aca05603a7018"
     },
     {
-      "bytes": 1693,
+      "bytes": 1970,
       "path": "run.json",
-      "sha256": "8a1c9a8f41ec620f39942850d2753f96f7f19d8883fcfa86133e38ab56df241f"
+      "sha256": "e2e024bec30a4d90d13c9f6a6d3224adcc7b9d636b6aeaf983f5eaa26ab522a5"
     },
     {
       "bytes": 0,
@@ -21,26 +21,36 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 186,
+      "bytes": 289,
       "path": "stdout.ansi",
-      "sha256": "1040ed68b7bccd09d422cf65e945b7276cea7100235351c712324589d5f9264a"
+      "sha256": "f6cb4e75043a3fb06104da4097c52377b38f3795531a55dc9ad6806224ee6956"
     },
     {
-      "bytes": 175,
+      "bytes": 278,
       "path": "stdout.txt",
-      "sha256": "b4de56d2b62dcce8a45f1006b7bb91fc07439e41f6b546e6c98d9fd58e1406fa"
+      "sha256": "2b049de71893ec93903603239edbdbdad76fe1606a51c514c02900c3f520aa5a"
     },
     {
-      "bytes": 90790,
+      "bytes": 104743,
+      "path": "v1-outputs.json",
+      "sha256": "96049f59eecdb976a76dfcaa7c3c5d3cd06c43789b9a74afa9f4092d1d9ad981"
+    },
+    {
+      "bytes": 79875,
       "path": "v1-scores.json",
-      "sha256": "a9ab0aca2f950be2b4b73533e651580eb155ed8cd49e969d1dfbec99b24625ae"
+      "sha256": "ca8d947690210d62cf7ca0066d571bb949d9537ac4d0b5a87b723f574279f525"
     },
     {
-      "bytes": 90776,
+      "bytes": 99331,
+      "path": "v2-outputs.json",
+      "sha256": "8ed5be38cc6734c676e44c2bdb3104d683312560ca651ee883354d9df8a276f0"
+    },
+    {
+      "bytes": 84096,
       "path": "v2-scores.json",
-      "sha256": "8cadae346691cca9b23f7a883598dfeb3c2b2fee8f464eb9088ef5a606ceec33"
+      "sha256": "f6b267389070389ac4aa6d8797ed07300f5abe93a8aa0c05b64f5bf04fb6818a"
     }
   ],
-  "package_sha256": "ac624221c7fe1923d98b8f8e6e2f93e8e0e9761d48f5ca318ce14976f9ea6d87",
+  "package_sha256": "e608a400c30573528ce1ca795071b92674fc72e6a25aa2df0c1f34915e3a0fc6",
   "schema_version": 1
 }

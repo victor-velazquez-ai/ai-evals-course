@@ -1,0 +1,103 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0005783,
+  "input_tokens": 743,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El manual incorpora al coordinador mediante una lista de verificación de onboarding, observación de la apertura, ejercicio de traspaso, revisión de casos, simulación supervisada y aprobación del gerente. La capacitación incluye el simulacro trimestral TRN-OPS-9, que evalúa únicamente la coordinación operativa con datos ficticios o claramente identificados como ejercicio; cada trimestre enlaza al menos tres condiciones y, durante el ciclo anual, se cubren los escenarios operativos especificados. El facilitador comunica los límites, las rutas de contacto permitidas, la hora de inicio y la palabra de detención; los participantes usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y etiquetan cada mensaje como simulacro. La evidencia individual se conserva en el sistema de capacitación, que es la fuente autorizada; el repositorio de operaciones guarda la exportación de evidencia para la revisión de preparación, sin notas personales de coaching. El instructor carga la evidencia dentro de cinco días hábiles, verifica el curso y la revisión vigentes y elimina borradores duplicados tras el archivo autorizado. Las correcciones se agregan como nuevas entradas, y la actividad remedial se vincula al hallazgo original e indica cuándo se restablece la calificación.\",\"claims\":[{\"text\":\"El onboarding incluye lista de verificación, observación de apertura, ejercicio de traspaso, revisión de casos, simulación supervisada y aprobación del gerente.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":42,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082\"}]},{\"text\":\"Cada coordinador completa el simulacro trimestral TRN-OPS-9; este evalúa únicamente la coordinación operativa y utiliza sitios ficticios o datos de ejercicio claramente marcados, sin información de pacientes, mensajes reales de emergencia ni tickets de servicio en vivo no aprobados.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"Cada trimestre incluye al menos tres condiciones enlazadas; el ciclo anual cubre los escenarios operativos enumerados en el manual.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"El facilitador indica los límites de la simulación, las rutas de contacto permitidas, la hora de inicio y la palabra de detención; se usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y cada mensaje se etiqueta como simulacro.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"El sistema de capacitación es la ubicación autorizada de la finalización individual; el repositorio de operaciones conserva la exportación de evidencia del simulacro para la revisión de preparación, con las notas personales de coaching eliminadas.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":42,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082\"}]},{\"text\":\"El instructor carga la evidencia dentro de cinco días hábiles, confirma que estén seleccionados el identificador y la revisión vigentes del curso, y elimina los borradores duplicados después del archivo autorizado.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":42,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082\"}]},{\"text\":\"Las correcciones se agregan como nuevas entradas que identifican el campo inexacto y el reemplazo aprobado; la actividad remedial se vincula al hallazgo original e indica cuándo se restablece la calificación.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":42,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082\"}]}]}",
+  "output_tokens": 1008,
+  "parsed": {
+    "answer": "El manual incorpora al coordinador mediante una lista de verificación de onboarding, observación de la apertura, ejercicio de traspaso, revisión de casos, simulación supervisada y aprobación del gerente. La capacitación incluye el simulacro trimestral TRN-OPS-9, que evalúa únicamente la coordinación operativa con datos ficticios o claramente identificados como ejercicio; cada trimestre enlaza al menos tres condiciones y, durante el ciclo anual, se cubren los escenarios operativos especificados. El facilitador comunica los límites, las rutas de contacto permitidas, la hora de inicio y la palabra de detención; los participantes usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y etiquetan cada mensaje como simulacro. La evidencia individual se conserva en el sistema de capacitación, que es la fuente autorizada; el repositorio de operaciones guarda la exportación de evidencia para la revisión de preparación, sin notas personales de coaching. El instructor carga la evidencia dentro de cinco días hábiles, verifica el curso y la revisión vigentes y elimina borradores duplicados tras el archivo autorizado. Las correcciones se agregan como nuevas entradas, y la actividad remedial se vincula al hallazgo original e indica cuándo se restablece la calificación.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 42,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+          }
+        ],
+        "text": "El onboarding incluye lista de verificación, observación de apertura, ejercicio de traspaso, revisión de casos, simulación supervisada y aprobación del gerente."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "Cada coordinador completa el simulacro trimestral TRN-OPS-9; este evalúa únicamente la coordinación operativa y utiliza sitios ficticios o datos de ejercicio claramente marcados, sin información de pacientes, mensajes reales de emergencia ni tickets de servicio en vivo no aprobados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "Cada trimestre incluye al menos tres condiciones enlazadas; el ciclo anual cubre los escenarios operativos enumerados en el manual."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El facilitador indica los límites de la simulación, las rutas de contacto permitidas, la hora de inicio y la palabra de detención; se usan versiones de ejercicio de OPS-INC-3 y OPS-DT-LOG, y cada mensaje se etiqueta como simulacro."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 42,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+          }
+        ],
+        "text": "El sistema de capacitación es la ubicación autorizada de la finalización individual; el repositorio de operaciones conserva la exportación de evidencia del simulacro para la revisión de preparación, con las notas personales de coaching eliminadas."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 42,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+          }
+        ],
+        "text": "El instructor carga la evidencia dentro de cinco días hábiles, confirma que estén seleccionados el identificador y la revisión vigentes del curso, y elimina los borradores duplicados después del archivo autorizado."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 42,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+          }
+        ],
+        "text": "Las correcciones se agregan como nuevas entradas que identifican el campo inexacto y el reemplazo aprobado; la actividad remedial se vincula al hallazgo original e indica cuándo se restablece la calificación."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "9a45ecaca80f48e1400c28dd64c825252412cca53396568568e0b7630a56eb25",
+  "response_id": "resp_01ab4a47f3b3aad3016b1092dbc38887d1a0278aa81cbd242f"
+}

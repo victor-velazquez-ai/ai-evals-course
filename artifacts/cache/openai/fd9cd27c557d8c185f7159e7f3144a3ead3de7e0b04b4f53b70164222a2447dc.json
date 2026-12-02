@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000122,
+  "input_tokens": 640,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"VEN-DUP-2 se deriva a revisión de datos maestros (master-data review).\",\"claims\":[{\"text\":\"El error VEN-DUP-2 se deriva a revisión de datos maestros.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009\"}]}]}",
+  "output_tokens": 116,
+  "parsed": {
+    "answer": "VEN-DUP-2 se deriva a revisión de datos maestros (master-data review).",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009"
+          }
+        ],
+        "text": "El error VEN-DUP-2 se deriva a revisión de datos maestros."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "fd9cd27c557d8c185f7159e7f3144a3ead3de7e0b04b4f53b70164222a2447dc",
+  "response_id": "resp_016aeaf0b7566bbc016b109203c8d487d19699b389b8efc35b"
+}

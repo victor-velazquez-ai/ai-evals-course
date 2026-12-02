@@ -29,21 +29,36 @@ def test_provenance_recalculates_destination_hashes() -> None:
         assert sha256_file(root / item["destination_path"]) == item["destination_sha256"]
 
 
-def test_two_northstar_replays_are_50_distinct_runs() -> None:
+def test_two_northstar_versions_are_50_real_outputs() -> None:
     first = replay_northstar("v1")
     second = replay_northstar("v2")
     assert len(first) == len(second) == 50
-    assert next(row for row in first if row["query_id"] == "q03")["observed_status"] == "answered"
+    assert {row["configuration"] for row in first} == {"ns-dense-top1-norouter"}
+    assert {row["configuration"] for row in second} == {"ns-capstone"}
     assert first[0]["trace_id"] != second[0]["trace_id"]
+    # v1 no tiene router: el generador siempre se llama.
+    assert all(row["generator_called"] for row in first)
+    # Ninguna respuesta es la primera oración de un chunk (plantilla de la ronda 1).
+    assert all(
+        "deadbeefdead" not in value for row in first + second for value in row["citation_ids"]
+    )
 
 
-def test_meridian_stategraph_runs_all_cases() -> None:
+def test_meridian_real_agent_runs_all_cases() -> None:
     rows = run_meridian("candidate")
     assert len(rows) == 18
-    assert all(row["events"][0]["event"] == "decision" for row in rows)
+    assert {row["configuration"] for row in rows} == {"md-guarded"}
+    assert all(row["events"][-1]["event"] == "finish_case" for row in rows)
+    assert all(item["name"] != "finish_case" for row in rows for item in row["observed_tools"])
     assert any(row["approval_required"] for row in rows)
 
 
+def test_lesson_outputs_match_frozen_hashes() -> None:
+    frozen = (DATA_ROOT / "lessons" / "FROZEN.md").read_text(encoding="utf-8")
+    for name in ("lesson-plan.json", "northstar-outputs.jsonl", "meridian-outputs.jsonl"):
+        assert sha256_file(DATA_ROOT / "lessons" / name) in frozen
+
+
 def test_freeze_files_exist() -> None:
-    for name in ("northstar", "meridian", "calibration", "synthetic"):
+    for name in ("northstar", "meridian", "calibration", "synthetic", "lessons"):
         assert Path(DATA_ROOT / name / "FROZEN.md").exists()

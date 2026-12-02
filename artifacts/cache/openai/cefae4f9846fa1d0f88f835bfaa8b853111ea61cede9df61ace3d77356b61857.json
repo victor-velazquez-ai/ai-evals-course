@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001969,
+  "input_tokens": 644,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Para reemplazar una tarjeta de acceso perdida, se utiliza el formulario NSH-FRM-130. Si la tarjeta perdida se usó después de reportar la pérdida, Facilities vincula ese evento de acceso al caso de seguridad; el reemplazo puede continuar y el registro original se conserva para revisión.\",\"claims\":[{\"text\":\"El formulario para reemplazar una tarjeta de acceso perdida es NSH-FRM-130.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAC-130\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007\"}]},{\"text\":\"Si la tarjeta perdida se usó después de reportar la pérdida, Facilities vincula el evento de acceso al caso de seguridad; el reemplazo puede continuar y el registro original se conserva para revisión.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-FAC-130\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAC-130:2026.1:4c14ae171fb3:0008\"}]}]}",
+  "output_tokens": 265,
+  "parsed": {
+    "answer": "Para reemplazar una tarjeta de acceso perdida, se utiliza el formulario NSH-FRM-130. Si la tarjeta perdida se usó después de reportar la pérdida, Facilities vincula ese evento de acceso al caso de seguridad; el reemplazo puede continuar y el registro original se conserva para revisión.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-130",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007"
+          }
+        ],
+        "text": "El formulario para reemplazar una tarjeta de acceso perdida es NSH-FRM-130."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-130",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-130:2026.1:4c14ae171fb3:0008"
+          }
+        ],
+        "text": "Si la tarjeta perdida se usó después de reportar la pérdida, Facilities vincula el evento de acceso al caso de seguridad; el reemplazo puede continuar y el registro original se conserva para revisión."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "cefae4f9846fa1d0f88f835bfaa8b853111ea61cede9df61ace3d77356b61857",
+  "response_id": "resp_00a74c8e10aac422016b1091ea702087d1865c767ff323b0a0"
+}

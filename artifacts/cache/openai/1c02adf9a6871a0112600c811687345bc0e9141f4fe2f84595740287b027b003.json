@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 8.5e-05,
+  "input_tokens": 660,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"question\":\"What should someone do when FAC-RED is declared for a building event?\",\"noncommittal\":0}",
+  "output_tokens": 38,
+  "parsed": {
+    "noncommittal": 0,
+    "question": "What should someone do when FAC-RED is declared for a building event?"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "1c02adf9a6871a0112600c811687345bc0e9141f4fe2f84595740287b027b003",
+  "response_id": "resp_0ccc08a6b57bbcbd016b10955d083487d19a66e73ec2b29fd5"
+}

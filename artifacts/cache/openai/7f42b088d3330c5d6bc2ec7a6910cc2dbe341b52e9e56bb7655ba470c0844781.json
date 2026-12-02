@@ -1,0 +1,19 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.43e-05,
+  "input_tokens": 463,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"Para 2026, el PTO de los empleados a tiempo completo es de 18 días.\",\"Para 2026, el PTO de los empleados a tiempo completo no es de 15 días.\"]}",
+  "output_tokens": 56,
+  "parsed": {
+    "statements": [
+      "Para 2026, el PTO de los empleados a tiempo completo es de 18 días.",
+      "Para 2026, el PTO de los empleados a tiempo completo no es de 15 días."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7f42b088d3330c5d6bc2ec7a6910cc2dbe341b52e9e56bb7655ba470c0844781",
+  "response_id": "resp_0c34f86fbcc7b19e016b1095709e0887d1a6e8e64f3d26da08"
+}

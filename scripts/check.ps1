@@ -12,7 +12,7 @@ try {
     & $python scripts/heavy_exec.py $uv sync --frozen --group dev
     if ($LASTEXITCODE -ne 0) { throw "uv sync falló" }
     & $uv run --frozen ruff check .
-    & $uv run --frozen pytest -m "not live and not vendor and not optional and not heavy"
+    & $uv run --frozen pytest -m "not live and not vendor and not optional and not heavy and not gate"
     & $uv run --frozen python scripts/check_repeated_sentences.py
     & $uv run --frozen python scripts/validate_artifacts.py
 }

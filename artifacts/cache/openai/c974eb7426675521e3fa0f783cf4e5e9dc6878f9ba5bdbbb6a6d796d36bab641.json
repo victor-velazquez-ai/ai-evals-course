@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.46e-05,
+  "input_tokens": 556,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"question\":\"¿Durante cuánto tiempo se retienen los registros de acceso SEC-LOG?\",\"noncommittal\":0}",
+  "output_tokens": 38,
+  "parsed": {
+    "noncommittal": 0,
+    "question": "¿Durante cuánto tiempo se retienen los registros de acceso SEC-LOG?"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "c974eb7426675521e3fa0f783cf4e5e9dc6878f9ba5bdbbb6a6d796d36bab641",
+  "response_id": "resp_09a07b005ee923e8016b10956b60e887d1b543895859b4e9ed"
+}

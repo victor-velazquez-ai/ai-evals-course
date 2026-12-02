@@ -1,0 +1,18 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.66e-05,
+  "input_tokens": 451,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto proporcionado no identifica NSH-FRM-310 ni indica para qué se usa. Describe los datos que debe incluir un formulario de reporte, pero no establece que ese formulario sea NSH-FRM-310.\",\"claims\":[]}",
+  "output_tokens": 63,
+  "parsed": {
+    "answer": "El contexto proporcionado no identifica NSH-FRM-310 ni indica para qué se usa. Describe los datos que debe incluir un formulario de reporte, pero no establece que ese formulario sea NSH-FRM-310.",
+    "claims": [],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e75e101c43782ff2cda103db0a51da072603771b8af2bf31ef6c0c221516c39e",
+  "response_id": "resp_0b9050ab7e42653e016b1091fa7e4487d1bfac99956cc8528a"
+}

@@ -1,4 +1,4 @@
-"""El mismo dataset y outputs cacheados en Langfuse y LangSmith."""
+"""El mismo dataset y los outputs reales congelados (data/lessons) en Langfuse y LangSmith."""
 
 from __future__ import annotations
 
@@ -7,13 +7,17 @@ import os
 import uuid
 from typing import Any
 
-from ..adapters.northstar import replay_northstar
+from ..adapters.northstar import VERSIONS, replay_northstar
 from ..config import ARTIFACTS_ROOT
 from ..manifests import write_json
 from ..scorers.deterministic import score_northstar
 
 DATASET_NAME = "ev-course-07-portable-v1"
 EXPORT_PATH = ARTIFACTS_ROOT / "vendors" / "vendor-export.json"
+DESCRIPTION = (
+    "Frozen real output of the course-03 generator (gpt-6-luna) from data/lessons, "
+    "scored by the canonical repository contract; no provider call during upload."
+)
 
 
 def _portable_data() -> tuple[list[dict[str, Any]], dict[str, dict[str, dict[str, Any]]]]:
@@ -110,11 +114,16 @@ def _langfuse(inputs: list[dict[str, Any]], versions: dict[str, Any]) -> dict[st
 
         result = dataset.run_experiment(
             name=f"ev-northstar-{version}",
-            description="Cached course output scored by the canonical repository contract.",
+            description=DESCRIPTION,
             task=make_task(outputs),
             evaluators=[evaluator],
             max_concurrency=1,
-            metadata={"course": "07", "version": version, "openai_calls": 0},
+            metadata={
+                "course": "07",
+                "version": version,
+                "configuration": VERSIONS[version],
+                "openai_calls": 0,
+            },
         )
         exports.append(
             {
@@ -204,9 +213,14 @@ def _langsmith(inputs: list[dict[str, Any]], versions: dict[str, Any]) -> dict[s
             data=DATASET_NAME,
             evaluators=[evaluator],
             experiment_prefix=f"ev-northstar-{version}",
-            description="Cached course output scored by the canonical repository contract.",
+            description=DESCRIPTION,
             max_concurrency=1,
-            metadata={"course": "07", "version": version, "openai_calls": 0},
+            metadata={
+                "course": "07",
+                "version": version,
+                "configuration": VERSIONS[version],
+                "openai_calls": 0,
+            },
             blocking=True,
         )
         rows = list(results)

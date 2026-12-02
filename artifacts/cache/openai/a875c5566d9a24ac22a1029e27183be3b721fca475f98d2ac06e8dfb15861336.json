@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001974,
+  "input_tokens": 789,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"OPS-S2 debe ser reconocido en un máximo de 30 minutos desde que la solicitud válida llega al canal primario aprobado; si ese canal no está disponible, el plazo empieza con el primer intento por la ruta alternativa documentada.\",\"claims\":[{\"text\":\"El plazo máximo de reconocimiento para OPS-S2 es de 30 minutos.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-470\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002\"}]},{\"text\":\"El temporizador empieza cuando la solicitud válida llega al canal primario aprobado; si no está disponible, empieza con el primer intento por la ruta alternativa documentada.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-470\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-OPS-470:2026.1:8843758c5058:0003\"}]}]}",
+  "output_tokens": 237,
+  "parsed": {
+    "answer": "OPS-S2 debe ser reconocido en un máximo de 30 minutos desde que la solicitud válida llega al canal primario aprobado; si ese canal no está disponible, el plazo empieza con el primer intento por la ruta alternativa documentada.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-470",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002"
+          }
+        ],
+        "text": "El plazo máximo de reconocimiento para OPS-S2 es de 30 minutos."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-470",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-470:2026.1:8843758c5058:0003"
+          }
+        ],
+        "text": "El temporizador empieza cuando la solicitud válida llega al canal primario aprobado; si no está disponible, empieza con el primer intento por la ruta alternativa documentada."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "a875c5566d9a24ac22a1029e27183be3b721fca475f98d2ac06e8dfb15861336",
+  "response_id": "resp_066b629437aa443b016b1092121b5087d1aaebbd394af4c475"
+}

@@ -150,10 +150,20 @@ def structured_response(
         )
     root = Path(cache_root or ARTIFACTS_ROOT / "cache" / "openai")
     cache_path = root / f"{digest}.json"
+    failed_path = root / f"failed-{digest}.json"
     with file_lock(cache_path.with_suffix(".lock")):
         if cache_path.exists():
             cached = json.loads(cache_path.read_text(encoding="utf-8"))
             return CachedResponse(**{**cached, "cache_hit": True})
+        if failed_path.exists():
+            # Un intento real que devolvió JSON inválido o truncado queda registrado:
+            # el replay reproduce el mismo fallo sin volver a llamar al modelo.
+            failure = json.loads(failed_path.read_text(encoding="utf-8"))
+            raise json.JSONDecodeError(
+                f"recorded failure {digest[:12]} ({failure.get('status')})",
+                failure.get("output_text") or "",
+                0,
+            )
         if not live:
             raise RuntimeError(f"Cache miss {digest[:12]}; repita con --live")
 
@@ -200,6 +210,19 @@ def structured_response(
                     **usage,
                 )
                 reconciled = True
+                write_json(
+                    failed_path,
+                    {
+                        "request_hash": digest,
+                        "status": "invalid_or_truncated_json",
+                        "model_id": str(response.model),
+                        "response_id": str(response.id),
+                        "cost_usd": observed_cost,
+                        "max_output_tokens": max_output_tokens,
+                        "output_text": output_text,
+                        **usage,
+                    },
+                )
                 raise
             result = CachedResponse(
                 parsed=parsed,

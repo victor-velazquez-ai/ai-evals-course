@@ -1,0 +1,67 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003382,
+  "input_tokens": 522,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Para incorporar un proveedor nuevo, abre VEN-NEW y completa todos los campos obligatorios. Explica qué proporcionará el proveedor y por qué no sirve una fuente existente; incluye el gasto previsto, el perfil de acceso, el propietario interno y los demás datos requeridos. Vincula la requisición, el evento de sourcing, el espacio de trabajo del contrato o el proyecto relacionado, si existe. El analista de Intake revisará que estén presentes el nombre legal, propósito, categoría, países, gasto, perfil de acceso y propietario interno. Si falta información, devolverá la solicitud con preguntas concretas y permanecerá incompleta hasta recibir una respuesta adecuada. Una fecha deseada ayuda a planificar, pero no da derecho a acelerar el proceso ni se omiten campos obligatorios porque el proveedor ya haya empezado a trabajar.\",\"claims\":[{\"text\":\"Abre VEN-NEW y completa todos los campos obligatorios; la justificación debe explicar qué proporcionará el proveedor y por qué una fuente existente no es adecuada.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003\"}]},{\"text\":\"Vincula el registro relacionado cuando esté disponible y refleja el compromiso esperado en el gasto propuesto.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003\"}]},{\"text\":\"El analista de Intake verifica que estén presentes el nombre legal, propósito comercial, categoría, países, gasto, perfil de acceso y propietario interno; si falta información, devuelve la solicitud con preguntas concretas y esta permanece incompleta hasta recibir una respuesta adecuada.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003\"}]},{\"text\":\"La fecha deseada ayuda a planificar, pero no concede un derecho a acelerar el proceso; tampoco se omiten campos obligatorios porque el proveedor ya haya comenzado a trabajar.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003\"}]}]}",
+  "output_tokens": 572,
+  "parsed": {
+    "answer": "Para incorporar un proveedor nuevo, abre VEN-NEW y completa todos los campos obligatorios. Explica qué proporcionará el proveedor y por qué no sirve una fuente existente; incluye el gasto previsto, el perfil de acceso, el propietario interno y los demás datos requeridos. Vincula la requisición, el evento de sourcing, el espacio de trabajo del contrato o el proyecto relacionado, si existe. El analista de Intake revisará que estén presentes el nombre legal, propósito, categoría, países, gasto, perfil de acceso y propietario interno. Si falta información, devolverá la solicitud con preguntas concretas y permanecerá incompleta hasta recibir una respuesta adecuada. Una fecha deseada ayuda a planificar, pero no da derecho a acelerar el proceso ni se omiten campos obligatorios porque el proveedor ya haya empezado a trabajar.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003"
+          }
+        ],
+        "text": "Abre VEN-NEW y completa todos los campos obligatorios; la justificación debe explicar qué proporcionará el proveedor y por qué una fuente existente no es adecuada."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003"
+          }
+        ],
+        "text": "Vincula el registro relacionado cuando esté disponible y refleja el compromiso esperado en el gasto propuesto."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003"
+          }
+        ],
+        "text": "El analista de Intake verifica que estén presentes el nombre legal, propósito comercial, categoría, países, gasto, perfil de acceso y propietario interno; si falta información, devuelve la solicitud con preguntas concretas y esta permanece incompleta hasta recibir una respuesta adecuada."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003"
+          }
+        ],
+        "text": "La fecha deseada ayuda a planificar, pero no concede un derecho a acelerar el proceso; tampoco se omiten campos obligatorios porque el proveedor ya haya comenzado a trabajar."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "c5358b5e250ff989c53c1e1457fdf2def18abab682d878fbabc3b806de907acf",
+  "response_id": "resp_04951b3e3c188242016b1091db8edc87d1aae07ce16cfd985d"
+}

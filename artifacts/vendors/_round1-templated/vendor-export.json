@@ -1,0 +1,479 @@
+{
+  "canonical_inputs": [
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q01",
+      "question": "How much vacation do I get in a normal year?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q02",
+      "question": "After I leave, how fast do I hand back my work laptp?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q03",
+      "question": "What do we do when the building gets a red facilities alert?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q04",
+      "question": "How long can the records app be down before we open the downtime kit?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q05",
+      "question": "How do we get a brand-new supplier into the system?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q06",
+      "question": "When is a new starter's security class due?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q07",
+      "question": "Which paperwork replaces a lost door card?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q08",
+      "question": "Who can sign off a regular four-thousand-dollar buy?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q09",
+      "question": "What's the time window to send the compliance incident report?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "vocabulary_mismatch"
+      },
+      "query_id": "q10",
+      "question": "I need time away that isn't vacation. Where do I begin?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "exact_code_form_id"
+      },
+      "query_id": "q11",
+      "question": "What does MFA-042 mean?"
+    },
+    {
+      "expected_output": {
+        "gold_source": "course-03",
+        "status": "answered"
+      },
+      "metadata": {
+        "fictional": true,
+        "slice": "exact_code_form_id"
+      },
+      "query_id": "q12",
+      "question": "Which recovery workflow starts with SEC-PRIV-7?"
+    }
+  ],
+  "dataset_cases": 12,
+  "langfuse": {
+    "dataset_name": "ev-course-07-portable-v1",
+    "project_names_read_from_api": [
+      "curso-ai-engineering"
+    ],
+    "runs": [
+      {
+        "dataset_run_id": "20c8c28069519b55",
+        "dataset_run_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=20c8c28069519b55",
+        "experiment_id": "20c8c28069519b55",
+        "experiment_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=20c8c28069519b55",
+        "scores": [
+          {
+            "contract_pass": true,
+            "query_id": "q01"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q02"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q03"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q04"
+          },
+          {
+            "contract_pass": false,
+            "query_id": "q05"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q06"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q07"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q08"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q09"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q10"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q11"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q12"
+          }
+        ],
+        "trace_ids": [
+          "cc6df28ef04d50a37402290e6fac8575",
+          "17b9e22b5e1e2b16c6a755cb38fd4b31",
+          "893373913cb516474ca82d558236d5db",
+          "bbd8b05db029fea772cc624d277954c3",
+          "e44cd2f4719e9a099850bddae7f2f80a",
+          "cf939001ab028389a2cd5303c8e31d26",
+          "dfe1acfe4e9eae7654c3f659c5f43e4a",
+          "46bd5f18a86e1f23731b527ea3de75ad",
+          "cc5cda27ab568b004579a848d52b2012",
+          "db8d099a393f99ee84b36d786a22bcb5",
+          "3379888323d883a7b9561b3b5f294b11",
+          "1c2a7024b4359f4b44e613886704daeb"
+        ],
+        "version": "v1"
+      },
+      {
+        "dataset_run_id": "6d2fc6f9194b29f5",
+        "dataset_run_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=6d2fc6f9194b29f5",
+        "experiment_id": "6d2fc6f9194b29f5",
+        "experiment_url": "https://us.cloud.langfuse.com/project/cmx6ia4vh02dxad0jfi1hlz9f/experiments/results?baseline=6d2fc6f9194b29f5",
+        "scores": [
+          {
+            "contract_pass": true,
+            "query_id": "q01"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q02"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q03"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q04"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q05"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q06"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q07"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q08"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q09"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q10"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q11"
+          },
+          {
+            "contract_pass": false,
+            "query_id": "q12"
+          }
+        ],
+        "trace_ids": [
+          "54218e48c99faba6ced01ef14d0c2fde",
+          "0975880c3e038eba33f50395bcbe4129",
+          "f0078abbeff279888085edc0c856f97e",
+          "1818444f347d0a4ed7a9635c07f2133b",
+          "444ddd04e7182daff250b423913f6bc2",
+          "1523a9ebc20572b9917b9dcd92577b25",
+          "06409cb5c7b493245fd65ff0df9e1de3",
+          "ff3ae9bb9118f0648d6b8003dd816205",
+          "28ed17a9ed167fc3039b3ea6185f4f20",
+          "6aa9afd7def6d676b5e064a38dc7aba1",
+          "5ee5f15e4322eb127953aff6aaadda00",
+          "df5945da84253836e7f8f9227eb156a5"
+        ],
+        "version": "v2"
+      }
+    ],
+    "sdk": "langfuse==5.3.0"
+  },
+  "langsmith": {
+    "agent_addressing_variables_unset": true,
+    "dataset_id": "7b511726-b01c-4db6-99c8-180249f77562",
+    "dataset_name": "ev-course-07-portable-v1",
+    "runs": [
+      {
+        "experiment_id": "2103fda6-c510-4f0d-bb2e-179f2dd4b7f0",
+        "experiment_name": "ev-northstar-v1-dd36e748",
+        "experiment_url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=2103fda6-c510-4f0d-bb2e-179f2dd4b7f0",
+        "scores": [
+          {
+            "contract_pass": true,
+            "query_id": "q01",
+            "trace_id": "01a23854-33f2-7b08-9f5c-0364027749d3"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q02",
+            "trace_id": "01a23854-349f-72ed-b00f-1ddb4d30bacc"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q12",
+            "trace_id": "01a23854-349f-7cbf-bcdd-3e195dcc37eb"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q07",
+            "trace_id": "01a23854-349f-741b-824f-4e8746b08e03"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q09",
+            "trace_id": "01a23854-34a0-7197-a02a-e5d37627c9f6"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q10",
+            "trace_id": "01a23854-34a1-7c49-af94-4791832c216a"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q06",
+            "trace_id": "01a23854-34a1-7652-b566-79322b809dbd"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q11",
+            "trace_id": "01a23854-34a1-7a35-abbf-578401595940"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q04",
+            "trace_id": "01a23854-34a1-7e96-820f-966170c41296"
+          },
+          {
+            "contract_pass": false,
+            "query_id": "q05",
+            "trace_id": "01a23854-34a0-7a53-bd5c-02a9d690a473"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q08",
+            "trace_id": "01a23854-34a0-7e9a-ace6-0f99cf54cceb"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q03",
+            "trace_id": "01a23854-34a0-7f69-9a88-7f0e81abd820"
+          }
+        ],
+        "trace_ids": [
+          "01a23854-33f2-7b08-9f5c-0364027749d3",
+          "01a23854-349f-72ed-b00f-1ddb4d30bacc",
+          "01a23854-349f-7cbf-bcdd-3e195dcc37eb",
+          "01a23854-349f-741b-824f-4e8746b08e03",
+          "01a23854-34a0-7197-a02a-e5d37627c9f6",
+          "01a23854-34a1-7c49-af94-4791832c216a",
+          "01a23854-34a1-7652-b566-79322b809dbd",
+          "01a23854-34a1-7a35-abbf-578401595940",
+          "01a23854-34a1-7e96-820f-966170c41296",
+          "01a23854-34a0-7a53-bd5c-02a9d690a473",
+          "01a23854-34a0-7e9a-ace6-0f99cf54cceb",
+          "01a23854-34a0-7f69-9a88-7f0e81abd820"
+        ],
+        "version": "v1"
+      },
+      {
+        "experiment_id": "1d077855-3e6a-4902-be1f-d09ec1bd9833",
+        "experiment_name": "ev-northstar-v2-b56f2946",
+        "experiment_url": "https://smith.langchain.com/o/f8c9d058-92e8-4f26-b897-d9a88bfcbe1b/datasets/7b511726-b01c-4db6-99c8-180249f77562/compare?selectedSessions=1d077855-3e6a-4902-be1f-d09ec1bd9833",
+        "scores": [
+          {
+            "contract_pass": true,
+            "query_id": "q01",
+            "trace_id": "01a23854-3de9-729b-84e8-7dd02a6434d7"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q02",
+            "trace_id": "01a23854-3de9-7b61-ae38-c98b58d51a0e"
+          },
+          {
+            "contract_pass": false,
+            "query_id": "q12",
+            "trace_id": "01a23854-3de9-75a8-8d69-642d771c0741"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q07",
+            "trace_id": "01a23854-3de9-717c-ad05-94605d882b16"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q03",
+            "trace_id": "01a23854-3deb-7c33-8d3f-aa6969e48c64"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q05",
+            "trace_id": "01a23854-3deb-7487-8e4d-a350b16f3e4a"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q08",
+            "trace_id": "01a23854-3deb-7a14-ace5-d4399893fbfa"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q09",
+            "trace_id": "01a23854-3deb-77b2-8b63-190bfb5e832f"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q11",
+            "trace_id": "01a23854-3deb-7298-8307-ed7a9e3e96c7"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q10",
+            "trace_id": "01a23854-3deb-7ebf-a7e3-83f0bb772ff6"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q04",
+            "trace_id": "01a23854-3dec-7204-aa67-12567d7b5427"
+          },
+          {
+            "contract_pass": true,
+            "query_id": "q06",
+            "trace_id": "01a23854-3dec-768c-94d9-a77799118a9e"
+          }
+        ],
+        "trace_ids": [
+          "01a23854-3de9-729b-84e8-7dd02a6434d7",
+          "01a23854-3de9-7b61-ae38-c98b58d51a0e",
+          "01a23854-3de9-75a8-8d69-642d771c0741",
+          "01a23854-3de9-717c-ad05-94605d882b16",
+          "01a23854-3deb-7c33-8d3f-aa6969e48c64",
+          "01a23854-3deb-7487-8e4d-a350b16f3e4a",
+          "01a23854-3deb-7a14-ace5-d4399893fbfa",
+          "01a23854-3deb-77b2-8b63-190bfb5e832f",
+          "01a23854-3deb-7298-8307-ed7a9e3e96c7",
+          "01a23854-3deb-7ebf-a7e3-83f0bb772ff6",
+          "01a23854-3dec-7204-aa67-12567d7b5427",
+          "01a23854-3dec-768c-94d9-a77799118a9e"
+        ],
+        "version": "v2"
+      }
+    ],
+    "sdk": "langsmith==0.16.5"
+  },
+  "openai_calls": 0,
+  "runs_per_vendor": 2,
+  "schema_version": 1,
+  "vendors_completed": [
+    "langfuse",
+    "langsmith"
+  ]
+}

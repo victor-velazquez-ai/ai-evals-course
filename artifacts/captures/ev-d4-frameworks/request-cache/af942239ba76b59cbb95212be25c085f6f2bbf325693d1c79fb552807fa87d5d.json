@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1278,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00032185,
+  "input_tokens": 1281,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context discusses leave administration, holidays, and PTO treatment at separation, but it does not state whether Northstar provides 15 or 18 PTO days. The answer's claim that full-time employees receive 18 days is unsupported by the context.\",\"verdict\":0}",
+  "output_tokens": 68,
+  "parsed": {
+    "reason": "The context discusses leave administration, holidays, and PTO treatment at separation, but it does not state whether Northstar provides 15 or 18 PTO days. The answer's claim that full-time employees receive 18 days is unsupported by the context.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "af942239ba76b59cbb95212be25c085f6f2bbf325693d1c79fb552807fa87d5d",
+  "response_id": "resp_09fab17b0c540e9b016b10956ce0a087d1bfe316f13f377841"
+}

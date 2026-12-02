@@ -1,0 +1,67 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0004327,
+  "input_tokens": 732,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"1. Confirma que ningún proveedor aprobado actual puede cubrir la necesidad y reúne el nombre legal, dirección, sitio web, categoría de bienes o servicios, países de operación, gasto previsto, plazo del contrato y responsable de Northstar Health. Identifica también el acceso previsto a sistemas o instalaciones, la subcontratación, el manejo de información y cualquier urgencia; no respondas preguntas de riesgo en nombre del proveedor. Envía los documentos bancarios y fiscales por el canal seguro para proveedores, no por correo electrónico ordinario. 2. Presenta la necesidad y un contacto comercial. El analista de admisión de Compras revisará que la solicitud esté completa y buscará registros existentes; Vendor Master Data creará o modificará el registro; Cumplimiento realizará la debida diligencia asignada según el riesgo; Finanzas validará la configuración fiscal y de pagos por canales aprobados; y el comprador confirmará que el proveedor está listo para uso en compras. 3. No dirijas el inicio del trabajo hasta que Compras confirme que el proveedor es elegible para uso y se emita el instrumento de compra aprobado. Una aprobación financiera durante el onboarding sigue siendo condicional.\",\"claims\":[{\"text\":\"Antes de iniciar el onboarding, confirma que un proveedor aprobado actual no puede satisfacer la necesidad y reúne los datos comerciales y del proveedor indicados.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001\"}]},{\"text\":\"Identifica el acceso previsto, la subcontratación, el manejo de información y la urgencia; no respondas preguntas de riesgo por el proveedor. Los documentos bancarios y fiscales deben enviarse por el canal seguro para proveedores, no por correo ordinario.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001\"}]},{\"text\":\"El solicitante describe la necesidad y proporciona un contacto comercial; el analista de admisión de Compras revisa la integridad y busca registros existentes; Vendor Master Data crea o modifica el registro; Cumplimiento realiza la debida diligencia asignada según el riesgo; Finanzas valida la configuración fiscal y de pagos; y el comprador confirma que el proveedor está listo para uso en compras.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-PROC-110\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001\"}]},{\"text\":\"No se debe dirigir el inicio del trabajo hasta que Compras confirme que el proveedor es elegible para uso y se emita el instrumento de compra aprobado; una aprobación concedida mientras el onboarding sigue en curso es condicional.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-FIN-210\",\"revision\":\"2026.2\",\"page\":4,\"span_id\":\"northstar-health:NSH-FIN-210:2026.2:c2c3605d6155:0009\"}]}]}",
+  "output_tokens": 719,
+  "parsed": {
+    "answer": "1. Confirma que ningún proveedor aprobado actual puede cubrir la necesidad y reúne el nombre legal, dirección, sitio web, categoría de bienes o servicios, países de operación, gasto previsto, plazo del contrato y responsable de Northstar Health. Identifica también el acceso previsto a sistemas o instalaciones, la subcontratación, el manejo de información y cualquier urgencia; no respondas preguntas de riesgo en nombre del proveedor. Envía los documentos bancarios y fiscales por el canal seguro para proveedores, no por correo electrónico ordinario. 2. Presenta la necesidad y un contacto comercial. El analista de admisión de Compras revisará que la solicitud esté completa y buscará registros existentes; Vendor Master Data creará o modificará el registro; Cumplimiento realizará la debida diligencia asignada según el riesgo; Finanzas validará la configuración fiscal y de pagos por canales aprobados; y el comprador confirmará que el proveedor está listo para uso en compras. 3. No dirijas el inicio del trabajo hasta que Compras confirme que el proveedor es elegible para uso y se emita el instrumento de compra aprobado. Una aprobación financiera durante el onboarding sigue siendo condicional.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001"
+          }
+        ],
+        "text": "Antes de iniciar el onboarding, confirma que un proveedor aprobado actual no puede satisfacer la necesidad y reúne los datos comerciales y del proveedor indicados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001"
+          }
+        ],
+        "text": "Identifica el acceso previsto, la subcontratación, el manejo de información y la urgencia; no respondas preguntas de riesgo por el proveedor. Los documentos bancarios y fiscales deben enviarse por el canal seguro para proveedores, no por correo ordinario."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-PROC-110",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001"
+          }
+        ],
+        "text": "El solicitante describe la necesidad y proporciona un contacto comercial; el analista de admisión de Compras revisa la integridad y busca registros existentes; Vendor Master Data crea o modifica el registro; Cumplimiento realiza la debida diligencia asignada según el riesgo; Finanzas valida la configuración fiscal y de pagos; y el comprador confirma que el proveedor está listo para uso en compras."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FIN-210",
+            "page": 4,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-FIN-210:2026.2:c2c3605d6155:0009"
+          }
+        ],
+        "text": "No se debe dirigir el inicio del trabajo hasta que Compras confirme que el proveedor es elegible para uso y se emita el instrumento de compra aprobado; una aprobación concedida mientras el onboarding sigue en curso es condicional."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "0ac2678bf4f7ad50dfa1e8b5ea54e07aaff36f8abd353c52a1766fdca7b6d87e",
+  "response_id": "resp_00947bfd772510f4016b1091dfb37087d1820f847b0eca8007"
+}

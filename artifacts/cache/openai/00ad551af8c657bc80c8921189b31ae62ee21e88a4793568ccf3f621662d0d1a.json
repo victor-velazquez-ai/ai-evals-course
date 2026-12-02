@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1374,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00034495,
+  "input_tokens": 1377,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[{\"statement\":\"The available documents do not support an answer about the amount of vacation in a normal year.\",\"reason\":\"The context specifies the maximum carryover of unused PTO days, but does not state how much PTO employees receive in a normal year.\",\"verdict\":1}]}",
+  "output_tokens": 71,
+  "parsed": {
+    "statements": [
+      {
+        "reason": "The context specifies the maximum carryover of unused PTO days, but does not state how much PTO employees receive in a normal year.",
+        "statement": "The available documents do not support an answer about the amount of vacation in a normal year.",
+        "verdict": 1
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "00ad551af8c657bc80c8921189b31ae62ee21e88a4793568ccf3f621662d0d1a",
+  "response_id": "resp_088a54704e773ecc016b1095509d5887d19c2aa233b2ed8a8d"
+}

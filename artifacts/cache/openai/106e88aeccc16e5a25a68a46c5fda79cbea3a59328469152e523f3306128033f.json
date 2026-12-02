@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1303,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000323475,
+  "input_tokens": 1306,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[{\"statement\":\"SEC-LOG access logs are retained for 7 years.\",\"reason\":\"The context specifies that Security access logs have code SEC-LOG and a retention period of 7 years.\",\"verdict\":1}]}",
+  "output_tokens": 60,
+  "parsed": {
+    "statements": [
+      {
+        "reason": "The context specifies that Security access logs have code SEC-LOG and a retention period of 7 years.",
+        "statement": "SEC-LOG access logs are retained for 7 years.",
+        "verdict": 1
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "106e88aeccc16e5a25a68a46c5fda79cbea3a59328469152e523f3306128033f",
+  "response_id": "resp_0dd87a56cd3fb2d7016b10956a2e2887d18121aad23bb758ed"
+}

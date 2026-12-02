@@ -1,0 +1,18 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.38e-05,
+  "input_tokens": 548,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"conflict\",\"answer\":\"El contexto autorizado no enumera los días festivos de la empresa para 2027.\",\"claims\":[]}",
+  "output_tokens": 38,
+  "parsed": {
+    "answer": "El contexto autorizado no enumera los días festivos de la empresa para 2027.",
+    "claims": [],
+    "status": "conflict"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "1eb679f336bba37d29ef13b67fc22b8081e6e53771872c40aab33de4a58672bd",
+  "response_id": "resp_005bab96828e118f016b1092ebf6c487d1be40ded304a6daf2"
+}

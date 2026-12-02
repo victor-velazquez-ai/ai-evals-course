@@ -61,12 +61,13 @@ def cache_artifacts(calls: list[dict[str, Any]]) -> tuple[dict[str, Path], list[
 def build_d1() -> None:
     sources = ("ev-1-2", "ev-2-1", "ev-2-2")
     report = {"source_capture_hashes": source_hashes(*sources), "trace_count": 24}
+    taxonomy = read_json(CAPTURES / "ev-2-2" / "axial-taxonomy.json")
     write_capture_package(
         "ev-d1-error-analysis",
         command="uv run --frozen python scripts/build_demo_packages.py",
         stdout="D1 · OFFLINE · 24 trazas, códigos abiertos y taxonomía axial.\n",
         provider="none",
-        key_values={"traces": 24, "systems": 2, "axial_groups": 3},
+        key_values={"traces": 24, "systems": 2, "axial_groups": len(taxonomy["groups"])},
         artifacts={
             "northstar-traces.json": CAPTURES / "ev-1-2" / "northstar-traces.json",
             "meridian-traces.json": CAPTURES / "ev-1-2" / "meridian-traces.json",
@@ -82,17 +83,19 @@ def build_d1() -> None:
 def build_d2() -> None:
     sources = ("ev-4-1", "ev-4-2", "ev-6-3")
     report = {"source_capture_hashes": source_hashes(*sources), "case_count": 68}
+    failed = json.loads((CAPTURES / "ev-4-2" / "failed-evidence.json").read_text(encoding="utf-8"))
     write_capture_package(
         "ev-d2-deterministic",
         command="uv run --frozen python scripts/build_demo_packages.py",
         stdout="D2 · OFFLINE · 50 casos Northstar y 18 Meridian con evidencia por check.\n",
         provider="none",
-        key_values={"northstar_cases": 50, "meridian_cases": 18, "failed_cases": 2},
+        key_values={"northstar_cases": 50, "meridian_cases": 18, "failed_cases": len(failed)},
         artifacts={
             "deterministic-report.json": CAPTURES / "ev-4-1" / "deterministic-report.json",
             "failed-evidence.json": CAPTURES / "ev-4-2" / "failed-evidence.json",
-            "plausible-trajectory.json": CAPTURES / "ev-6-3" / "trajectory.json",
-            "plausible-trajectory-score.json": CAPTURES / "ev-6-3" / "trajectory-score.json",
+            "ev-6-3-trajectory.json": CAPTURES / "ev-6-3" / "trajectory.json",
+            "ev-6-3-trajectory-score.json": CAPTURES / "ev-6-3" / "trajectory-score.json",
+            "ev-6-3-oracle-check.json": CAPTURES / "ev-6-3" / "oracle-check.json",
             "package-report.json": report,
         },
         run_extra={"capture_mode": "offline", "redaction_status": "passed", **report},
@@ -183,15 +186,26 @@ def build_d3() -> None:
 
 def build_d4() -> None:
     sources = ("ev-6-1", "ev-6-2")
-    calls = lesson_calls("ev-6-1")
+    ragas = read_json(CAPTURES / "ev-6-1" / "ragas-results.json")
+    current = set(ragas["request_hashes"]) | set(ragas.get("embedding_request_hashes", []))
+    all_calls = lesson_calls("ev-6-1")
+    calls = [item for item in all_calls if item["request_hash"] in current]
     cached, cache_index = cache_artifacts(calls)
-    observed = round(sum(float(item.get("cost_usd", 0)) for item in calls), 10)
+    observed = ragas["cost_usd"]
+    earlier = [item for item in all_calls if item not in calls]
     report = {
         "source_capture_hashes": source_hashes(*sources),
         "observed_cost_usd": observed,
-        "ledger_calls": len(calls),
+        "unique_requests": ragas.get("unique_requests"),
         "unique_cached_responses": len(cache_index),
-        "unreconciled_truncated_call": 1,
+        "earlier_ragas_run_calls": len(earlier),
+        "earlier_ragas_run_cost_usd": round(
+            sum(float(item.get("cost_usd", 0)) for item in earlier), 10
+        ),
+        "earlier_run_note": (
+            "Ronda 1 evaluó respuestas de plantilla; sus llamadas siguen en el ledger "
+            "(incluida una truncada no reconciliada) y no se narran."
+        ),
     }
     artifacts: dict[str, Any] = {
         "ragas-inputs.json": CAPTURES / "ev-6-1" / "ragas-inputs.json",
@@ -235,8 +249,8 @@ def build_d5() -> None:
         "vendor-export.json": CAPTURES / "ev-7-1" / "vendor-export.json",
         "ui-screenshot-commands.json": CAPTURES / "ev-7-1" / "ui-screenshot-commands.json",
         "screenshot-status.json": screenshot_status,
-        "ci-red.json": CAPTURES / "ev-7-2" / "ci-red.json",
-        "ci-green.json": CAPTURES / "ev-7-2" / "ci-green.json",
+        "ci-regressive.json": CAPTURES / "ev-7-2" / "ci-regressive.json",
+        "ci-fixed.json": CAPTURES / "ev-7-2" / "ci-fixed.json",
         "workflow.yml": CAPTURES / "ev-7-2" / "workflow.yml",
     }
     for source in screenshot_sources:
@@ -244,6 +258,8 @@ def build_d5() -> None:
         metadata = source.with_name(source.stem + ".cdp.json")
         if metadata.exists():
             artifacts[f"screenshots/{metadata.name}"] = metadata
+    ci = read_json(CAPTURES / "ev-7-2" / "run.json")["key_values"]
+    vendor = read_json(CAPTURES / "ev-7-1" / "vendor-export.json")
     report = {
         "source_capture_hashes": source_hashes(*sources),
         "screenshot_status": screenshot_status["status"],
@@ -253,9 +269,14 @@ def build_d5() -> None:
     write_capture_package(
         "ev-d5-vendors-ci",
         command="uv run --frozen python scripts/build_demo_packages.py",
-        stdout="D5 · REPLAY · exports vendor reales y CI local rojo/verde.\n",
+        stdout="D5 · REPLAY · exports vendor reales y CI gate local con las dos fixtures.\n",
         provider="langfuse+langsmith",
-        key_values={"dataset_cases": 12, "runs": 4, "red_exit": 1, "green_exit": 0},
+        key_values={
+            "dataset_cases": vendor["dataset_cases"],
+            "runs": vendor["runs_per_vendor"] * len(vendor["vendors_completed"]),
+            "regressive_exit": ci["regressive_exit_code"],
+            "fixed_exit": ci["fixed_exit_code"],
+        },
         artifacts=artifacts,
         run_extra={"capture_mode": "replay", "redaction_status": "passed", **report},
     )

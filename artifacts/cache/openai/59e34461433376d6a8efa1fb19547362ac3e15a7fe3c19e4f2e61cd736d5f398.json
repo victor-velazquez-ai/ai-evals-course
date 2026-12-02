@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001562,
+  "input_tokens": 547,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"A new starter must complete the security class within 14 calendar days of their employment start date recorded in the learning feed. The deadline includes weekends and company holidays.\",\"claims\":[{\"text\":\"A new starter must complete the course within 14 calendar days of the employment start date recorded in the learning feed.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-TRN-110\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003\"}]},{\"text\":\"The deadline includes weekends and company holidays.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-TRN-110\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-TRN-110:2026.1:0003\"}]}]}",
+  "output_tokens": 203,
+  "parsed": {
+    "answer": "A new starter must complete the security class within 14 calendar days of their employment start date recorded in the learning feed. The deadline includes weekends and company holidays.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+          }
+        ],
+        "text": "A new starter must complete the course within 14 calendar days of the employment start date recorded in the learning feed."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-TRN-110",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-TRN-110:2026.1:0003"
+          }
+        ],
+        "text": "The deadline includes weekends and company holidays."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "59e34461433376d6a8efa1fb19547362ac3e15a7fe3c19e4f2e61cd736d5f398",
+  "response_id": "resp_04fc2d6ccf344988016b1091e461a887d1937062bd84595e4c"
+}

@@ -1,5 +1,6 @@
 [1;36mev-1-1[0m · OFFLINE · cálculo determinista
+v1 = dense top-1 sin router; v2 = capstone del curso 03 (respuestas reales gpt-6-luna)
 Demo q03: v1=PASS, v2=PASS
-Suite congelada n=50: v1=0.740, v2=0.980
+Suite congelada n=50: v1=35/50 (0.700), v2=47/50 (0.940)
 Una demo correcta no estima la distribución.
-Duración: 0.019s
+Duración: 0.050s

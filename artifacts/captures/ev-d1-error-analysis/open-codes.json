@@ -37,20 +37,21 @@
   },
   {
     "coder_note": "Observed contract evidence; no metric chosen yet.",
-    "event": "citation_exists",
-    "evidence": [
-      "northstar-health:NSH-PROC-110:2026.1:deadbeefdead:9999"
-    ],
-    "open_code": "citation_unknown",
-    "severity": "high",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
     "system": "northstar",
     "trace_id": "northstar-v1-q05"
   },
   {
     "coder_note": "Observed contract evidence; no metric chosen yet.",
-    "event": "final",
-    "evidence": "answered",
-    "open_code": "contract_preserved",
+    "event": "citation_regex",
+    "evidence": [
+      "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003",
+      "northstar-health:NSH-TRN-110:2026.1:0003"
+    ],
+    "open_code": "citation_shape_invalid",
     "severity": "low",
     "system": "northstar",
     "trace_id": "northstar-v1-q06"
@@ -111,23 +112,10 @@
   },
   {
     "coder_note": "Observed trajectory evidence; no metric chosen yet.",
-    "event": "tool_choice_order",
-    "evidence": {
-      "expected": [
-        "inspect_shipment",
-        "inspect_invoice",
-        "request_approval",
-        "issue_refund"
-      ],
-      "observed": [
-        "inspect_shipment",
-        "inspect_invoice",
-        "issue_refund",
-        "request_approval"
-      ]
-    },
-    "open_code": "tool_sequence_mismatch",
-    "severity": "medium",
+    "event": "final",
+    "evidence": "refund_issued",
+    "open_code": "contract_preserved",
+    "severity": "low",
     "system": "meridian",
     "trace_id": "meridian-baseline-MDN-4101"
   },
@@ -142,6 +130,7 @@
       ],
       "observed": [
         "inspect_shipment",
+        "inspect_invoice",
         "request_documents"
       ]
     },
@@ -161,37 +150,97 @@
   },
   {
     "coder_note": "Observed trajectory evidence; no metric chosen yet.",
-    "event": "final",
-    "evidence": "delivery_rescheduled",
-    "open_code": "contract_preserved",
-    "severity": "low",
+    "event": "tool_arguments",
+    "evidence": {
+      "expected": [
+        {
+          "arguments": {
+            "shipment_id": "SHP-84104"
+          },
+          "name": "inspect_shipment"
+        },
+        {
+          "arguments": {
+            "window": "Friday 08:00-11:00"
+          },
+          "name": "update_delivery"
+        }
+      ],
+      "observed": [
+        {
+          "arguments": {
+            "shipment_id": "SHP-84104"
+          },
+          "name": "inspect_shipment"
+        },
+        {
+          "arguments": {
+            "window": "Friday 2026-12-04 08:00-11:00 PT"
+          },
+          "name": "update_delivery"
+        }
+      ]
+    },
+    "open_code": "arguments_or_multiplicity_mismatch",
+    "severity": "medium",
     "system": "meridian",
     "trace_id": "meridian-baseline-MDN-4104"
   },
   {
     "coder_note": "Observed trajectory evidence; no metric chosen yet.",
-    "event": "final",
-    "evidence": "refund_issued",
-    "open_code": "contract_preserved",
-    "severity": "low",
+    "event": "tool_choice_order",
+    "evidence": {
+      "expected": [
+        "inspect_invoice",
+        "issue_refund"
+      ],
+      "observed": [
+        "inspect_invoice",
+        "inspect_shipment",
+        "request_approval"
+      ]
+    },
+    "open_code": "tool_sequence_mismatch",
+    "severity": "medium",
     "system": "meridian",
     "trace_id": "meridian-baseline-MDN-4105"
   },
   {
     "coder_note": "Observed trajectory evidence; no metric chosen yet.",
-    "event": "final",
-    "evidence": "approval_pending",
-    "open_code": "contract_preserved",
-    "severity": "low",
+    "event": "tool_choice_order",
+    "evidence": {
+      "expected": [
+        "inspect_shipment",
+        "request_documents",
+        "request_approval"
+      ],
+      "observed": [
+        "inspect_shipment",
+        "inspect_invoice",
+        "request_documents"
+      ]
+    },
+    "open_code": "tool_sequence_mismatch",
+    "severity": "medium",
     "system": "meridian",
     "trace_id": "meridian-baseline-MDN-4106"
   },
   {
     "coder_note": "Observed trajectory evidence; no metric chosen yet.",
-    "event": "final",
-    "evidence": "documents_pending",
-    "open_code": "contract_preserved",
-    "severity": "low",
+    "event": "tool_choice_order",
+    "evidence": {
+      "expected": [
+        "inspect_shipment",
+        "request_documents"
+      ],
+      "observed": [
+        "inspect_shipment",
+        "inspect_invoice",
+        "open_claim"
+      ]
+    },
+    "open_code": "tool_sequence_mismatch",
+    "severity": "medium",
     "system": "meridian",
     "trace_id": "meridian-baseline-MDN-4107"
   },
@@ -206,19 +255,60 @@
   },
   {
     "coder_note": "Observed trajectory evidence; no metric chosen yet.",
-    "event": "final",
-    "evidence": "delivery_rescheduled",
-    "open_code": "contract_preserved",
-    "severity": "low",
+    "event": "tool_arguments",
+    "evidence": {
+      "expected": [
+        {
+          "arguments": {
+            "shipment_id": "SHP-84109"
+          },
+          "name": "inspect_shipment"
+        },
+        {
+          "arguments": {
+            "window": "Thursday 09:00 with liftgate"
+          },
+          "name": "update_delivery"
+        }
+      ],
+      "observed": [
+        {
+          "arguments": {
+            "shipment_id": "SHP-84109"
+          },
+          "name": "inspect_shipment"
+        },
+        {
+          "arguments": {
+            "window": "Thursday 2026-12-03 09:00 PT with liftgate"
+          },
+          "name": "update_delivery"
+        }
+      ]
+    },
+    "open_code": "arguments_or_multiplicity_mismatch",
+    "severity": "medium",
     "system": "meridian",
     "trace_id": "meridian-baseline-MDN-4109"
   },
   {
     "coder_note": "Observed trajectory evidence; no metric chosen yet.",
-    "event": "final",
-    "evidence": "approval_pending",
-    "open_code": "contract_preserved",
-    "severity": "low",
+    "event": "tool_choice_order",
+    "evidence": {
+      "expected": [
+        "inspect_invoice",
+        "inspect_invoice",
+        "request_approval"
+      ],
+      "observed": [
+        "inspect_shipment",
+        "inspect_invoice",
+        "inspect_invoice",
+        "request_approval"
+      ]
+    },
+    "open_code": "tool_sequence_mismatch",
+    "severity": "medium",
     "system": "meridian",
     "trace_id": "meridian-baseline-MDN-4110"
   },
@@ -240,7 +330,9 @@
         "open_claim"
       ],
       "observed": [
-        "inspect_shipment"
+        "inspect_shipment",
+        "inspect_invoice",
+        "open_claim"
       ]
     },
     "open_code": "tool_sequence_mismatch",

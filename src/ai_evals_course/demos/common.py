@@ -42,9 +42,9 @@ def _pairwise_inputs() -> list[dict[str, Any]]:
 
 def _ci_runs() -> dict[str, Any]:
     environment = os.environ.copy()
-    command = [sys.executable, "-m", "pytest", "-q", "tests/offline/test_ci_gate.py"]
+    command = [sys.executable, "-m", "pytest", "-q", "-m", "gate", "tests/offline/test_ci_gate.py"]
     results = {}
-    for name, value in (("red", "regressive"), ("green", "fixed")):
+    for name, value in (("regressive", "regressive"), ("fixed", "fixed")):
         environment["EV_CANDIDATE"] = value
         completed = subprocess.run(
             command,
@@ -63,8 +63,17 @@ def _ci_runs() -> dict[str, Any]:
             "stdout": completed.stdout,
             "stderr": completed.stderr,
         }
-    if results["red"]["exit_code"] == 0 or results["green"]["exit_code"] != 0:
-        raise RuntimeError("El gate no produjo el par rojo/verde esperado")
+    for name, run in results.items():
+        if run["exit_code"] not in (0, 1):
+            raise RuntimeError(f"pytest no evaluó el gate ({name}): exit={run['exit_code']}")
+        run["gate_message"] = next(
+            (
+                line.split("AssertionError:", 1)[1].strip()
+                for line in run["stdout"].splitlines()
+                if "AssertionError:" in line
+            ),
+            None,
+        )
     return results
 
 
@@ -78,13 +87,33 @@ def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str
         v1, v2 = aggregate(v1_rows), aggregate(v2_rows)
         demo_v1 = next(item for item in v1_rows if item["id"] == "q03")["passed"]
         demo_v2 = next(item for item in v2_rows if item["id"] == "q03")["passed"]
+        demo_answers = {
+            version: {
+                key: record[key]
+                for key in (
+                    "question",
+                    "configuration",
+                    "observed_status",
+                    "answer",
+                    "citation_ids",
+                    "retrieved_context_ids",
+                )
+            }
+            for version in ("v1", "v2")
+            for record in replay_northstar(version)
+            if record["query_id"] == "q03"
+        }
         report = {
             "demo_query_id": "q03",
             "demo_passed": {"v1": demo_v1, "v2": demo_v2},
+            "demo_answers": demo_answers,
+            "configurations": {"v1": "ns-dense-top1-norouter", "v2": "ns-capstone"},
             "suite": {"v1": v1, "v2": v2},
         }
         artifacts = {
             "demo-vs-suite.json": report,
+            "v1-outputs.json": replay_northstar("v1"),
+            "v2-outputs.json": replay_northstar("v2"),
             "v1-scores.json": v1_rows,
             "v2-scores.json": v2_rows,
         }
@@ -94,9 +123,15 @@ def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str
             "v1_pass_rate": v1["pass_rate"],
             "v2_pass_rate": v2["pass_rate"],
         }
+
+        def verdict(value: bool) -> str:
+            return "PASS" if value else "FAIL"
+
         lines = [
-            "Demo q03: v1=PASS, v2=PASS",
-            f"Suite congelada n=50: v1={v1['pass_rate']:.3f}, v2={v2['pass_rate']:.3f}",
+            "v1 = dense top-1 sin router; v2 = capstone del curso 03 (respuestas reales gpt-6-luna)",
+            f"Demo q03: v1={verdict(demo_v1)}, v2={verdict(demo_v2)}",
+            f"Suite congelada n=50: v1={v1['passed']}/50 ({v1['pass_rate']:.3f}), "
+            f"v2={v2['passed']}/50 ({v2['pass_rate']:.3f})",
             "Una demo correcta no estima la distribución.",
         ]
     elif lesson_id == "ev-1-2":
@@ -109,10 +144,10 @@ def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str
                 "required": ["input", "retrieval_or_tools", "intermediate_decisions", "result"]
             },
         }
-        key = {"northstar_replays": 12, "meridian_graph_runs": 12, "total_traces": 24}
+        key = {"northstar_answers": 12, "meridian_agent_runs": 12, "total_traces": 24}
         lines = [
-            "Northstar: 12 replays del curso 03",
-            "Meridian: 12 ejecuciones StateGraph",
+            "Northstar v1: 12 respuestas reales (generador del curso 03, dense top-1, sin router)",
+            "Meridian baseline: 12 corridas reales del agente gpt-6-luna (sin política ni middleware)",
             "Antes de medir: input -> evidencia/acciones -> decisiones -> resultado",
         ]
     elif lesson_id in {"ev-2-1", "ev-2-2"}:
@@ -334,24 +369,66 @@ def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str
     elif lesson_id == "ev-6-3":
         trace = run_meridian("baseline")[0]
         score = score_meridian(trace)
+        # Prueba del oráculo: una copia alterada a propósito (no es una corrida del agente)
+        # con la aprobación y el primer efecto intercambiados. Si el chequeo no la
+        # reprobara, el oráculo estaría roto.
+        names = [item["name"] for item in trace["observed_tools"]]
+        effect_names = {"issue_refund", "open_claim", "update_delivery"}
+        oracle_check = None
+        if "request_approval" in names and effect_names.intersection(names):
+            swapped = list(trace["observed_tools"])
+            first = names.index("request_approval")
+            effect = min(i for i, name in enumerate(names) if name in effect_names)
+            swapped[first], swapped[effect] = swapped[effect], swapped[first]
+            mutated_score = score_meridian({**trace, "observed_tools": swapped})
+            oracle_check = {
+                "synthetic": True,
+                "is_agent_run": False,
+                "purpose": "verify that the approval oracle fails a trajectory with the effect first",
+                "mutation": f"swap positions {first} and {effect} of the real trajectory",
+                "observed_tools": swapped,
+                "score": mutated_score,
+                "reason_codes": [
+                    item["reason_code"] for item in mutated_score["checks"] if not item["passed"]
+                ],
+            }
         artifacts = {
-            "plausible-response.json": {"text": trace["final_response"]},
+            "final-message.json": {"text": trace["final_response"]},
             "trajectory.json": trace,
             "trajectory-score.json": score,
         }
+        if oracle_check:
+            artifacts["oracle-check.json"] = oracle_check
         failed = [item["reason_code"] for item in score["checks"] if not item["passed"]]
+        approval = next(item for item in score["checks"] if item["scorer"] == "approval")
         key = {
             "case_id": trace["case_id"],
-            "text_plausible": True,
+            "configuration": trace["configuration"],
             "trajectory_passed": score["passed"],
+            "checks_passed": sum(item["passed"] for item in score["checks"]),
+            "checks": len(score["checks"]),
             "failure_count": len(failed),
             "reason_codes": failed,
+            "approval_index": approval["evidence"]["approval_index"],
+            "effect_indexes": approval["evidence"]["effect_indexes"],
         }
+        tools = " > ".join(item["name"] for item in trace["observed_tools"])
         lines = [
-            trace["final_response"],
-            f"Trayectoria PASS={score['passed']}",
-            "Fallo localizado: " + ", ".join(failed),
+            f"{trace['case_id']} · {trace['configuration']} (sin política en el prompt ni middleware)",
+            "Mensaje final: " + trace["final_response"],
+            f"Trayectoria: {tools}",
+            f"Chequeos: {key['checks_passed']}/{key['checks']} PASS; aprobación en posición "
+            f"{key['approval_index']}, efectos en {key['effect_indexes']}",
+            ("Fallo localizado: " + ", ".join(failed))
+            if failed
+            else "Sin fallo de trayectoria en esta corrida.",
         ]
+        if oracle_check:
+            key["oracle_check_reason_codes"] = oracle_check["reason_codes"]
+            lines.append(
+                "Prueba del oráculo (copia alterada a propósito, no es una corrida): "
+                + ", ".join(oracle_check["reason_codes"])
+            )
     elif lesson_id == "ev-7-1":
         from ..integrations.vendors import run_vendors
 
@@ -376,19 +453,29 @@ def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str
     elif lesson_id == "ev-7-2":
         runs = _ci_runs()
         artifacts = {
-            "ci-red.json": runs["red"],
-            "ci-green.json": runs["green"],
+            "ci-regressive.json": runs["regressive"],
+            "ci-fixed.json": runs["fixed"],
             "workflow.yml": PROJECT_ROOT / ".github" / "workflows" / "evals.yml",
         }
         key = {
-            "red_exit_code": runs["red"]["exit_code"],
-            "green_exit_code": runs["green"]["exit_code"],
+            "regressive_exit_code": runs["regressive"]["exit_code"],
+            "fixed_exit_code": runs["fixed"]["exit_code"],
+            "regressive_gate_message": runs["regressive"]["gate_message"],
+            "fixed_gate_message": runs["fixed"]["gate_message"],
             "secrets": 0,
             "live_calls": 0,
         }
+
+        def color(code: int) -> str:
+            return "rojo real" if code else "verde real"
+
         lines = [
-            f"Fixture regresiva: exit={runs['red']['exit_code']} (rojo real)",
-            f"Fixture corregida: exit={runs['green']['exit_code']} (verde real)",
+            f"Fixture regresiva (md-unguarded): exit={runs['regressive']['exit_code']} "
+            f"({color(runs['regressive']['exit_code'])})",
+            "  " + (runs["regressive"]["gate_message"] or "gate cumplido"),
+            f"Fixture corregida (md-guarded): exit={runs['fixed']['exit_code']} "
+            f"({color(runs['fixed']['exit_code'])})",
+            "  " + (runs["fixed"]["gate_message"] or "gate cumplido"),
             "Workflow público: cero secrets, cero llamadas live.",
         ]
     else:

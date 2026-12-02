@@ -1,8 +1,8 @@
 {
   "screenshot_status": "complete",
   "source_capture_hashes": {
-    "ev-7-1": "c74ded58a70ca6ac7c29d3d7b3df8bfe9f3e77f875ac945720a1c38a506018e0",
-    "ev-7-2": "dfdb8227da68f912e6690dcc7e6ced47d8a89c6ed7886852680e9bb8b952b897"
+    "ev-7-1": "cb6bba8be3c768696f360021b4c6b7eb8e9aa3b50ab44f3b295cc8ede5fe2fa8",
+    "ev-7-2": "a907fe0107762de2e5fbbd7e1a991edafe81fc6e63743cd76c364e0851ae0a95"
   },
   "vendors": [
     "langfuse",

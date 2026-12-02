@@ -1,5 +1,5 @@
 [1;36mev-1-2[0m · OFFLINE · cálculo determinista
-Northstar: 12 replays del curso 03
-Meridian: 12 ejecuciones StateGraph
+Northstar v1: 12 respuestas reales (generador del curso 03, dense top-1, sin router)
+Meridian baseline: 12 corridas reales del agente gpt-6-luna (sin política ni middleware)
 Antes de medir: input -> evidencia/acciones -> decisiones -> resultado
-Duración: 0.043s
+Duración: 0.037s
