@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 8.97e-05,
+  "input_tokens": 782,
+  "items": [
+    {
+      "arguments": "{\"documents\":[\"temperature_log\",\"seal_record\"]}",
+      "call_id": "call_2260b3ce452347c2a6e64e1195d65b48",
+      "name": "request_documents",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 23,
+  "reasoning_tokens": 0,
+  "request_hash": "023024447421f4d08115eace4b3234777d872a16952a92e2cf2c776b2dc871c6",
+  "response_id": "resp_0b67b518a93e01e9016b10842393d487d192b0b7b32702e249"
+}

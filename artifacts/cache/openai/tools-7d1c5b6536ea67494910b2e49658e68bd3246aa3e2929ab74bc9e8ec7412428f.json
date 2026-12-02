@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001512,
+  "input_tokens": 987,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"claim_opened\",\"customer_message\":\"We confirmed that 3 of 4 skids (18 of 24 display racks) were delivered, and skid 4 was last scanned at the Salt Lake City cross-dock on November 29. A trace claim has been opened (CLM-4107). We’ve also requested the pallet count and signed delivery receipt; those documents are pending. We have not proposed or issued a credit.\"}",
+      "call_id": "call_815591d66ee646a4bd06d9d0386fb7ce",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 105,
+  "reasoning_tokens": 0,
+  "request_hash": "7d1c5b6536ea67494910b2e49658e68bd3246aa3e2929ab74bc9e8ec7412428f",
+  "response_id": "resp_07edd6c363753443016b1084285efc87d19052d15bf547a934"
+}

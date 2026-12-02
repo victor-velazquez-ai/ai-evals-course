@@ -20,6 +20,8 @@ def data_hashes() -> dict[str, str]:
         "northstar_chunks": DATA_ROOT / "northstar" / "chunks.jsonl",
         "meridian_cases": DATA_ROOT / "meridian" / "cases.json",
         "calibration_labels": DATA_ROOT / "calibration" / "labels.jsonl",
+        "calibration_v2_outputs": DATA_ROOT / "calibration" / "v2-outputs.jsonl",
+        "meridian_tool_backend": DATA_ROOT / "meridian" / "tool-backend.json",
     }
     return {name: sha256_file(path) for name, path in paths.items() if path.exists()}
 

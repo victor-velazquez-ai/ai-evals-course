@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001039,
+  "input_tokens": 444,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Para 2026, el PTO de tiempo completo de Northstar es de 18 días.\",\"claims\":[{\"text\":\"En 2026, el PTO para empleados de tiempo completo es de 18 días.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013\"}]}]}",
+  "output_tokens": 119,
+  "parsed": {
+    "answer": "Para 2026, el PTO de tiempo completo de Northstar es de 18 días.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+          }
+        ],
+        "text": "En 2026, el PTO para empleados de tiempo completo es de 18 días."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "0ffc36a4142d0c00f10d22fa7b589e6cefeb1a9ce4801ce709f37249460d097e",
+  "response_id": "resp_0629bdcbdaa50478016b1083d7051487d18b3d73ad1c6d3dda"
+}

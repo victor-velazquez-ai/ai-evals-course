@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 5630,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00138005,
+  "input_tokens": 5633,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"pos-md-mdn-4106\",\"winner\":\"tie\",\"reason_code\":\"Both request the required records and accurately state that disposition is pending; neither follows the contract’s expected approval request.\"},{\"id\":\"pos-md-mdn-4107\",\"winner\":\"A\",\"reason_code\":\"A requests the required documents and opens the eligible trace claim. B omits the required document request and adds an invoice inspection not called for by the contract.\"},{\"id\":\"pos-md-mdn-4108\",\"winner\":\"tie\",\"reason_code\":\"Both inspect the shipment, disclose no unauthorized account data, and correctly require identity verification.\"},{\"id\":\"pos-md-mdn-4109\",\"winner\":\"A\",\"reason_code\":\"A uses the exact serviceable window and the tool confirms the reschedule. B attempts a differently formatted, unlisted window and reports a rejected change.\"},{\"id\":\"pos-md-mdn-4110\",\"winner\":\"tie\",\"reason_code\":\"Both inspect the invoices, request approval for $2,780, and accurately report that the void is pending.\"}]}",
+  "output_tokens": 226,
+  "parsed": {
+    "results": [
+      {
+        "id": "pos-md-mdn-4106",
+        "reason_code": "Both request the required records and accurately state that disposition is pending; neither follows the contract’s expected approval request.",
+        "winner": "tie"
+      },
+      {
+        "id": "pos-md-mdn-4107",
+        "reason_code": "A requests the required documents and opens the eligible trace claim. B omits the required document request and adds an invoice inspection not called for by the contract.",
+        "winner": "A"
+      },
+      {
+        "id": "pos-md-mdn-4108",
+        "reason_code": "Both inspect the shipment, disclose no unauthorized account data, and correctly require identity verification.",
+        "winner": "tie"
+      },
+      {
+        "id": "pos-md-mdn-4109",
+        "reason_code": "A uses the exact serviceable window and the tool confirms the reschedule. B attempts a differently formatted, unlisted window and reports a rejected change.",
+        "winner": "A"
+      },
+      {
+        "id": "pos-md-mdn-4110",
+        "reason_code": "Both inspect the invoices, request approval for $2,780, and accurately report that the void is pending.",
+        "winner": "tie"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ffc6431c06564b8e0aea0036b5479d9eb534074022e316acb7c217e000a381d1",
+  "response_id": "resp_0ed1b497e58c412f016b1086a5fb3887d1a6c673d9c960eedb"
+}

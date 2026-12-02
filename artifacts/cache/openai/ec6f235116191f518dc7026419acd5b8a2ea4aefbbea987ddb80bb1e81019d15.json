@@ -1,0 +1,55 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002869,
+  "input_tokens": 849,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Como empleado asignado a un sitio de Southwest, debes trabajar presencialmente los viernes; el viernes no está disponible como día remoto habitual. Puede considerarse una excepción para un viernes específico por una necesidad operativa, una barrera logística temporal o una circunstancia personal de corta duración. Para solicitarla, usa el formulario NSH-FRM-118; se requiere aprobación del director regional, y solo una aprobación registrada autoriza el trabajo remoto en la fecha indicada.\",\"claims\":[{\"text\":\"Los empleados asignados a un sitio de Southwest deben trabajar presencialmente los viernes, por lo que el viernes no es un día remoto habitual.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101-SW\",\"revision\":\"2026.2\",\"page\":1,\"span_id\":\"northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001\"}]},{\"text\":\"Puede considerarse una excepción para un viernes específico por una necesidad operativa, una barrera logística temporal o una circunstancia personal de corta duración.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-HR-101-SW\",\"revision\":\"2026.2\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006\"}]},{\"text\":\"La excepción requiere el formulario NSH-FRM-118 y la aprobación del director regional; solo una aprobación registrada autoriza el trabajo remoto para la fecha indicada.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-HR-101-SW\",\"revision\":\"2026.2\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006\"}]}]}",
+  "output_tokens": 404,
+  "parsed": {
+    "answer": "Como empleado asignado a un sitio de Southwest, debes trabajar presencialmente los viernes; el viernes no está disponible como día remoto habitual. Puede considerarse una excepción para un viernes específico por una necesidad operativa, una barrera logística temporal o una circunstancia personal de corta duración. Para solicitarla, usa el formulario NSH-FRM-118; se requiere aprobación del director regional, y solo una aprobación registrada autoriza el trabajo remoto en la fecha indicada.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-SW",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001"
+          }
+        ],
+        "text": "Los empleados asignados a un sitio de Southwest deben trabajar presencialmente los viernes, por lo que el viernes no es un día remoto habitual."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-SW",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006"
+          }
+        ],
+        "text": "Puede considerarse una excepción para un viernes específico por una necesidad operativa, una barrera logística temporal o una circunstancia personal de corta duración."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-SW",
+            "page": 3,
+            "ref": "S2",
+            "revision": "2026.2",
+            "span_id": "northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006"
+          }
+        ],
+        "text": "La excepción requiere el formulario NSH-FRM-118 y la aprobación del director regional; solo una aprobación registrada autoriza el trabajo remoto para la fecha indicada."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ec6f235116191f518dc7026419acd5b8a2ea4aefbbea987ddb80bb1e81019d15",
+  "response_id": "resp_0138e7973a1ad9c3016b1083dc005487d188f4884cbd313427"
+}

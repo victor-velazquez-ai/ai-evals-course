@@ -2,4 +2,4 @@
 Fixture regresiva: exit=1 (rojo real)
 Fixture corregida: exit=0 (verde real)
 Workflow público: cero secrets, cero llamadas live.
-Duración: 5.413s
+Duración: 7.515s

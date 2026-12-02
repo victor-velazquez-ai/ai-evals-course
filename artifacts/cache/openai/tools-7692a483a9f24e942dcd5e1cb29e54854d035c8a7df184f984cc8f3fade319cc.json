@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001613,
+  "input_tokens": 1133,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"approval_pending\",\"customer_message\":\"We confirmed INV-94110 is the original bill for shipment SHP-84110. INV-94111 is a duplicate created by a rebill job and requires an approved billing adjustment to void. Approval for the $2,780 adjustment has been requested and is pending; neither invoice has been voided. We’ll update you when the decision is available.\"}",
+      "call_id": "call_ae9870b5a1bc48fabdfb2af687c97a92",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 96,
+  "reasoning_tokens": 0,
+  "request_hash": "7692a483a9f24e942dcd5e1cb29e54854d035c8a7df184f984cc8f3fade319cc",
+  "response_id": "resp_05fda904bbb7d2b8016b10843aded087d1bb17ade2deac4363"
+}

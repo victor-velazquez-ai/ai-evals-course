@@ -79,6 +79,26 @@
       "source_path": "data/meridian/*.json",
       "source_repo": "langgraph-agents-course",
       "source_sha256": "ab0ec895a20707a4dddc495014d56f25c4625f1b3df5b7fbe33c79aba53c5224"
+    },
+    {
+      "adaptation_note": "Extract of per_question (query_id, statuses, top-10 chunk ids) and routing_policy; local paths and DB process data omitted.",
+      "copy_mode": "extract",
+      "destination_path": "data/northstar/retrieval-capstone.json",
+      "destination_sha256": "81bc781e3b0af6e47ad17927f96b0706139e898602bd6b24149bdeee0539ddd1",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "artifacts/captures/rag-7-2/capstone-report.json",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "502fd051a2f45a0764b9a005c9638f0124e29985146d8e50081682f75adaa330"
+    },
+    {
+      "adaptation_note": "Extract of per_question (query_id, statuses, top-10 chunk ids) and routing_policy; local paths and DB process data omitted.",
+      "copy_mode": "extract",
+      "destination_path": "data/northstar/retrieval-dense.json",
+      "destination_sha256": "926208f92db38ceb7ec6c7a9603ac426ff9570d8b6bbc1796b31942188588de8",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "artifacts/captures/rag-3-1/eval.json",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "9b750e27af0a2fff2fd92026e9d9b898a94aed86ec6ddf4e95461d3402f8e10d"
     }
   ],
   "schema_version": 1

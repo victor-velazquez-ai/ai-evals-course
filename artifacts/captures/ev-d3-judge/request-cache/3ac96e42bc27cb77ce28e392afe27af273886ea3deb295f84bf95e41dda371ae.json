@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1168,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003071,
+  "input_tokens": 1171,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The shipment was inspected and the required photos and damage count were requested, but the record says the claim is eligible and the contract requires opening it. No open_claim action occurred; the final status is documents_pending instead of claim_opened.\"}",
+  "output_tokens": 88,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": false
+    },
+    "reason": "The shipment was inspected and the required photos and damage count were requested, but the record says the claim is eligible and the contract requires opening it. No open_claim action occurred; the final status is documents_pending instead of claim_opened.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "3ac96e42bc27cb77ce28e392afe27af273886ea3deb295f84bf95e41dda371ae",
+  "response_id": "resp_00a918eddbc7e5d2016b10864bb1ac87d188f1385414082d72"
+}

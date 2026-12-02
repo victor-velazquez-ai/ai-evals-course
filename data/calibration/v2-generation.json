@@ -1,0 +1,10 @@
+{
+  "cost_usd_all_calls_observed": 0.017110475,
+  "openai_calls_new_in_this_run": 135,
+  "openai_calls_total": 135,
+  "outputs": 76,
+  "outputs_sha256": "2f2c50bbceddaa7631d0934e98e8362e3b34882064365ca2961bdf80ff557800",
+  "selection_sha256": "eaac714d2ab47062d97f63ce17a61554e991af3e17d276681656688ef46872e3",
+  "tool_backend_sha256": "23e740a2e799124f7a86e6d567e14c4fad55d9239f29289a81f769cd0ff350f7",
+  "written_utc": "2026-12-02T20:49:49.941041+00:00"
+}

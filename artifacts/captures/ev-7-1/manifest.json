@@ -6,9 +6,49 @@
       "sha256": "5e35a5cf4a7dac1ac993c881383f8e0e9a9954b6bf9e3b99a055f5570e484f2d"
     },
     {
-      "bytes": 1523,
+      "bytes": 2198,
+      "path": "langfuse-v1.cdp.json",
+      "sha256": "39580513b6a10cda88923a404bcd3c3eeed5b09a9bc81653241da6289ca74a70"
+    },
+    {
+      "bytes": 126150,
+      "path": "langfuse-v1.png",
+      "sha256": "0342e9a08332bdd54a5fb80cad0e7a2a6521dac8ad53fe2bb2370ee68f5f8979"
+    },
+    {
+      "bytes": 2198,
+      "path": "langfuse-v2.cdp.json",
+      "sha256": "987c98eeab4e9524124d2510013d498bd0aeb6bd66dbe7607eeed49bb410eb8f"
+    },
+    {
+      "bytes": 126442,
+      "path": "langfuse-v2.png",
+      "sha256": "757a59cb8eb882fbec7a3b340f043aff79c60ac06204f7b5d4a4904f2689eae7"
+    },
+    {
+      "bytes": 2360,
+      "path": "langsmith-v1.cdp.json",
+      "sha256": "a7437298adcd4f643a7fc4705447ed40491c6065ba3696d489cf3c4258f73099"
+    },
+    {
+      "bytes": 185177,
+      "path": "langsmith-v1.png",
+      "sha256": "468b3139615cff35af6b72e7053cc8c3f99088950fc0c673c554d37e59d5a46f"
+    },
+    {
+      "bytes": 2360,
+      "path": "langsmith-v2.cdp.json",
+      "sha256": "64ae4efd761af6ec3a2c9c4a23b9233590588e97e557d03d772fabc212f81058"
+    },
+    {
+      "bytes": 185067,
+      "path": "langsmith-v2.png",
+      "sha256": "528d8960e1b8ddcf98f556d7f6c9f8e6c165802e2c60f6d376ff911501704b22"
+    },
+    {
+      "bytes": 1755,
       "path": "run.json",
-      "sha256": "f0046360b32476287d4f2d00799b7de48f7f22ca7e3a0af3c21a9c743b9a52cb"
+      "sha256": "a4702838d684dd8b8c16bcca7dcbd05dc8aca45d72d2ca676a320fd75b705ba0"
     },
     {
       "bytes": 0,
@@ -18,17 +58,17 @@
     {
       "bytes": 206,
       "path": "stdout.ansi",
-      "sha256": "7ca815d6fba801041d7bfa537472f16a70ff69b6f36ab0d3e3df15901bcd5bf6"
+      "sha256": "c45efb96a1ca89fd1474706909beec8a0001ed5f711a6e674e8287779eb45738"
     },
     {
       "bytes": 195,
       "path": "stdout.txt",
-      "sha256": "3c7431767aa05557a814c24d4030ff82e17a78ac9957d06cbd49414a4eafe496"
+      "sha256": "5d92530b78a4cb5f13f21c94a6849bc6fc1a277e2b81effc6e5aa969b235202d"
     },
     {
-      "bytes": 4815,
+      "bytes": 1430,
       "path": "ui-screenshot-commands.json",
-      "sha256": "a40e3131d96ad375b9066965732049bc76df1369217db48621169f305d0bd2d0"
+      "sha256": "12f32bc7e410d3cb98be7553aa886e9c5743d58d79b93230325a553af225ad5d"
     },
     {
       "bytes": 14227,
@@ -36,6 +76,6 @@
       "sha256": "cbd5d946e9ad1460ff448fcc0f24d26b590cd172e0274ffeef7d7f967835a213"
     }
   ],
-  "package_sha256": "6a59f3a978ab7c977a93440f6f3c309d7e535527d2a654b0bdbc0b4849f56d42",
+  "package_sha256": "c74ded58a70ca6ac7c29d3d7b3df8bfe9f3e77f875ac945720a1c38a506018e0",
   "schema_version": 1
 }

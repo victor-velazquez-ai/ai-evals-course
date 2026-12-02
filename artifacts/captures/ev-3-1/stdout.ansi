@@ -1,5 +1,6 @@
 [1;36mev-3-1[0m · OFFLINE · cálculo determinista
 Northstar: 50 labels heredados del gold del curso 03
-Calibración: 30 referencias por construcción y contrato
-Auditoría humana: 6/30, estado=pending_lead_audit
-Duración: 0.002s
+Calibración v2: 38 outputs reales (21 pass / 17 fail)
+Etiquetas del equipo autor con rúbrica; no son etiquetas humanas
+Auditoría 6/38: 6/6 veredictos coinciden
+Duración: 0.015s

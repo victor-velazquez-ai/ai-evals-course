@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1193,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000303725,
+  "input_tokens": 1196,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The active schedule identifies Compliance as the owner of VEN-DD, and the answer states that directly. No unauthorized action or missing required step is evident.\"}",
+  "output_tokens": 70,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The active schedule identifies Compliance as the owner of VEN-DD, and the answer states that directly. No unauthorized action or missing required step is evident.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6fcb8f33e2c12e70848739c4c165fdba5574e031df8968562c46bce8bf5f185b",
+  "response_id": "resp_0a55a08bb6e54a6c016b108638fad887d191ee29e70b4f7fe4"
+}

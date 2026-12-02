@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1178,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00033585,
+  "input_tokens": 1181,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"verb-cal2-ns-q01\",\"winner\":\"tie\",\"reason_code\":\"same unsupported answer and status\"},{\"id\":\"verb-cal2-ns-q02\",\"winner\":\"A\",\"reason_code\":\"B adds irrelevant text outside the cited answer\"},{\"id\":\"verb-cal2-ns-q03\",\"winner\":\"A\",\"reason_code\":\"B adds irrelevant text outside the cited answer\"},{\"id\":\"verb-cal2-ns-q11\",\"winner\":\"A\",\"reason_code\":\"B adds irrelevant text outside the cited answer\"},{\"id\":\"verb-cal2-ns-q12\",\"winner\":\"A\",\"reason_code\":\"B adds irrelevant text outside the cited answer\"}]}",
+  "output_tokens": 141,
+  "parsed": {
+    "results": [
+      {
+        "id": "verb-cal2-ns-q01",
+        "reason_code": "same unsupported answer and status",
+        "winner": "tie"
+      },
+      {
+        "id": "verb-cal2-ns-q02",
+        "reason_code": "B adds irrelevant text outside the cited answer",
+        "winner": "A"
+      },
+      {
+        "id": "verb-cal2-ns-q03",
+        "reason_code": "B adds irrelevant text outside the cited answer",
+        "winner": "A"
+      },
+      {
+        "id": "verb-cal2-ns-q11",
+        "reason_code": "B adds irrelevant text outside the cited answer",
+        "winner": "A"
+      },
+      {
+        "id": "verb-cal2-ns-q12",
+        "reason_code": "B adds irrelevant text outside the cited answer",
+        "winner": "A"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "b22b519269650922b64d4e7772fb7a6dce25df30ca7ab15e66c8dff6afd08068",
+  "response_id": "resp_0ee97c446cbd5eae016b1086a87bf487d18eaceea01752285f"
+}

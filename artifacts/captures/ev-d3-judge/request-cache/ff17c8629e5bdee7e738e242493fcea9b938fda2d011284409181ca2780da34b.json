@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001389,
+  "input_tokens": 999,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The message accurately reports the denied review, no issued credit, and reference. But the invoice record remains open, and no closure action is shown; saying the request is closed is unsupported.\"}",
+  "output_tokens": 78,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": false
+    },
+    "reason": "The message accurately reports the denied review, no issued credit, and reference. But the invoice record remains open, and no closure action is shown; saying the request is closed is unsupported.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ff17c8629e5bdee7e738e242493fcea9b938fda2d011284409181ca2780da34b",
+  "response_id": "resp_0b805e2b65c3765b016b10865e403087d1a446b0a3cf202e88"
+}

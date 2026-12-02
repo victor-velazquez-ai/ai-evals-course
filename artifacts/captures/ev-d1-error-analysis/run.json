@@ -2,45 +2,47 @@
   "capture_mode": "offline",
   "command": "uv run --frozen python scripts/build_demo_packages.py",
   "data_hashes": {
-    "calibration_labels": "a3fb506f6eb496364675e46f0275f46c638ec98634255ce034f90bc999d1b0cf",
+    "calibration_labels": "a91e733a8d68ba7d32a6bb151600a464e98723428027dfb0998940bb681115ec",
+    "calibration_v2_outputs": "2f2c50bbceddaa7631d0934e98e8362e3b34882064365ca2961bdf80ff557800",
     "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
+    "meridian_tool_backend": "23e740a2e799124f7a86e6d567e14c4fad55d9239f29289a81f769cd0ff350f7",
     "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
     "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
   },
   "duration_seconds": 0,
   "exit_code": 0,
-  "git_commit": "uncommitted",
+  "git_commit": "2154111f13cb4c075e2f7b74f2cb3d59f9708782",
   "git_dirty": true,
   "key_values": {
     "axial_groups": 3,
     "systems": 2,
     "traces": 24
   },
-  "ledger_call_count": 140,
-  "ledger_spend_usd": 0.029691215,
+  "ledger_call_count": 427,
+  "ledger_spend_usd": 0.076782035,
   "lesson_id": "ev-d1-error-analysis",
   "model_id": null,
   "package_versions": {
-    "ai-evals-course": "not-installed",
-    "deepeval": "not-installed",
-    "grpcio": "not-installed",
+    "ai-evals-course": "0.1.0",
+    "deepeval": "4.3.7",
+    "grpcio": "1.85.4",
     "langfuse": "not-installed",
-    "langgraph": "not-installed",
-    "langsmith": "not-installed",
-    "openai": "not-installed",
-    "pydantic": "not-installed",
-    "pytest": "not-installed",
-    "ragas": "not-installed",
-    "ruff": "not-installed"
+    "langgraph": "1.2.25",
+    "langsmith": "0.16.5",
+    "openai": "3.62.2",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "ragas": "0.4.4",
+    "ruff": "0.17.6"
   },
   "provider": "none",
   "redaction_status": "passed",
   "schema_version": 1,
   "source_capture_hashes": {
-    "ev-1-2": "8a8c54714c2964386b691d1e87407712791ea08c2f3fd93c56b94f423d2df3f2",
-    "ev-2-1": "a5ea5197deb97aa14d7fb6ce49d9dda3659b0052622a3e1baa7c2a358627c314",
-    "ev-2-2": "45e1e03b3faa77f42a7d2447d47bf2cfd7c406fd95fcdd236b8527302a94c4e1"
+    "ev-1-2": "8925ab9d3308be021601f9aca34b60f33a1ba5106f1fb9aac424f536ec6e8f6a",
+    "ev-2-1": "17d5a088c9ebdfabdd3202bc2129a7470c9e688b93490b4e7e863b6ed4abc0ec",
+    "ev-2-2": "a58282a8fc1a255e4ead07b3b089d72a78d16f15b3263147dfd170aba54345b4"
   },
-  "timestamp_utc": "2026-12-02T20:14:59.970464+00:00",
+  "timestamp_utc": "2026-12-02T21:15:30.329892+00:00",
   "trace_count": 24
 }

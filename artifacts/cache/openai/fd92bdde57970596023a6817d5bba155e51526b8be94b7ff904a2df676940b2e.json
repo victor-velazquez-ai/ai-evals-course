@@ -1,0 +1,55 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002941,
+  "input_tokens": 491,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El flujo de recuperación coordinado por el responsable de recuperación y documentado en SEC-PRIV-7 registra los tiempos, aprobaciones, entornos afectados, resultados de consumidores, estado de la credencial retirada, disposición del sobre, referencia del incidente, excepciones y traspaso de monitoreo. La recuperación se considera completa cuando la nueva credencial está en la bóveda aprobada, los consumidores requeridos superan sus comprobaciones, el valor anterior está deshabilitado, se atienden los consumidores retrasados, los registros de autenticación no muestran fallos inexplicables y el material de recuperación de reemplazo tiene un responsable; el operador y el verificador confirman el resultado.\",\"claims\":[{\"text\":\"El cierre SEC-PRIV-7 registra tiempos, aprobaciones, entornos afectados, resultados de consumidores, estado de la credencial retirada, disposición del sobre, referencia del incidente, excepciones y traspaso de monitoreo, y no contiene secretos recuperables.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-520\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010\"}]},{\"text\":\"La recuperación se completa cuando la nueva credencial está en la bóveda aprobada, los consumidores requeridos superan sus comprobaciones, el valor anterior está deshabilitado, se atienden los consumidores retrasados, los registros de autenticación no muestran fallos inexplicables y el material de recuperación de reemplazo tiene un responsable; el operador y el verificador reconocen el resultado.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-520\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010\"}]},{\"text\":\"El responsable de recuperación coordina el runbook y las comunicaciones.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-520\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010\"}]}]}",
+  "output_tokens": 490,
+  "parsed": {
+    "answer": "El flujo de recuperación coordinado por el responsable de recuperación y documentado en SEC-PRIV-7 registra los tiempos, aprobaciones, entornos afectados, resultados de consumidores, estado de la credencial retirada, disposición del sobre, referencia del incidente, excepciones y traspaso de monitoreo. La recuperación se considera completa cuando la nueva credencial está en la bóveda aprobada, los consumidores requeridos superan sus comprobaciones, el valor anterior está deshabilitado, se atienden los consumidores retrasados, los registros de autenticación no muestran fallos inexplicables y el material de recuperación de reemplazo tiene un responsable; el operador y el verificador confirman el resultado.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-520",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010"
+          }
+        ],
+        "text": "El cierre SEC-PRIV-7 registra tiempos, aprobaciones, entornos afectados, resultados de consumidores, estado de la credencial retirada, disposición del sobre, referencia del incidente, excepciones y traspaso de monitoreo, y no contiene secretos recuperables."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-520",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010"
+          }
+        ],
+        "text": "La recuperación se completa cuando la nueva credencial está en la bóveda aprobada, los consumidores requeridos superan sus comprobaciones, el valor anterior está deshabilitado, se atienden los consumidores retrasados, los registros de autenticación no muestran fallos inexplicables y el material de recuperación de reemplazo tiene un responsable; el operador y el verificador reconocen el resultado."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-520",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010"
+          }
+        ],
+        "text": "El responsable de recuperación coordina el runbook y las comunicaciones."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "fd92bdde57970596023a6817d5bba155e51526b8be94b7ff904a2df676940b2e",
+  "response_id": "resp_09c3c997dc197d35016b1083cb9ee087d1868a5b8e001538da"
+}

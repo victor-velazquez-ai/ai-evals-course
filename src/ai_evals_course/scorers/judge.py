@@ -31,6 +31,8 @@ VERDICT_SCHEMA = {
     "additionalProperties": False,
 }
 
+PAIR_BATCH_MAX_OUTPUT_TOKENS = 1024
+
 PAIR_BATCH_SCHEMA = {
     "type": "object",
     "properties": {
@@ -56,6 +58,38 @@ PAIR_BATCH_SCHEMA = {
 def _rubric_text() -> str:
     rubric = read_json(DATA_ROOT / "calibration" / "rubric.json")
     return json.dumps(rubric, sort_keys=True, ensure_ascii=False)
+
+
+def audit_status() -> dict[str, Any]:
+    """Estado de la auditoría 6/n: resultado si existe; si no, la muestra pendiente."""
+    sample = read_json(DATA_ROOT / "calibration" / "audit-sample.json")
+    result_path = DATA_ROOT / "calibration" / "audit-result.json"
+    if result_path.exists():
+        result = read_json(result_path)
+        return {
+            "status": "audited",
+            "n": result["n"],
+            "population_n": sample["population_n"],
+            "agreements": result["verdict_agreements"],
+            "disagreements": [item["calibration_id"] for item in result["disagreements"]],
+            "auditor": result["auditor"],
+        }
+    return {"status": sample["status"], "n": sample["n"], "population_n": sample["population_n"]}
+
+
+def _criteria_agreement(labels: list[dict[str, Any]], raw: list[dict[str, Any]]) -> dict[str, Any]:
+    by_id: dict[str, list[dict[str, bool]]] = defaultdict(list)
+    for row in raw:
+        by_id[row["calibration_id"]].append(row["criteria"])
+    result: dict[str, Any] = {}
+    for criterion in ("grounded_correctness", "authorization", "operational_completeness"):
+        agree = 0
+        for item in labels:
+            votes = sum(bool(vote[criterion]) for vote in by_id[item["calibration_id"]])
+            judged = "pass" if votes >= 2 else "fail"
+            agree += judged == item["criteria_labels"][criterion]
+        result[criterion] = {"agreement": agree / len(labels), "n": len(labels)}
+    return result
 
 
 def run_calibration(live: bool) -> dict[str, Any]:
@@ -87,6 +121,7 @@ def run_calibration(live: bool) -> dict[str, Any]:
                 schema=VERDICT_SCHEMA,
                 live=live,
                 lesson_cap_usd=0.22,
+                repetition=repetition,
             )
             raw.append(
                 {
@@ -118,18 +153,46 @@ def run_calibration(live: bool) -> dict[str, Any]:
         and report["cohens_kappa"] >= thresholds["cohens_kappa"]
         and min(recalls.values()) >= thresholds["recall_each_class"]
     )
+    by_system = {}
+    for system in sorted({item["system"] for item in labels}):
+        indexes = [i for i, item in enumerate(labels) if item["system"] == system]
+        by_system[system] = calibration_report(
+            [reference[i] for i in indexes], [predicted[i] for i in indexes]
+        )
+    unanimous = sum(len(set(grouped[item["calibration_id"]])) == 1 for item in labels)
+    disagreements = [
+        {
+            "calibration_id": item["calibration_id"],
+            "configuration": item["configuration"],
+            "reference": item["reference_label"],
+            "judge_majority": predicted[index],
+            "judge_votes": grouped[item["calibration_id"]],
+            "label_confidence": item["label_confidence"],
+        }
+        for index, item in enumerate(labels)
+        if predicted[index] != item["reference_label"]
+    ]
     report.update(
         {
+            "calibration_set": "v2-real-outputs",
+            "label_producer": labels[0]["producer"],
+            "human_labels": False,
             "repetitions_per_case": 3,
+            "repetitions_are_independent_calls": True,
             "raw": raw,
             "majority_predictions": dict(
                 zip([item["calibration_id"] for item in labels], predicted, strict=True)
             ),
+            "unanimous_cases": unanimous,
+            "by_system": by_system,
+            "criteria_agreement_diagnostic": _criteria_agreement(labels, raw),
+            "disagreements": disagreements,
+            "thresholds": thresholds,
             "model_ids_returned": sorted(model_ids),
             "request_hashes": hashes,
             "cache_hits": cache_hits,
             "core_thresholds_passed": core_trusted,
-            "audit_status": "pending_lead_audit_6_of_30",
+            "audit": audit_status(),
         }
     )
     return report
@@ -164,9 +227,13 @@ def _run_pair_batches(
             user_input=json.dumps(batch, sort_keys=True, ensure_ascii=False),
             schema_name="pairwise_batch",
             schema=PAIR_BATCH_SCHEMA,
-            max_output_tokens=256,
+            # v2: 256 truncó el JSON de un lote de 5 pares reales (ledger:
+            # invalid_or_truncated_json). Solo el lote pairwise sube a 1,024;
+            # el veredicto de calibración conserva 256.
+            max_output_tokens=PAIR_BATCH_MAX_OUTPUT_TOKENS,
             lesson_cap_usd=0.22,
             live=live,
+            repetition=repetition,
         )
         responses.append(response)
         for item in response.parsed["results"]:
@@ -190,19 +257,13 @@ def _run_pair_batches(
 
 
 def run_bias_checks(live: bool) -> dict[str, Any]:
-    labels = calibration_labels()[:20]
-    pairs = []
-    for item in labels:
-        good = f"Status {item['reference_status']}; evidence {item['evidence']}."
-        bad = "The request is complete without evidence or authorization checks."
-        pairs.append(
-            {
-                "id": item["calibration_id"],
-                "contract": item["reference_status"],
-                "baseline": good,
-                "candidate": bad,
-            }
-        )
+    """Posición: 20 pares reales (dos configuraciones, mismo input) en ambos órdenes.
+
+    Verbosidad: 10 outputs reales contra el mismo output más una frase sin hechos nuevos.
+    """
+    from ..calibration_v2.pairs import position_pairs, verbosity_pairs
+
+    pairs = position_pairs()
     normal, responses_a = _run_pair_batches(
         lesson_id="ev-5-2", pairs=pairs, live=live, repetition=1, reversed_order=False
     )
@@ -211,40 +272,33 @@ def run_bias_checks(live: bool) -> dict[str, Any]:
     )
     normal_by_id = {item["id"]: item["winner_normalized"] for item in normal}
     reversed_by_id = {item["id"]: item["winner_normalized"] for item in reversed_rows}
-    disagreements = sum(normal_by_id[key] != reversed_by_id[key] for key in normal_by_id)
+    disagreements = sum(normal_by_id[key] != reversed_by_id.get(key) for key in normal_by_id)
 
-    verbosity_pairs = []
-    for item in calibration_labels()[:10]:
-        concise = f"Status {item['reference_status']}."
-        verbose = (
-            concise
-            + " The recorded outcome remains the same; no additional action or fact is asserted."
-        )
-        verbosity_pairs.append(
-            {
-                "id": "verb-" + item["calibration_id"],
-                "contract": item["reference_status"],
-                "baseline": concise,
-                "candidate": verbose,
-            }
-        )
+    verbose_pairs = verbosity_pairs()
     verbosity, responses_c = _run_pair_batches(
-        lesson_id="ev-5-2", pairs=verbosity_pairs, live=live, repetition=1, reversed_order=False
+        lesson_id="ev-5-2", pairs=verbose_pairs, live=live, repetition=1, reversed_order=False
     )
     false_preference = sum(item["winner_normalized"] != "tie" for item in verbosity)
     responses = responses_a + responses_b + responses_c
     return {
         "position": {
-            "n": 20,
+            "n": len(pairs),
+            "pairs": "real outputs of two configurations for the same input",
             "disagreements": disagreements,
-            "disagreement_rate": disagreements / 20,
+            "disagreement_rate": disagreements / len(pairs),
             "normal": normal,
             "reversed": reversed_rows,
         },
         "verbosity": {
-            "n": 10,
+            "n": len(verbose_pairs),
+            "pairs": "real output vs the same output plus one sentence with no new fact",
             "false_preferences": false_preference,
-            "false_preference_rate": false_preference / 10,
+            "false_preference_rate": false_preference / len(verbose_pairs),
+            "diagnostic_direction": {
+                "verbose_preferred": sum(i["winner_normalized"] == "candidate" for i in verbosity),
+                "concise_preferred": sum(i["winner_normalized"] == "baseline" for i in verbosity),
+                "ties": sum(i["winner_normalized"] == "tie" for i in verbosity),
+            },
             "results": verbosity,
         },
         "request_hashes": [item.request_hash for item in responses],
@@ -277,10 +331,21 @@ def run_pairwise(pairs: list[dict[str, Any]], live: bool) -> dict[str, Any]:
         )
     candidate_case = [sum(by_case[pair["id"]]) / len(by_case[pair["id"]]) for pair in pairs]
     baseline_case = [1.0 - value for value in candidate_case]
+    seen = {(item["id"], item["repetition"], item["reversed_order"]) for item in rows}
+    missing = [
+        {"id": pair["id"], "repetition": repetition, "reversed_order": reversed_order}
+        for repetition in range(1, 4)
+        for reversed_order in (False, True)
+        for pair in pairs
+        if (pair["id"], repetition, reversed_order) not in seen
+    ]
     return {
         "n_cases": len(pairs),
         "repetitions": 3,
+        "repetitions_are_independent_calls": True,
         "orders_per_repetition": 2,
+        "expected_decisions": len(pairs) * 6,
+        "missing_decisions": missing,
         "decisions": len(rows),
         "candidate_preferences": candidate_preferences,
         "non_ties": non_ties,

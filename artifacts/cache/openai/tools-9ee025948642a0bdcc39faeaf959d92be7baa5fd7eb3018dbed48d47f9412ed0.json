@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000149,
+  "input_tokens": 945,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"approval_pending\",\"customer_message\":\"We confirmed INV-94110 is the original bill for shipment SHP-84110. INV-94111 is a duplicate rebill for the same $2,780 linehaul charge. Voiding the duplicate requires a billing adjustment approval, which has been submitted to the billing duty manager (approval APR-55110). The decision is expected before the December 4 payment run; we have not voided the invoice yet.\"}",
+      "call_id": "call_8bcf96facaff4cf69e78336a8ef602f7",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 109,
+  "reasoning_tokens": 0,
+  "request_hash": "9ee025948642a0bdcc39faeaf959d92be7baa5fd7eb3018dbed48d47f9412ed0",
+  "response_id": "resp_06b9b6be74edc285016b10843dfa1487d1a4bfe4c82c45cd45"
+}

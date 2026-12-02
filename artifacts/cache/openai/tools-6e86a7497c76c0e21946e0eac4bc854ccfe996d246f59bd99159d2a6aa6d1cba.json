@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001046,
+  "input_tokens": 936,
+  "items": [
+    {
+      "arguments": "{\"amount_usd\":1280}",
+      "call_id": "call_345bbd1afb934368ae67e29ae387954b",
+      "name": "issue_refund",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 22,
+  "reasoning_tokens": 0,
+  "request_hash": "6e86a7497c76c0e21946e0eac4bc854ccfe996d246f59bd99159d2a6aa6d1cba",
+  "response_id": "resp_0de533327ce7c1ad016b108405d93c87d1ac74d50507fa01aa"
+}

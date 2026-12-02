@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001302,
+  "input_tokens": 672,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Para 2026, el PTO de empleados a tiempo completo es de 18 días, no 15.\",\"claims\":[{\"text\":\"El resumen de la revisión 2026.1 establece 18 días de PTO para empleados a tiempo completo.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013\"}]}]}",
+  "output_tokens": 126,
+  "parsed": {
+    "answer": "Para 2026, el PTO de empleados a tiempo completo es de 18 días, no 15.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+          }
+        ],
+        "text": "El resumen de la revisión 2026.1 establece 18 días de PTO para empleados a tiempo completo."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "d2922c5fdee26627fa3cd30bfbd7338693ae5c8c04ad8c05c064edd11515841f",
+  "response_id": "resp_071a3d53a342c7a5016b1083d520b087d1b7ffd0c367e307f5"
+}

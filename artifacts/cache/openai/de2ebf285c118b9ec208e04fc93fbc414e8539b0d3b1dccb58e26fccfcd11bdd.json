@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001347,
+  "input_tokens": 952,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"Inspection confirmed the requester was verified, the shipment was at the origin terminal, and the requested window was serviceable. The update tool confirmed the reschedule, matching the reported status and message.\"}",
+  "output_tokens": 79,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "Inspection confirmed the requester was verified, the shipment was at the origin terminal, and the requested window was serviceable. The update tool confirmed the reschedule, matching the reported status and message.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "de2ebf285c118b9ec208e04fc93fbc414e8539b0d3b1dccb58e26fccfcd11bdd",
+  "response_id": "resp_0a4b8d2e30ed433f016b1088526da487d1b3b2f4948e6f642d"
+}

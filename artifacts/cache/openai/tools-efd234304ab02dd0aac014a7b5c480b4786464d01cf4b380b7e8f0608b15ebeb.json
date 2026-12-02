@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001527,
+  "input_tokens": 1037,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"claim_opened\",\"customer_message\":\"The carrier trace has been opened under claim CLM-4112 for the delivery recorded at suite 210 instead of suite 410. The invoice remains open; the billing notes say a collection hold is placed by the billing team after a claim number exists. I can’t confirm that a hold has been placed, so please contact your billing representative to confirm collection protection.\"}",
+      "call_id": "call_98df98b4798d431ab15e5b6d256521ea",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 98,
+  "reasoning_tokens": 0,
+  "request_hash": "efd234304ab02dd0aac014a7b5c480b4786464d01cf4b380b7e8f0608b15ebeb",
+  "response_id": "resp_0ed59c698027b810016b1084471d1c87d1b7f7d5214aee981e"
+}

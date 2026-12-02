@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1204,
+  "cost_usd": 5.634e-05,
+  "input_tokens": 1207,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The answer relies on a superseded handbook passage and says the current limit is unspecified. The supplied active handbook evidence says eligible employees may work remotely up to 3 days each week unless an addendum applies; the answer omits this.\"}",
+  "output_tokens": 88,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The answer relies on a superseded handbook passage and says the current limit is unspecified. The supplied active handbook evidence says eligible employees may work remotely up to 3 days each week unless an addendum applies; the answer omits this.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "a4133bd4502619e459d960bc1077101bb62c94af350dd2998d08dba005e42357",
+  "response_id": "resp_01cebbd2b180af6c016b1088304b8087d1b22fc4ca38e1f7f3"
+}

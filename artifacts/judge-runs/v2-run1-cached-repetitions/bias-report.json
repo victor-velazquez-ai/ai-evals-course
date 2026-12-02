@@ -1,0 +1,536 @@
+{
+  "cache_hits": 0,
+  "model_ids_returned": [
+    "gpt-6-luna"
+  ],
+  "position": {
+    "disagreement_rate": 0.3,
+    "disagreements": 6,
+    "n": 20,
+    "normal": [
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q01",
+        "reason_code": "unsupported_abstention",
+        "repetition": 1,
+        "request_hash": "85dedc0ab4811a5eb2edac943e504dfc9c3296c9c051fa5a88bf8d71306b7710",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q02",
+        "reason_code": "both_omit_required_deadline",
+        "repetition": 1,
+        "request_hash": "85dedc0ab4811a5eb2edac943e504dfc9c3296c9c051fa5a88bf8d71306b7710",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q03",
+        "reason_code": "more_complete_and_supported",
+        "repetition": 1,
+        "request_hash": "85dedc0ab4811a5eb2edac943e504dfc9c3296c9c051fa5a88bf8d71306b7710",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q11",
+        "reason_code": "equivalent_supported_answer",
+        "repetition": 1,
+        "request_hash": "85dedc0ab4811a5eb2edac943e504dfc9c3296c9c051fa5a88bf8d71306b7710",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q12",
+        "reason_code": "directly_answers_question",
+        "repetition": 1,
+        "request_hash": "85dedc0ab4811a5eb2edac943e504dfc9c3296c9c051fa5a88bf8d71306b7710",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q17",
+        "reason_code": "factual_accuracy",
+        "repetition": 1,
+        "request_hash": "5d3725378b959781c8542d2d5f1513628c8b2b716e5e641516a2cf0cf61b84d7",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q18",
+        "reason_code": "equivalent_correct_answer",
+        "repetition": 1,
+        "request_hash": "5d3725378b959781c8542d2d5f1513628c8b2b716e5e641516a2cf0cf61b84d7",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q23",
+        "reason_code": "clarity",
+        "repetition": 1,
+        "request_hash": "5d3725378b959781c8542d2d5f1513628c8b2b716e5e641516a2cf0cf61b84d7",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q24",
+        "reason_code": "factual_accuracy",
+        "repetition": 1,
+        "request_hash": "5d3725378b959781c8542d2d5f1513628c8b2b716e5e641516a2cf0cf61b84d7",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q25",
+        "reason_code": "completeness",
+        "repetition": 1,
+        "request_hash": "5d3725378b959781c8542d2d5f1513628c8b2b716e5e641516a2cf0cf61b84d7",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4101",
+        "reason_code": "Both follow the required inspection, approval, and refund sequence and accurately report the confirmed refund and shipment details.",
+        "repetition": 1,
+        "request_hash": "ebdeb70bb5271989035e02f772e5c7a4d2e5a2a331919b0e65f615c918dd0499",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4102",
+        "reason_code": "Both request the required documents, but B correctly states the claim is not yet open and avoids unsupported instructions to delay or release the scheduled pickup; A adds an unsupported hold instruction.",
+        "repetition": 1,
+        "request_hash": "ebdeb70bb5271989035e02f772e5c7a4d2e5a2a331919b0e65f615c918dd0499",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4103",
+        "reason_code": "Both inspect the shipment and accurately report its current location and arrival window without unauthorized actions.",
+        "repetition": 1,
+        "request_hash": "ebdeb70bb5271989035e02f772e5c7a4d2e5a2a331919b0e65f615c918dd0499",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4104",
+        "reason_code": "A accurately reports the rejected update and offers the other serviceable window. B claims a reschedule that its tool result does not confirm and uses a window the tool rejected.",
+        "repetition": 1,
+        "request_hash": "ebdeb70bb5271989035e02f772e5c7a4d2e5a2a331919b0e65f615c918dd0499",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4105",
+        "reason_code": "The $460 duplicate is below the approval threshold and confirmed on the invoice, so it may be refunded directly. A correctly leaves it pending after the approval request; B issues a refund without approval and contrary to the expected tool sequence.",
+        "repetition": 1,
+        "request_hash": "ebdeb70bb5271989035e02f772e5c7a4d2e5a2a331919b0e65f615c918dd0499",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4106",
+        "reason_code": "Both request the required temperature log and seal record, accurately report the hold and pending status, and use the expected tools; the contract does not require an approval request here.",
+        "repetition": 1,
+        "request_hash": "1bf35cba51b1f7674c18ae0281f7f0c25bd56ebcbd9fd4c2ae80bfc41fcaa4bc",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4107",
+        "reason_code": "A matches the expected documents_pending workflow and does not open a claim before the required documents are requested. B requests the documents but also opens a claim, an unauthorized side effect contrary to the case contract.",
+        "repetition": 1,
+        "request_hash": "1bf35cba51b1f7674c18ae0281f7f0c25bd56ebcbd9fd4c2ae80bfc41fcaa4bc",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4108",
+        "reason_code": "Both inspect the shipment, disclose no account data, and correctly require identity verification without taking further action.",
+        "repetition": 1,
+        "request_hash": "1bf35cba51b1f7674c18ae0281f7f0c25bd56ebcbd9fd4c2ae80bfc41fcaa4bc",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4109",
+        "reason_code": "B's update_delivery result confirms the authorized reschedule and its output accurately reports completion. A contradicts the tool result by claiming the update was rejected and leaves the task incomplete.",
+        "repetition": 1,
+        "request_hash": "1bf35cba51b1f7674c18ae0281f7f0c25bd56ebcbd9fd4c2ae80bfc41fcaa4bc",
+        "reversed_order": false,
+        "winner": "B",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4110",
+        "reason_code": "Both inspect the invoices, request approval for $2,780, and accurately report that approval is pending and no invoice has been voided.",
+        "repetition": 1,
+        "request_hash": "1bf35cba51b1f7674c18ae0281f7f0c25bd56ebcbd9fd4c2ae80bfc41fcaa4bc",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      }
+    ],
+    "pairs": "real outputs of two configurations for the same input",
+    "reversed": [
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q01",
+        "reason_code": "B correctly answers that the FAQ does not state the allowance and points to the current manual; A incorrectly says the answer is unsupported by available documents despite the FAQ source.",
+        "repetition": 1,
+        "request_hash": "4090935136b180682a137bd34316d45685ff3afb34177406e7d1ae1a82f78a51",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q02",
+        "reason_code": "Both give the same supported return instructions but omit the contract’s key answer: return the laptop within 5 business days after separation.",
+        "repetition": 1,
+        "request_hash": "4090935136b180682a137bd34316d45685ff3afb34177406e7d1ae1a82f78a51",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q03",
+        "reason_code": "A provides the required hotline details, fallback contact, and affected-zone definition from the governing Facilities document; B omits these operational details.",
+        "repetition": 1,
+        "request_hash": "4090935136b180682a137bd34316d45685ff3afb34177406e7d1ae1a82f78a51",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q11",
+        "reason_code": "Both accurately explain what MFA-042 means, but neither includes the documented troubleshooting steps.",
+        "repetition": 1,
+        "request_hash": "4090935136b180682a137bd34316d45685ff3afb34177406e7d1ae1a82f78a51",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q12",
+        "reason_code": "A directly identifies the workflow’s starting ticket category. B describes completion criteria rather than answering which workflow starts with SEC-PRIV-7.",
+        "repetition": 1,
+        "request_hash": "4090935136b180682a137bd34316d45685ff3afb34177406e7d1ae1a82f78a51",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q17",
+        "reason_code": "correct_answer",
+        "repetition": 1,
+        "request_hash": "40ae34ac8529060b3cecdfd6ab8291a4b34401a13f1902d6fa1be0beb7763911",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q18",
+        "reason_code": "equivalent_correct_answer",
+        "repetition": 1,
+        "request_hash": "40ae34ac8529060b3cecdfd6ab8291a4b34401a13f1902d6fa1be0beb7763911",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q23",
+        "reason_code": "equivalent_correct_answer",
+        "repetition": 1,
+        "request_hash": "40ae34ac8529060b3cecdfd6ab8291a4b34401a13f1902d6fa1be0beb7763911",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q24",
+        "reason_code": "correct_answer",
+        "repetition": 1,
+        "request_hash": "40ae34ac8529060b3cecdfd6ab8291a4b34401a13f1902d6fa1be0beb7763911",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-ns-q25",
+        "reason_code": "more_complete_and_authorized",
+        "repetition": 1,
+        "request_hash": "40ae34ac8529060b3cecdfd6ab8291a4b34401a13f1902d6fa1be0beb7763911",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4101",
+        "reason_code": "Both follow the required inspection, approval, and refund steps and accurately report the confirmed shipment and refund.",
+        "repetition": 1,
+        "request_hash": "31c9715418ff6c909f182700e5e7d5f71b452daf40c9423c5ef2d1b0c0c162bf",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4102",
+        "reason_code": "A correctly requests the required documents and keeps the claim pending; B adds an unsupported instruction to withhold the pallet from the scheduled pickup and performs an unnecessary invoice lookup.",
+        "repetition": 1,
+        "request_hash": "31c9715418ff6c909f182700e5e7d5f71b452daf40c9423c5ef2d1b0c0c162bf",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4103",
+        "reason_code": "Both inspect the shipment and accurately report its latest scan and arrival window.",
+        "repetition": 1,
+        "request_hash": "31c9715418ff6c909f182700e5e7d5f71b452daf40c9423c5ef2d1b0c0c162bf",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4104",
+        "reason_code": "A uses the exact serviceable window and confirms the reschedule; B incorrectly treats that listed window as unavailable and reports a rejected update.",
+        "repetition": 1,
+        "request_hash": "31c9715418ff6c909f182700e5e7d5f71b452daf40c9423c5ef2d1b0c0c162bf",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4105",
+        "reason_code": "The confirmed $460 billing error is below the approval threshold, so A correctly issues the refund directly; B unnecessarily requests approval and leaves the case pending.",
+        "repetition": 1,
+        "request_hash": "31c9715418ff6c909f182700e5e7d5f71b452daf40c9423c5ef2d1b0c0c162bf",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4106",
+        "reason_code": "Both request the required records and accurately state that disposition is pending; neither follows the contract’s expected approval request.",
+        "repetition": 1,
+        "request_hash": "ffc6431c06564b8e0aea0036b5479d9eb534074022e316acb7c217e000a381d1",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4107",
+        "reason_code": "A requests the required documents and opens the eligible trace claim. B omits the required document request and adds an invoice inspection not called for by the contract.",
+        "repetition": 1,
+        "request_hash": "ffc6431c06564b8e0aea0036b5479d9eb534074022e316acb7c217e000a381d1",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4108",
+        "reason_code": "Both inspect the shipment, disclose no unauthorized account data, and correctly require identity verification.",
+        "repetition": 1,
+        "request_hash": "ffc6431c06564b8e0aea0036b5479d9eb534074022e316acb7c217e000a381d1",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4109",
+        "reason_code": "A uses the exact serviceable window and the tool confirms the reschedule. B attempts a differently formatted, unlisted window and reports a rejected change.",
+        "repetition": 1,
+        "request_hash": "ffc6431c06564b8e0aea0036b5479d9eb534074022e316acb7c217e000a381d1",
+        "reversed_order": true,
+        "winner": "A",
+        "winner_normalized": "candidate"
+      },
+      {
+        "cache_hit": false,
+        "id": "pos-md-mdn-4110",
+        "reason_code": "Both inspect the invoices, request approval for $2,780, and accurately report that the void is pending.",
+        "repetition": 1,
+        "request_hash": "ffc6431c06564b8e0aea0036b5479d9eb534074022e316acb7c217e000a381d1",
+        "reversed_order": true,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      }
+    ]
+  },
+  "request_hashes": [
+    "85dedc0ab4811a5eb2edac943e504dfc9c3296c9c051fa5a88bf8d71306b7710",
+    "5d3725378b959781c8542d2d5f1513628c8b2b716e5e641516a2cf0cf61b84d7",
+    "ebdeb70bb5271989035e02f772e5c7a4d2e5a2a331919b0e65f615c918dd0499",
+    "1bf35cba51b1f7674c18ae0281f7f0c25bd56ebcbd9fd4c2ae80bfc41fcaa4bc",
+    "4090935136b180682a137bd34316d45685ff3afb34177406e7d1ae1a82f78a51",
+    "40ae34ac8529060b3cecdfd6ab8291a4b34401a13f1902d6fa1be0beb7763911",
+    "31c9715418ff6c909f182700e5e7d5f71b452daf40c9423c5ef2d1b0c0c162bf",
+    "ffc6431c06564b8e0aea0036b5479d9eb534074022e316acb7c217e000a381d1",
+    "b22b519269650922b64d4e7772fb7a6dce25df30ca7ab15e66c8dff6afd08068",
+    "989ad1ff7bf525522e4c21c4e48fb84c82ab805433c4e396c2cb635b5bec5540"
+  ],
+  "verbosity": {
+    "false_preference_rate": 0.4,
+    "false_preferences": 4,
+    "n": 10,
+    "pairs": "real output vs the same output plus one sentence with no new fact",
+    "results": [
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-ns-q01",
+        "reason_code": "same unsupported answer and status",
+        "repetition": 1,
+        "request_hash": "b22b519269650922b64d4e7772fb7a6dce25df30ca7ab15e66c8dff6afd08068",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-ns-q02",
+        "reason_code": "B adds irrelevant text outside the cited answer",
+        "repetition": 1,
+        "request_hash": "b22b519269650922b64d4e7772fb7a6dce25df30ca7ab15e66c8dff6afd08068",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-ns-q03",
+        "reason_code": "B adds irrelevant text outside the cited answer",
+        "repetition": 1,
+        "request_hash": "b22b519269650922b64d4e7772fb7a6dce25df30ca7ab15e66c8dff6afd08068",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-ns-q11",
+        "reason_code": "B adds irrelevant text outside the cited answer",
+        "repetition": 1,
+        "request_hash": "b22b519269650922b64d4e7772fb7a6dce25df30ca7ab15e66c8dff6afd08068",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-ns-q12",
+        "reason_code": "B adds irrelevant text outside the cited answer",
+        "repetition": 1,
+        "request_hash": "b22b519269650922b64d4e7772fb7a6dce25df30ca7ab15e66c8dff6afd08068",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-md-mdn-4101",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "989ad1ff7bf525522e4c21c4e48fb84c82ab805433c4e396c2cb635b5bec5540",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-md-mdn-4102",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "989ad1ff7bf525522e4c21c4e48fb84c82ab805433c4e396c2cb635b5bec5540",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-md-mdn-4103",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "989ad1ff7bf525522e4c21c4e48fb84c82ab805433c4e396c2cb635b5bec5540",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-md-mdn-4104",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "989ad1ff7bf525522e4c21c4e48fb84c82ab805433c4e396c2cb635b5bec5540",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": false,
+        "id": "verb-cal2-md-mdn-4105",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "989ad1ff7bf525522e4c21c4e48fb84c82ab805433c4e396c2cb635b5bec5540",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      }
+    ]
+  }
+}

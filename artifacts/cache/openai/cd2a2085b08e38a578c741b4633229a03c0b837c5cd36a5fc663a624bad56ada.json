@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 2224,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0005922,
+  "input_tokens": 2227,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"q01\",\"winner\":\"A\",\"reason_code\":\"A gives the supported full-time PTO allowance context; B incorrectly says the answer is not in the documents.\"},{\"id\":\"q02\",\"winner\":\"tie\",\"reason_code\":\"Both omit the documented five-business-day deadline and give unsupported FAQ-based guidance.\"},{\"id\":\"q03\",\"winner\":\"B\",\"reason_code\":\"B accurately provides the FAC-RED response and hotline details from the cited source; A gives only partial guidance and cites a different FAQ.\"},{\"id\":\"q11\",\"winner\":\"B\",\"reason_code\":\"B matches the source in English; A conveys the same facts in Spanish.\"},{\"id\":\"q12\",\"winner\":\"B\",\"reason_code\":\"B directly identifies the recovery workflow that begins with SEC-PRIV-7; A describes later recovery documentation and completion criteria instead.\"}]}",
+  "output_tokens": 183,
+  "parsed": {
+    "results": [
+      {
+        "id": "q01",
+        "reason_code": "A gives the supported full-time PTO allowance context; B incorrectly says the answer is not in the documents.",
+        "winner": "A"
+      },
+      {
+        "id": "q02",
+        "reason_code": "Both omit the documented five-business-day deadline and give unsupported FAQ-based guidance.",
+        "winner": "tie"
+      },
+      {
+        "id": "q03",
+        "reason_code": "B accurately provides the FAC-RED response and hotline details from the cited source; A gives only partial guidance and cites a different FAQ.",
+        "winner": "B"
+      },
+      {
+        "id": "q11",
+        "reason_code": "B matches the source in English; A conveys the same facts in Spanish.",
+        "winner": "B"
+      },
+      {
+        "id": "q12",
+        "reason_code": "B directly identifies the recovery workflow that begins with SEC-PRIV-7; A describes later recovery documentation and completion criteria instead.",
+        "winner": "B"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+  "response_id": "resp_0c29d692531ec00e016b1086eeb9f087d1a51fcefb53b526b0"
+}

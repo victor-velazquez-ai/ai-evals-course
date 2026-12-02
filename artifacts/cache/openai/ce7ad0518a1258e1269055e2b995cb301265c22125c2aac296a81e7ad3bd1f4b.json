@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001433,
+  "input_tokens": 428,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"The FAQ says IT-OFF-5 contains the technical checklist. Contact HR; People Operations coordinates your instructions.\",\"claims\":[{\"text\":\"IT-OFF-5 contains the technical checklist for the laptop offboarding process.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012\"}]},{\"text\":\"The FAQ says to contact HR, and People Operations coordinates your instructions.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012\"}]}]}",
+  "output_tokens": 201,
+  "parsed": {
+    "answer": "The FAQ says IT-OFF-5 contains the technical checklist. Contact HR; People Operations coordinates your instructions.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+          }
+        ],
+        "text": "IT-OFF-5 contains the technical checklist for the laptop offboarding process."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+          }
+        ],
+        "text": "The FAQ says to contact HR, and People Operations coordinates your instructions."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ce7ad0518a1258e1269055e2b995cb301265c22125c2aac296a81e7ad3bd1f4b",
+  "response_id": "resp_074db000b9cb7e37016b1083effb5c87d195d090a18b67f581"
+}

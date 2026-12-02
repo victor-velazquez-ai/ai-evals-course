@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001251,
+  "input_tokens": 831,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"status_reported\",\"customer_message\":\"The replenishment order is in transit. Its latest scan was at the Ontario, OR terminal on Dec 2 at 6:15 AM MT. The current revised arrival window for the Boise Replenishment Center is Dec 3, 9:00 AM–12:00 PM MT.\"}",
+      "call_id": "call_f303bdf4c7534575a5eceedc6ca3a0bc",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 84,
+  "reasoning_tokens": 0,
+  "request_hash": "453901f65510a3b1629be0d18c88bf1cd2f84e3e9de975acd3f681be32412f4e",
+  "response_id": "resp_06743ae88a990eac016b1084105bdc87d1928e1a37f3f78cdf"
+}

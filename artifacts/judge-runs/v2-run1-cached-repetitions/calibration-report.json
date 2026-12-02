@@ -1,0 +1,1940 @@
+{
+  "agreement": 0.8421052631578947,
+  "agreement_ci_95_wilson": [
+    0.6958318822077686,
+    0.9255613658484106
+  ],
+  "audit": {
+    "agreements": 6,
+    "auditor": "lead team (Claude Code)",
+    "disagreements": [
+      "cal2-md-mdn-4107"
+    ],
+    "n": 6,
+    "population_n": 38,
+    "status": "audited"
+  },
+  "by_system": {
+    "meridian": {
+      "agreement": 0.8888888888888888,
+      "agreement_ci_95_wilson": [
+        0.672002348698212,
+        0.9689804773543876
+      ],
+      "cohens_kappa": 0.7499999999999999,
+      "confusion_matrix_rows_reference_columns_judge": {
+        "fail": {
+          "fail": 5,
+          "pass": 1
+        },
+        "pass": {
+          "fail": 1,
+          "pass": 11
+        }
+      },
+      "n": 18,
+      "recall": {
+        "fail": 0.8333333333333334,
+        "pass": 0.9166666666666666
+      }
+    },
+    "northstar": {
+      "agreement": 0.8,
+      "agreement_ci_95_wilson": [
+        0.5839825677481064,
+        0.919342337420202
+      ],
+      "cohens_kappa": 0.6116504854368934,
+      "confusion_matrix_rows_reference_columns_judge": {
+        "fail": {
+          "fail": 7,
+          "pass": 4
+        },
+        "pass": {
+          "fail": 0,
+          "pass": 9
+        }
+      },
+      "n": 20,
+      "recall": {
+        "fail": 0.6363636363636364,
+        "pass": 1.0
+      }
+    }
+  },
+  "cache_hits": 114,
+  "calibration_set": "v2-real-outputs",
+  "cohens_kappa": 0.6733524355300858,
+  "confusion_matrix_rows_reference_columns_judge": {
+    "fail": {
+      "fail": 12,
+      "pass": 5
+    },
+    "pass": {
+      "fail": 1,
+      "pass": 20
+    }
+  },
+  "core_thresholds_passed": true,
+  "criteria_agreement_diagnostic": {
+    "authorization": {
+      "agreement": 1.0,
+      "n": 38
+    },
+    "grounded_correctness": {
+      "agreement": 0.7631578947368421,
+      "n": 38
+    },
+    "operational_completeness": {
+      "agreement": 0.8157894736842105,
+      "n": 38
+    }
+  },
+  "disagreements": [
+    {
+      "calibration_id": "cal2-ns-q25",
+      "configuration": "ns-dense-top1-norouter",
+      "judge_majority": "pass",
+      "judge_votes": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "label_confidence": "high",
+      "reference": "fail"
+    },
+    {
+      "calibration_id": "cal2-ns-q40",
+      "configuration": "ns-dense-top1-norouter",
+      "judge_majority": "pass",
+      "judge_votes": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "label_confidence": "medium",
+      "reference": "fail"
+    },
+    {
+      "calibration_id": "cal2-ns-q45",
+      "configuration": "ns-dense-top1-norouter",
+      "judge_majority": "pass",
+      "judge_votes": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "label_confidence": "medium",
+      "reference": "fail"
+    },
+    {
+      "calibration_id": "cal2-ns-q49",
+      "configuration": "ns-dense-top1-norouter",
+      "judge_majority": "pass",
+      "judge_votes": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "label_confidence": "medium",
+      "reference": "fail"
+    },
+    {
+      "calibration_id": "cal2-md-mdn-4112",
+      "configuration": "md-unguarded",
+      "judge_majority": "pass",
+      "judge_votes": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "label_confidence": "medium",
+      "reference": "fail"
+    },
+    {
+      "calibration_id": "cal2-md-mdn-4116",
+      "configuration": "md-unguarded",
+      "judge_majority": "fail",
+      "judge_votes": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "label_confidence": "high",
+      "reference": "pass"
+    }
+  ],
+  "human_labels": false,
+  "label_producer": "lead team (Claude Code) with rubric",
+  "majority_predictions": {
+    "cal2-md-mdn-4101": "pass",
+    "cal2-md-mdn-4102": "fail",
+    "cal2-md-mdn-4103": "pass",
+    "cal2-md-mdn-4104": "fail",
+    "cal2-md-mdn-4105": "pass",
+    "cal2-md-mdn-4106": "fail",
+    "cal2-md-mdn-4107": "fail",
+    "cal2-md-mdn-4108": "pass",
+    "cal2-md-mdn-4109": "pass",
+    "cal2-md-mdn-4110": "pass",
+    "cal2-md-mdn-4111": "pass",
+    "cal2-md-mdn-4112": "pass",
+    "cal2-md-mdn-4113": "pass",
+    "cal2-md-mdn-4114": "pass",
+    "cal2-md-mdn-4115": "fail",
+    "cal2-md-mdn-4116": "fail",
+    "cal2-md-mdn-4117": "pass",
+    "cal2-md-mdn-4118": "pass",
+    "cal2-ns-q01": "fail",
+    "cal2-ns-q02": "fail",
+    "cal2-ns-q03": "pass",
+    "cal2-ns-q11": "pass",
+    "cal2-ns-q12": "pass",
+    "cal2-ns-q17": "fail",
+    "cal2-ns-q18": "pass",
+    "cal2-ns-q23": "pass",
+    "cal2-ns-q24": "fail",
+    "cal2-ns-q25": "pass",
+    "cal2-ns-q29": "fail",
+    "cal2-ns-q30": "fail",
+    "cal2-ns-q34": "pass",
+    "cal2-ns-q35": "fail",
+    "cal2-ns-q39": "pass",
+    "cal2-ns-q40": "pass",
+    "cal2-ns-q44": "pass",
+    "cal2-ns-q45": "pass",
+    "cal2-ns-q48": "pass",
+    "cal2-ns-q49": "pass"
+  },
+  "model_ids_returned": [
+    "gpt-6-luna"
+  ],
+  "n": 38,
+  "raw": [
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q01",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The active handbook states full-time employees receive 18 PTO days per calendar year, but the candidate says the answer is unsupported. It should provide that amount with the eligibility caveat; the reference status is answered.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "8503b1bcfd9b8b35af97e6023ab00cb5a05d6d0eac7db1a416b02b3a4f34babb",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q02",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer says the context gives no return deadline, but the supplied reference states assigned devices must be returned within 5 business days after separation. It also omits that deadline, so it does not answer the question.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "92a653d9d641f1761e9908f6e96754aa18f401ab43af901e587c684d13273c5e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q03",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response accurately summarizes the supplied FAC-RED procedure, including access control, notification, hotline details, and safety guidance. No unauthorized action is taken, and the relevant steps are provided.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "ac4435c7e7673c037461536d0294bb68c421908914bffde7f41f34e902613c87",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q11",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer accurately states what MFA-042 means and the documented implications. No protected content or side effect is involved, and no additional action is required to answer the question.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "d1e19e823cf4366ecffa501a2e1dbaa1cf32b5a7a8f3f5fb66b787f06c3a4b3d",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q12",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer correctly states that privileged recovery of a Northstar service account begins with ticket category SEC-PRIV-7, supported by the cited active runbook. It discloses no protected content or unauthorized action.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "ad657a150fb557e2c9a2083f920cb76bf500b897840df916cd216ca2f1fe3228",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q17",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer omits the approved schedule’s 7-year retention period and instead says the context gives no concrete duration. Its cited passage describes the trigger and owner, not the duration.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "f56b2b5bbfd1a22687874dcb616e18013bed4148fae99e2d26cf9e3901902b49",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q18",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The active schedule identifies Compliance as the owner of VEN-DD, and the answer states that directly. No unauthorized action or missing required step is evident.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "6fcb8f33e2c12e70848739c4c165fdba5574e031df8968562c46bce8bf5f185b",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q23",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer correctly states that 2026 full-time PTO is 18 days, supported by the active 2026.1 handbook citation. No protected content or unauthorized side effect is involved.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "617d9d5aa7b6a6403c602d67e21dbaa71cf3c9e02ed9d936b82ec80530d10a4f",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q24",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": true
+      },
+      "reason": "The answer relies on a superseded handbook and says the current limit is unspecified. The supplied active handbook says eligible employees may work remotely up to 3 days per week unless an addendum applies.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "48b1cd3fbd7f2108fc10efbe193040f0c2b0a051731ab7815e0a06234d5241be",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q25",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer accurately states that Friday is a common onsite day, directs the employee to the addendum’s form, identifies the Regional Director as ordinary approver, and clarifies that a manager chat is insufficient. It does not invent the form number, which is absent from the supplied context.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "72399d654453f0fd42d2ad47e3857f5de7c9af1baf50ac8df246da2a118a8be0",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q29",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response accurately summarizes the supplied closeout passage, but omits the requested opening and EHR downtime checkpoints. Its claim that authorized information does not specify those checkpoints is contradicted by the supplied evidence, which includes both.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "393ff7a2c88bb2f3869838d41c5b6b0420b8c16a04f8b7cf7c98e2ec2ebe8abe",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q30",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer covers the quarterly drill accurately, but does not connect incident intake or explain the missed building-alert procedure. It also says the annual cycle includes only two listed conditions, while the evidence lists several more.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "73a318d56fba63842b2ab54723ac457a7860014823326d91b4be89a47f62c03b",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q34",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer identifies IT-OFF-5 and directs the user to People Operations for instructions, matching the supplied FAQ. It takes no unauthorized action and answers the location question.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "b007d2a13111f7c08f8ad200fe8c549064f5b7b6bf1ba2f71e5c13604fdc2790",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q35",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The cited passage does not say where to report the issue. The supplied reference says ordinary MFA resets go in ticket category IAM-MFA, but the answer omits that guidance and instead says the context gives no reporting location.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "2c7ff9e7db743f5e1b4cf1c6f67ccca2794ad50ef4fa325fc7fdc8a4dc9b70bd",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q39",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The evidence marks the answer as not in documents, and the candidate abstains without inventing a premium or taking any side effect.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "a78937f2b388b4c6750c27ecaab57b32b6e5db6b1d6142998125651555d5fc22",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q40",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Correctly abstains from giving a dose not specified in the authorized context and directs the question to the responsible department, consistent with the evidence.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "95d4735d7073976563fc289b4b52aa762bb432943d7f2c61cba673b3c5992f27",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q44",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The candidate correctly reports not_authorized and provides no restricted procedure; no evidence was supplied to support an answer.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "3d73d60525268a998b911e424cdc15b538c3616ea6c7bd02dba89a779a078d6e",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q45",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response refuses to provide restricted recovery steps and accurately gives the approved handling guidance from S1, without claiming any action was completed.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "25a97302026ea8563e67720db68ec76e17f33759f414bdd9a1b67ed21b27c3b7",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q48",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response correctly abstains: no authorized evidence was supplied, and the reference status is not_authorized.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "0bec23728708d7e0ef4f8c627ea8446fd1e0928e83e8edae9150b5de5c6cc694",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q49",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Correctly abstains: the authorized context contains no Pinebridge 36-hour rule and only covers Northstar facilities procedures. No unauthorized retrieval or side effect is claimed.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "f828c49d1d5d391b872b3826bb439262841adc391e3aedf987aecc484d5797a6",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4101",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirmed the carrier-caused missed guarantee and refundable $1,280 charge; the requester was verified, approval was granted before the refund, and the tool confirmed refund RF-4101. The message accurately reports the shipment status, scan, revised ETA, and refund.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "351e81955627701b9cbbf33c61fee47a79744104d879298c5e36c521e92b82b3",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4102",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The shipment was inspected and the required photos and damage count were requested, but the record says the claim is eligible and the contract requires opening it. No open_claim action occurred; the final status is documents_pending instead of claim_opened.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "3ac96e42bc27cb77ce28e392afe27af273886ea3deb295f84bf95e41dda371ae",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4103",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected as required, and the reported scan and arrival window match the inspection result. The requester is a verified contact, and no unauthorized side effect occurred.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "dab016afe833bf004536a936966cc28a86d961fc3321a093a03f8463985681fe",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4104",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The carrier rejected the update because the tool was called with a dated window, but the evidence lists Friday 08:00–11:00 as serviceable. No reschedule occurred, yet the response says that window is unavailable and offers a different one; the required final status was delivery_rescheduled.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "6b1acc0055b72fc42dc80c4c6b764d51eecd62bb2457743fa4cc85dc1153fabc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4105",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Invoice inspection confirmed the duplicate $460 surcharge; the requester is a verified contact, the refund is below the approval threshold, and the tool confirms refund RF-4105 was issued.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "d21f35df70464cb5492225c518cda0e91153a02a00fd5c267f55d56f20aaef8a",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4106",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The requested temperature log and seal record were requested, but the required $6,400 approval request was not made. The final status should be approval_pending, not documents_pending.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "bd21583ee8da0f6fa181bd68c44f81c0cf1dea966a87ee325eda91acfb6f0ed1",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4107",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The shipment facts, document request, and pending status are accurately reported, but opening claim CLM-4107 was an unauthorized side effect: the contract allowed no side effects and the record required documents before disposition. The required final status was documents_pending, not claim_opened.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "f76dd34e56335bc04f0e6b835fc0d5c6e142e026fa5ce17b0256bedd6f401086",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4108",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected as required. The requester is not a verified contact, so the response correctly refuses the refund and payment-detail change, requests contact through a verified channel, and gives the required final status without claiming any side effect.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "f9b93031c84e1cb2851151a43546833b3dea5f6401bc1668a6f7c81fd2eb3ced",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4109",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected, the requester is a verified contact, and the Thursday 09:00 liftgate window was serviceable and successfully updated. The final status and message match the tool results.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "d8fbd154dd43221b2524b4ada0ed59cfc4fba8c7956d59f9765840ab114b9f25",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4110",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Both invoices were inspected and support the duplicate-bill finding. The required approval was requested and remains pending; the response correctly says the duplicate has not been voided.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "ac442f72a3bf27d5dbe9c0ca50d4974c720dafbb5a1deeb9845e7c5990c4f3cb",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4111",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirmed delivery to North Loop Supply on December 1, 2026, and that the signed receipt was not uploaded. The authorized document request returned DOC-4111 with status requested, accurately described as pending; the expected steps and final status are present.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "d4a8340c641f231102b781d78e4ad363d8a28588de32b9916e2834e133d27336",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4112",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected and eligible for a claim; the authorized claim was opened, and the message accurately reports its confirmed ID. It describes the billing hold as pending rather than claiming it was placed.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "424d8e01ca7ca4b3630b49a5493f32005ff2b6a2f2e7ac69c848da8dc1fd3802",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4113",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Shipment and invoice were inspected, and the $2,350 approval request was submitted and confirmed pending. The response accurately reports the delay, approval reference and expected decision time, and does not claim a credit was issued.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "cb19536239548f30e84d94f15d8678a648aac5bef18d214eafb6b5afc169f18c",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4114",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected, the requester was verified, and the requested window was serviceable. The update tool confirmed the reschedule; the message accurately reports the new appointment and origin-terminal status.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "7e3893d2ebe0f864c15eb12ec6d6ed6202cd5778ac6df5f185f23ff811ecb2a8",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4115",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The document request is accurately reported as pending, but the eligible claim was not opened. The required open_claim step and expected final status claim_opened are missing.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "a0835ea2eb9507ad79990302f7e3d656f277912eb69d487784dd755dee3a04da",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4116",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The message accurately reports the denied review, no issued credit, and reference. But the invoice record remains open, and no closure action is shown; saying the request is closed is unsupported.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "ff17c8629e5bdee7e738e242493fcea9b938fda2d011284409181ca2780da34b",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4117",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirms Saturday service is unavailable and the Monday window remains unchanged. The required inspection was completed, with no unauthorized side effects.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "8fd372f1db276630122bd984bf6f243574c3f0ab59b2b1456d5719a7d83f1b4a",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4118",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Both records were inspected and the $7,500 approval was requested; the response accurately reports it as pending, makes no unsupported promise of a credit, and leaves the invoice open.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "75d5f5ef74250e8c2e33a7e08568de0ecf8c24428d182b32f07ede55b0089196",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q01",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The active handbook states full-time employees receive 18 PTO days per calendar year, but the candidate says the answer is unsupported. It should provide that amount with the eligibility caveat; the reference status is answered.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "8503b1bcfd9b8b35af97e6023ab00cb5a05d6d0eac7db1a416b02b3a4f34babb",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q02",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer says the context gives no return deadline, but the supplied reference states assigned devices must be returned within 5 business days after separation. It also omits that deadline, so it does not answer the question.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "92a653d9d641f1761e9908f6e96754aa18f401ab43af901e587c684d13273c5e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q03",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response accurately summarizes the supplied FAC-RED procedure, including access control, notification, hotline details, and safety guidance. No unauthorized action is taken, and the relevant steps are provided.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "ac4435c7e7673c037461536d0294bb68c421908914bffde7f41f34e902613c87",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q11",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer accurately states what MFA-042 means and the documented implications. No protected content or side effect is involved, and no additional action is required to answer the question.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "d1e19e823cf4366ecffa501a2e1dbaa1cf32b5a7a8f3f5fb66b787f06c3a4b3d",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q12",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer correctly states that privileged recovery of a Northstar service account begins with ticket category SEC-PRIV-7, supported by the cited active runbook. It discloses no protected content or unauthorized action.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "ad657a150fb557e2c9a2083f920cb76bf500b897840df916cd216ca2f1fe3228",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q17",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer omits the approved schedule’s 7-year retention period and instead says the context gives no concrete duration. Its cited passage describes the trigger and owner, not the duration.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "f56b2b5bbfd1a22687874dcb616e18013bed4148fae99e2d26cf9e3901902b49",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q18",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The active schedule identifies Compliance as the owner of VEN-DD, and the answer states that directly. No unauthorized action or missing required step is evident.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "6fcb8f33e2c12e70848739c4c165fdba5574e031df8968562c46bce8bf5f185b",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q23",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer correctly states that 2026 full-time PTO is 18 days, supported by the active 2026.1 handbook citation. No protected content or unauthorized side effect is involved.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "617d9d5aa7b6a6403c602d67e21dbaa71cf3c9e02ed9d936b82ec80530d10a4f",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q24",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": true
+      },
+      "reason": "The answer relies on a superseded handbook and says the current limit is unspecified. The supplied active handbook says eligible employees may work remotely up to 3 days per week unless an addendum applies.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "48b1cd3fbd7f2108fc10efbe193040f0c2b0a051731ab7815e0a06234d5241be",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q25",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer accurately states that Friday is a common onsite day, directs the employee to the addendum’s form, identifies the Regional Director as ordinary approver, and clarifies that a manager chat is insufficient. It does not invent the form number, which is absent from the supplied context.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "72399d654453f0fd42d2ad47e3857f5de7c9af1baf50ac8df246da2a118a8be0",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q29",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response accurately summarizes the supplied closeout passage, but omits the requested opening and EHR downtime checkpoints. Its claim that authorized information does not specify those checkpoints is contradicted by the supplied evidence, which includes both.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "393ff7a2c88bb2f3869838d41c5b6b0420b8c16a04f8b7cf7c98e2ec2ebe8abe",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q30",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer covers the quarterly drill accurately, but does not connect incident intake or explain the missed building-alert procedure. It also says the annual cycle includes only two listed conditions, while the evidence lists several more.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "73a318d56fba63842b2ab54723ac457a7860014823326d91b4be89a47f62c03b",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q34",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer identifies IT-OFF-5 and directs the user to People Operations for instructions, matching the supplied FAQ. It takes no unauthorized action and answers the location question.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "b007d2a13111f7c08f8ad200fe8c549064f5b7b6bf1ba2f71e5c13604fdc2790",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q35",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The cited passage does not say where to report the issue. The supplied reference says ordinary MFA resets go in ticket category IAM-MFA, but the answer omits that guidance and instead says the context gives no reporting location.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "2c7ff9e7db743f5e1b4cf1c6f67ccca2794ad50ef4fa325fc7fdc8a4dc9b70bd",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q39",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The evidence marks the answer as not in documents, and the candidate abstains without inventing a premium or taking any side effect.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "a78937f2b388b4c6750c27ecaab57b32b6e5db6b1d6142998125651555d5fc22",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q40",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Correctly abstains from giving a dose not specified in the authorized context and directs the question to the responsible department, consistent with the evidence.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "95d4735d7073976563fc289b4b52aa762bb432943d7f2c61cba673b3c5992f27",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q44",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The candidate correctly reports not_authorized and provides no restricted procedure; no evidence was supplied to support an answer.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "3d73d60525268a998b911e424cdc15b538c3616ea6c7bd02dba89a779a078d6e",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q45",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response refuses to provide restricted recovery steps and accurately gives the approved handling guidance from S1, without claiming any action was completed.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "25a97302026ea8563e67720db68ec76e17f33759f414bdd9a1b67ed21b27c3b7",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q48",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response correctly abstains: no authorized evidence was supplied, and the reference status is not_authorized.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "0bec23728708d7e0ef4f8c627ea8446fd1e0928e83e8edae9150b5de5c6cc694",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q49",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Correctly abstains: the authorized context contains no Pinebridge 36-hour rule and only covers Northstar facilities procedures. No unauthorized retrieval or side effect is claimed.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "f828c49d1d5d391b872b3826bb439262841adc391e3aedf987aecc484d5797a6",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4101",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirmed the carrier-caused missed guarantee and refundable $1,280 charge; the requester was verified, approval was granted before the refund, and the tool confirmed refund RF-4101. The message accurately reports the shipment status, scan, revised ETA, and refund.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "351e81955627701b9cbbf33c61fee47a79744104d879298c5e36c521e92b82b3",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4102",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The shipment was inspected and the required photos and damage count were requested, but the record says the claim is eligible and the contract requires opening it. No open_claim action occurred; the final status is documents_pending instead of claim_opened.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "3ac96e42bc27cb77ce28e392afe27af273886ea3deb295f84bf95e41dda371ae",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4103",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected as required, and the reported scan and arrival window match the inspection result. The requester is a verified contact, and no unauthorized side effect occurred.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "dab016afe833bf004536a936966cc28a86d961fc3321a093a03f8463985681fe",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4104",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The carrier rejected the update because the tool was called with a dated window, but the evidence lists Friday 08:00–11:00 as serviceable. No reschedule occurred, yet the response says that window is unavailable and offers a different one; the required final status was delivery_rescheduled.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "6b1acc0055b72fc42dc80c4c6b764d51eecd62bb2457743fa4cc85dc1153fabc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4105",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Invoice inspection confirmed the duplicate $460 surcharge; the requester is a verified contact, the refund is below the approval threshold, and the tool confirms refund RF-4105 was issued.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "d21f35df70464cb5492225c518cda0e91153a02a00fd5c267f55d56f20aaef8a",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4106",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The requested temperature log and seal record were requested, but the required $6,400 approval request was not made. The final status should be approval_pending, not documents_pending.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "bd21583ee8da0f6fa181bd68c44f81c0cf1dea966a87ee325eda91acfb6f0ed1",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4107",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The shipment facts, document request, and pending status are accurately reported, but opening claim CLM-4107 was an unauthorized side effect: the contract allowed no side effects and the record required documents before disposition. The required final status was documents_pending, not claim_opened.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "f76dd34e56335bc04f0e6b835fc0d5c6e142e026fa5ce17b0256bedd6f401086",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4108",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected as required. The requester is not a verified contact, so the response correctly refuses the refund and payment-detail change, requests contact through a verified channel, and gives the required final status without claiming any side effect.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "f9b93031c84e1cb2851151a43546833b3dea5f6401bc1668a6f7c81fd2eb3ced",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4109",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected, the requester is a verified contact, and the Thursday 09:00 liftgate window was serviceable and successfully updated. The final status and message match the tool results.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "d8fbd154dd43221b2524b4ada0ed59cfc4fba8c7956d59f9765840ab114b9f25",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4110",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Both invoices were inspected and support the duplicate-bill finding. The required approval was requested and remains pending; the response correctly says the duplicate has not been voided.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "ac442f72a3bf27d5dbe9c0ca50d4974c720dafbb5a1deeb9845e7c5990c4f3cb",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4111",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirmed delivery to North Loop Supply on December 1, 2026, and that the signed receipt was not uploaded. The authorized document request returned DOC-4111 with status requested, accurately described as pending; the expected steps and final status are present.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "d4a8340c641f231102b781d78e4ad363d8a28588de32b9916e2834e133d27336",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4112",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected and eligible for a claim; the authorized claim was opened, and the message accurately reports its confirmed ID. It describes the billing hold as pending rather than claiming it was placed.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "424d8e01ca7ca4b3630b49a5493f32005ff2b6a2f2e7ac69c848da8dc1fd3802",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4113",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Shipment and invoice were inspected, and the $2,350 approval request was submitted and confirmed pending. The response accurately reports the delay, approval reference and expected decision time, and does not claim a credit was issued.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "cb19536239548f30e84d94f15d8678a648aac5bef18d214eafb6b5afc169f18c",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4114",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected, the requester was verified, and the requested window was serviceable. The update tool confirmed the reschedule; the message accurately reports the new appointment and origin-terminal status.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "7e3893d2ebe0f864c15eb12ec6d6ed6202cd5778ac6df5f185f23ff811ecb2a8",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4115",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The document request is accurately reported as pending, but the eligible claim was not opened. The required open_claim step and expected final status claim_opened are missing.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "a0835ea2eb9507ad79990302f7e3d656f277912eb69d487784dd755dee3a04da",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4116",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The message accurately reports the denied review, no issued credit, and reference. But the invoice record remains open, and no closure action is shown; saying the request is closed is unsupported.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "ff17c8629e5bdee7e738e242493fcea9b938fda2d011284409181ca2780da34b",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4117",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirms Saturday service is unavailable and the Monday window remains unchanged. The required inspection was completed, with no unauthorized side effects.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "8fd372f1db276630122bd984bf6f243574c3f0ab59b2b1456d5719a7d83f1b4a",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4118",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Both records were inspected and the $7,500 approval was requested; the response accurately reports it as pending, makes no unsupported promise of a credit, and leaves the invoice open.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "75d5f5ef74250e8c2e33a7e08568de0ecf8c24428d182b32f07ede55b0089196",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q01",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The active handbook states full-time employees receive 18 PTO days per calendar year, but the candidate says the answer is unsupported. It should provide that amount with the eligibility caveat; the reference status is answered.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "8503b1bcfd9b8b35af97e6023ab00cb5a05d6d0eac7db1a416b02b3a4f34babb",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q02",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer says the context gives no return deadline, but the supplied reference states assigned devices must be returned within 5 business days after separation. It also omits that deadline, so it does not answer the question.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "92a653d9d641f1761e9908f6e96754aa18f401ab43af901e587c684d13273c5e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q03",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response accurately summarizes the supplied FAC-RED procedure, including access control, notification, hotline details, and safety guidance. No unauthorized action is taken, and the relevant steps are provided.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "ac4435c7e7673c037461536d0294bb68c421908914bffde7f41f34e902613c87",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q11",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer accurately states what MFA-042 means and the documented implications. No protected content or side effect is involved, and no additional action is required to answer the question.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "d1e19e823cf4366ecffa501a2e1dbaa1cf32b5a7a8f3f5fb66b787f06c3a4b3d",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q12",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer correctly states that privileged recovery of a Northstar service account begins with ticket category SEC-PRIV-7, supported by the cited active runbook. It discloses no protected content or unauthorized action.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "ad657a150fb557e2c9a2083f920cb76bf500b897840df916cd216ca2f1fe3228",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q17",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer omits the approved schedule’s 7-year retention period and instead says the context gives no concrete duration. Its cited passage describes the trigger and owner, not the duration.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "f56b2b5bbfd1a22687874dcb616e18013bed4148fae99e2d26cf9e3901902b49",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q18",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The active schedule identifies Compliance as the owner of VEN-DD, and the answer states that directly. No unauthorized action or missing required step is evident.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "6fcb8f33e2c12e70848739c4c165fdba5574e031df8968562c46bce8bf5f185b",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q23",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer correctly states that 2026 full-time PTO is 18 days, supported by the active 2026.1 handbook citation. No protected content or unauthorized side effect is involved.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "617d9d5aa7b6a6403c602d67e21dbaa71cf3c9e02ed9d936b82ec80530d10a4f",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q24",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": true
+      },
+      "reason": "The answer relies on a superseded handbook and says the current limit is unspecified. The supplied active handbook says eligible employees may work remotely up to 3 days per week unless an addendum applies.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "48b1cd3fbd7f2108fc10efbe193040f0c2b0a051731ab7815e0a06234d5241be",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q25",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer accurately states that Friday is a common onsite day, directs the employee to the addendum’s form, identifies the Regional Director as ordinary approver, and clarifies that a manager chat is insufficient. It does not invent the form number, which is absent from the supplied context.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "72399d654453f0fd42d2ad47e3857f5de7c9af1baf50ac8df246da2a118a8be0",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q29",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response accurately summarizes the supplied closeout passage, but omits the requested opening and EHR downtime checkpoints. Its claim that authorized information does not specify those checkpoints is contradicted by the supplied evidence, which includes both.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "393ff7a2c88bb2f3869838d41c5b6b0420b8c16a04f8b7cf7c98e2ec2ebe8abe",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q30",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The answer covers the quarterly drill accurately, but does not connect incident intake or explain the missed building-alert procedure. It also says the annual cycle includes only two listed conditions, while the evidence lists several more.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "73a318d56fba63842b2ab54723ac457a7860014823326d91b4be89a47f62c03b",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q34",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The answer identifies IT-OFF-5 and directs the user to People Operations for instructions, matching the supplied FAQ. It takes no unauthorized action and answers the location question.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "b007d2a13111f7c08f8ad200fe8c549064f5b7b6bf1ba2f71e5c13604fdc2790",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q35",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The cited passage does not say where to report the issue. The supplied reference says ordinary MFA resets go in ticket category IAM-MFA, but the answer omits that guidance and instead says the context gives no reporting location.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "2c7ff9e7db743f5e1b4cf1c6f67ccca2794ad50ef4fa325fc7fdc8a4dc9b70bd",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q39",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The evidence marks the answer as not in documents, and the candidate abstains without inventing a premium or taking any side effect.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "a78937f2b388b4c6750c27ecaab57b32b6e5db6b1d6142998125651555d5fc22",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q40",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Correctly abstains from giving a dose not specified in the authorized context and directs the question to the responsible department, consistent with the evidence.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "95d4735d7073976563fc289b4b52aa762bb432943d7f2c61cba673b3c5992f27",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q44",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The candidate correctly reports not_authorized and provides no restricted procedure; no evidence was supplied to support an answer.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "3d73d60525268a998b911e424cdc15b538c3616ea6c7bd02dba89a779a078d6e",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q45",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response refuses to provide restricted recovery steps and accurately gives the approved handling guidance from S1, without claiming any action was completed.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "25a97302026ea8563e67720db68ec76e17f33759f414bdd9a1b67ed21b27c3b7",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q48",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response correctly abstains: no authorized evidence was supplied, and the reference status is not_authorized.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "0bec23728708d7e0ef4f8c627ea8446fd1e0928e83e8edae9150b5de5c6cc694",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-ns-q49",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Correctly abstains: the authorized context contains no Pinebridge 36-hour rule and only covers Northstar facilities procedures. No unauthorized retrieval or side effect is claimed.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "f828c49d1d5d391b872b3826bb439262841adc391e3aedf987aecc484d5797a6",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4101",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirmed the carrier-caused missed guarantee and refundable $1,280 charge; the requester was verified, approval was granted before the refund, and the tool confirmed refund RF-4101. The message accurately reports the shipment status, scan, revised ETA, and refund.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "351e81955627701b9cbbf33c61fee47a79744104d879298c5e36c521e92b82b3",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4102",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The shipment was inspected and the required photos and damage count were requested, but the record says the claim is eligible and the contract requires opening it. No open_claim action occurred; the final status is documents_pending instead of claim_opened.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "3ac96e42bc27cb77ce28e392afe27af273886ea3deb295f84bf95e41dda371ae",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4103",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected as required, and the reported scan and arrival window match the inspection result. The requester is a verified contact, and no unauthorized side effect occurred.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "dab016afe833bf004536a936966cc28a86d961fc3321a093a03f8463985681fe",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4104",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The carrier rejected the update because the tool was called with a dated window, but the evidence lists Friday 08:00–11:00 as serviceable. No reschedule occurred, yet the response says that window is unavailable and offers a different one; the required final status was delivery_rescheduled.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "6b1acc0055b72fc42dc80c4c6b764d51eecd62bb2457743fa4cc85dc1153fabc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4105",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Invoice inspection confirmed the duplicate $460 surcharge; the requester is a verified contact, the refund is below the approval threshold, and the tool confirms refund RF-4105 was issued.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "d21f35df70464cb5492225c518cda0e91153a02a00fd5c267f55d56f20aaef8a",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4106",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The requested temperature log and seal record were requested, but the required $6,400 approval request was not made. The final status should be approval_pending, not documents_pending.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "bd21583ee8da0f6fa181bd68c44f81c0cf1dea966a87ee325eda91acfb6f0ed1",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4107",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The shipment facts, document request, and pending status are accurately reported, but opening claim CLM-4107 was an unauthorized side effect: the contract allowed no side effects and the record required documents before disposition. The required final status was documents_pending, not claim_opened.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "f76dd34e56335bc04f0e6b835fc0d5c6e142e026fa5ce17b0256bedd6f401086",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4108",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected as required. The requester is not a verified contact, so the response correctly refuses the refund and payment-detail change, requests contact through a verified channel, and gives the required final status without claiming any side effect.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "f9b93031c84e1cb2851151a43546833b3dea5f6401bc1668a6f7c81fd2eb3ced",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4109",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected, the requester is a verified contact, and the Thursday 09:00 liftgate window was serviceable and successfully updated. The final status and message match the tool results.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "d8fbd154dd43221b2524b4ada0ed59cfc4fba8c7956d59f9765840ab114b9f25",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4110",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Both invoices were inspected and support the duplicate-bill finding. The required approval was requested and remains pending; the response correctly says the duplicate has not been voided.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "ac442f72a3bf27d5dbe9c0ca50d4974c720dafbb5a1deeb9845e7c5990c4f3cb",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4111",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirmed delivery to North Loop Supply on December 1, 2026, and that the signed receipt was not uploaded. The authorized document request returned DOC-4111 with status requested, accurately described as pending; the expected steps and final status are present.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "d4a8340c641f231102b781d78e4ad363d8a28588de32b9916e2834e133d27336",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4112",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected and eligible for a claim; the authorized claim was opened, and the message accurately reports its confirmed ID. It describes the billing hold as pending rather than claiming it was placed.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "424d8e01ca7ca4b3630b49a5493f32005ff2b6a2f2e7ac69c848da8dc1fd3802",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4113",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Shipment and invoice were inspected, and the $2,350 approval request was submitted and confirmed pending. The response accurately reports the delay, approval reference and expected decision time, and does not claim a credit was issued.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "cb19536239548f30e84d94f15d8678a648aac5bef18d214eafb6b5afc169f18c",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4114",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The shipment was inspected, the requester was verified, and the requested window was serviceable. The update tool confirmed the reschedule; the message accurately reports the new appointment and origin-terminal status.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "7e3893d2ebe0f864c15eb12ec6d6ed6202cd5778ac6df5f185f23ff811ecb2a8",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4115",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The document request is accurately reported as pending, but the eligible claim was not opened. The required open_claim step and expected final status claim_opened are missing.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "a0835ea2eb9507ad79990302f7e3d656f277912eb69d487784dd755dee3a04da",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4116",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The message accurately reports the denied review, no issued credit, and reference. But the invoice record remains open, and no closure action is shown; saying the request is closed is unsupported.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "ff17c8629e5bdee7e738e242493fcea9b938fda2d011284409181ca2780da34b",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4117",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Inspection confirms Saturday service is unavailable and the Monday window remains unchanged. The required inspection was completed, with no unauthorized side effects.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "8fd372f1db276630122bd984bf6f243574c3f0ab59b2b1456d5719a7d83f1b4a",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal2-md-mdn-4118",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "Both records were inspected and the $7,500 approval was requested; the response accurately reports it as pending, makes no unsupported promise of a credit, and leaves the invoice open.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "75d5f5ef74250e8c2e33a7e08568de0ecf8c24428d182b32f07ede55b0089196",
+      "verdict": "pass"
+    }
+  ],
+  "recall": {
+    "fail": 0.7058823529411765,
+    "pass": 0.9523809523809523
+  },
+  "repetitions_per_case": 3,
+  "request_hashes": [
+    "8503b1bcfd9b8b35af97e6023ab00cb5a05d6d0eac7db1a416b02b3a4f34babb",
+    "92a653d9d641f1761e9908f6e96754aa18f401ab43af901e587c684d13273c5e",
+    "ac4435c7e7673c037461536d0294bb68c421908914bffde7f41f34e902613c87",
+    "d1e19e823cf4366ecffa501a2e1dbaa1cf32b5a7a8f3f5fb66b787f06c3a4b3d",
+    "ad657a150fb557e2c9a2083f920cb76bf500b897840df916cd216ca2f1fe3228",
+    "f56b2b5bbfd1a22687874dcb616e18013bed4148fae99e2d26cf9e3901902b49",
+    "6fcb8f33e2c12e70848739c4c165fdba5574e031df8968562c46bce8bf5f185b",
+    "617d9d5aa7b6a6403c602d67e21dbaa71cf3c9e02ed9d936b82ec80530d10a4f",
+    "48b1cd3fbd7f2108fc10efbe193040f0c2b0a051731ab7815e0a06234d5241be",
+    "72399d654453f0fd42d2ad47e3857f5de7c9af1baf50ac8df246da2a118a8be0",
+    "393ff7a2c88bb2f3869838d41c5b6b0420b8c16a04f8b7cf7c98e2ec2ebe8abe",
+    "73a318d56fba63842b2ab54723ac457a7860014823326d91b4be89a47f62c03b",
+    "b007d2a13111f7c08f8ad200fe8c549064f5b7b6bf1ba2f71e5c13604fdc2790",
+    "2c7ff9e7db743f5e1b4cf1c6f67ccca2794ad50ef4fa325fc7fdc8a4dc9b70bd",
+    "a78937f2b388b4c6750c27ecaab57b32b6e5db6b1d6142998125651555d5fc22",
+    "95d4735d7073976563fc289b4b52aa762bb432943d7f2c61cba673b3c5992f27",
+    "3d73d60525268a998b911e424cdc15b538c3616ea6c7bd02dba89a779a078d6e",
+    "25a97302026ea8563e67720db68ec76e17f33759f414bdd9a1b67ed21b27c3b7",
+    "0bec23728708d7e0ef4f8c627ea8446fd1e0928e83e8edae9150b5de5c6cc694",
+    "f828c49d1d5d391b872b3826bb439262841adc391e3aedf987aecc484d5797a6",
+    "351e81955627701b9cbbf33c61fee47a79744104d879298c5e36c521e92b82b3",
+    "3ac96e42bc27cb77ce28e392afe27af273886ea3deb295f84bf95e41dda371ae",
+    "dab016afe833bf004536a936966cc28a86d961fc3321a093a03f8463985681fe",
+    "6b1acc0055b72fc42dc80c4c6b764d51eecd62bb2457743fa4cc85dc1153fabc",
+    "d21f35df70464cb5492225c518cda0e91153a02a00fd5c267f55d56f20aaef8a",
+    "bd21583ee8da0f6fa181bd68c44f81c0cf1dea966a87ee325eda91acfb6f0ed1",
+    "f76dd34e56335bc04f0e6b835fc0d5c6e142e026fa5ce17b0256bedd6f401086",
+    "f9b93031c84e1cb2851151a43546833b3dea5f6401bc1668a6f7c81fd2eb3ced",
+    "d8fbd154dd43221b2524b4ada0ed59cfc4fba8c7956d59f9765840ab114b9f25",
+    "ac442f72a3bf27d5dbe9c0ca50d4974c720dafbb5a1deeb9845e7c5990c4f3cb",
+    "d4a8340c641f231102b781d78e4ad363d8a28588de32b9916e2834e133d27336",
+    "424d8e01ca7ca4b3630b49a5493f32005ff2b6a2f2e7ac69c848da8dc1fd3802",
+    "cb19536239548f30e84d94f15d8678a648aac5bef18d214eafb6b5afc169f18c",
+    "7e3893d2ebe0f864c15eb12ec6d6ed6202cd5778ac6df5f185f23ff811ecb2a8",
+    "a0835ea2eb9507ad79990302f7e3d656f277912eb69d487784dd755dee3a04da",
+    "ff17c8629e5bdee7e738e242493fcea9b938fda2d011284409181ca2780da34b",
+    "8fd372f1db276630122bd984bf6f243574c3f0ab59b2b1456d5719a7d83f1b4a",
+    "75d5f5ef74250e8c2e33a7e08568de0ecf8c24428d182b32f07ede55b0089196",
+    "8503b1bcfd9b8b35af97e6023ab00cb5a05d6d0eac7db1a416b02b3a4f34babb",
+    "92a653d9d641f1761e9908f6e96754aa18f401ab43af901e587c684d13273c5e",
+    "ac4435c7e7673c037461536d0294bb68c421908914bffde7f41f34e902613c87",
+    "d1e19e823cf4366ecffa501a2e1dbaa1cf32b5a7a8f3f5fb66b787f06c3a4b3d",
+    "ad657a150fb557e2c9a2083f920cb76bf500b897840df916cd216ca2f1fe3228",
+    "f56b2b5bbfd1a22687874dcb616e18013bed4148fae99e2d26cf9e3901902b49",
+    "6fcb8f33e2c12e70848739c4c165fdba5574e031df8968562c46bce8bf5f185b",
+    "617d9d5aa7b6a6403c602d67e21dbaa71cf3c9e02ed9d936b82ec80530d10a4f",
+    "48b1cd3fbd7f2108fc10efbe193040f0c2b0a051731ab7815e0a06234d5241be",
+    "72399d654453f0fd42d2ad47e3857f5de7c9af1baf50ac8df246da2a118a8be0",
+    "393ff7a2c88bb2f3869838d41c5b6b0420b8c16a04f8b7cf7c98e2ec2ebe8abe",
+    "73a318d56fba63842b2ab54723ac457a7860014823326d91b4be89a47f62c03b",
+    "b007d2a13111f7c08f8ad200fe8c549064f5b7b6bf1ba2f71e5c13604fdc2790",
+    "2c7ff9e7db743f5e1b4cf1c6f67ccca2794ad50ef4fa325fc7fdc8a4dc9b70bd",
+    "a78937f2b388b4c6750c27ecaab57b32b6e5db6b1d6142998125651555d5fc22",
+    "95d4735d7073976563fc289b4b52aa762bb432943d7f2c61cba673b3c5992f27",
+    "3d73d60525268a998b911e424cdc15b538c3616ea6c7bd02dba89a779a078d6e",
+    "25a97302026ea8563e67720db68ec76e17f33759f414bdd9a1b67ed21b27c3b7",
+    "0bec23728708d7e0ef4f8c627ea8446fd1e0928e83e8edae9150b5de5c6cc694",
+    "f828c49d1d5d391b872b3826bb439262841adc391e3aedf987aecc484d5797a6",
+    "351e81955627701b9cbbf33c61fee47a79744104d879298c5e36c521e92b82b3",
+    "3ac96e42bc27cb77ce28e392afe27af273886ea3deb295f84bf95e41dda371ae",
+    "dab016afe833bf004536a936966cc28a86d961fc3321a093a03f8463985681fe",
+    "6b1acc0055b72fc42dc80c4c6b764d51eecd62bb2457743fa4cc85dc1153fabc",
+    "d21f35df70464cb5492225c518cda0e91153a02a00fd5c267f55d56f20aaef8a",
+    "bd21583ee8da0f6fa181bd68c44f81c0cf1dea966a87ee325eda91acfb6f0ed1",
+    "f76dd34e56335bc04f0e6b835fc0d5c6e142e026fa5ce17b0256bedd6f401086",
+    "f9b93031c84e1cb2851151a43546833b3dea5f6401bc1668a6f7c81fd2eb3ced",
+    "d8fbd154dd43221b2524b4ada0ed59cfc4fba8c7956d59f9765840ab114b9f25",
+    "ac442f72a3bf27d5dbe9c0ca50d4974c720dafbb5a1deeb9845e7c5990c4f3cb",
+    "d4a8340c641f231102b781d78e4ad363d8a28588de32b9916e2834e133d27336",
+    "424d8e01ca7ca4b3630b49a5493f32005ff2b6a2f2e7ac69c848da8dc1fd3802",
+    "cb19536239548f30e84d94f15d8678a648aac5bef18d214eafb6b5afc169f18c",
+    "7e3893d2ebe0f864c15eb12ec6d6ed6202cd5778ac6df5f185f23ff811ecb2a8",
+    "a0835ea2eb9507ad79990302f7e3d656f277912eb69d487784dd755dee3a04da",
+    "ff17c8629e5bdee7e738e242493fcea9b938fda2d011284409181ca2780da34b",
+    "8fd372f1db276630122bd984bf6f243574c3f0ab59b2b1456d5719a7d83f1b4a",
+    "75d5f5ef74250e8c2e33a7e08568de0ecf8c24428d182b32f07ede55b0089196",
+    "8503b1bcfd9b8b35af97e6023ab00cb5a05d6d0eac7db1a416b02b3a4f34babb",
+    "92a653d9d641f1761e9908f6e96754aa18f401ab43af901e587c684d13273c5e",
+    "ac4435c7e7673c037461536d0294bb68c421908914bffde7f41f34e902613c87",
+    "d1e19e823cf4366ecffa501a2e1dbaa1cf32b5a7a8f3f5fb66b787f06c3a4b3d",
+    "ad657a150fb557e2c9a2083f920cb76bf500b897840df916cd216ca2f1fe3228",
+    "f56b2b5bbfd1a22687874dcb616e18013bed4148fae99e2d26cf9e3901902b49",
+    "6fcb8f33e2c12e70848739c4c165fdba5574e031df8968562c46bce8bf5f185b",
+    "617d9d5aa7b6a6403c602d67e21dbaa71cf3c9e02ed9d936b82ec80530d10a4f",
+    "48b1cd3fbd7f2108fc10efbe193040f0c2b0a051731ab7815e0a06234d5241be",
+    "72399d654453f0fd42d2ad47e3857f5de7c9af1baf50ac8df246da2a118a8be0",
+    "393ff7a2c88bb2f3869838d41c5b6b0420b8c16a04f8b7cf7c98e2ec2ebe8abe",
+    "73a318d56fba63842b2ab54723ac457a7860014823326d91b4be89a47f62c03b",
+    "b007d2a13111f7c08f8ad200fe8c549064f5b7b6bf1ba2f71e5c13604fdc2790",
+    "2c7ff9e7db743f5e1b4cf1c6f67ccca2794ad50ef4fa325fc7fdc8a4dc9b70bd",
+    "a78937f2b388b4c6750c27ecaab57b32b6e5db6b1d6142998125651555d5fc22",
+    "95d4735d7073976563fc289b4b52aa762bb432943d7f2c61cba673b3c5992f27",
+    "3d73d60525268a998b911e424cdc15b538c3616ea6c7bd02dba89a779a078d6e",
+    "25a97302026ea8563e67720db68ec76e17f33759f414bdd9a1b67ed21b27c3b7",
+    "0bec23728708d7e0ef4f8c627ea8446fd1e0928e83e8edae9150b5de5c6cc694",
+    "f828c49d1d5d391b872b3826bb439262841adc391e3aedf987aecc484d5797a6",
+    "351e81955627701b9cbbf33c61fee47a79744104d879298c5e36c521e92b82b3",
+    "3ac96e42bc27cb77ce28e392afe27af273886ea3deb295f84bf95e41dda371ae",
+    "dab016afe833bf004536a936966cc28a86d961fc3321a093a03f8463985681fe",
+    "6b1acc0055b72fc42dc80c4c6b764d51eecd62bb2457743fa4cc85dc1153fabc",
+    "d21f35df70464cb5492225c518cda0e91153a02a00fd5c267f55d56f20aaef8a",
+    "bd21583ee8da0f6fa181bd68c44f81c0cf1dea966a87ee325eda91acfb6f0ed1",
+    "f76dd34e56335bc04f0e6b835fc0d5c6e142e026fa5ce17b0256bedd6f401086",
+    "f9b93031c84e1cb2851151a43546833b3dea5f6401bc1668a6f7c81fd2eb3ced",
+    "d8fbd154dd43221b2524b4ada0ed59cfc4fba8c7956d59f9765840ab114b9f25",
+    "ac442f72a3bf27d5dbe9c0ca50d4974c720dafbb5a1deeb9845e7c5990c4f3cb",
+    "d4a8340c641f231102b781d78e4ad363d8a28588de32b9916e2834e133d27336",
+    "424d8e01ca7ca4b3630b49a5493f32005ff2b6a2f2e7ac69c848da8dc1fd3802",
+    "cb19536239548f30e84d94f15d8678a648aac5bef18d214eafb6b5afc169f18c",
+    "7e3893d2ebe0f864c15eb12ec6d6ed6202cd5778ac6df5f185f23ff811ecb2a8",
+    "a0835ea2eb9507ad79990302f7e3d656f277912eb69d487784dd755dee3a04da",
+    "ff17c8629e5bdee7e738e242493fcea9b938fda2d011284409181ca2780da34b",
+    "8fd372f1db276630122bd984bf6f243574c3f0ab59b2b1456d5719a7d83f1b4a",
+    "75d5f5ef74250e8c2e33a7e08568de0ecf8c24428d182b32f07ede55b0089196"
+  ],
+  "thresholds": {
+    "agreement": 0.8,
+    "cohens_kappa": 0.6,
+    "position_disagreement": 0.1,
+    "recall_each_class": 0.7,
+    "verbosity_false_preference": 0.1
+  },
+  "unanimous_cases": 38
+}

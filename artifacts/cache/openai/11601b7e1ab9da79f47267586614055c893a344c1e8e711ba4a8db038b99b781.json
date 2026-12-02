@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001339,
+  "input_tokens": 789,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"SEC-LOG access logs se retienen durante 7 años.\",\"claims\":[{\"text\":\"Los registros de acceso SEC-LOG se retienen durante 7 años.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-COMP-320\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003\"}]}]}",
+  "output_tokens": 110,
+  "parsed": {
+    "answer": "SEC-LOG access logs se retienen durante 7 años.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-320",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          }
+        ],
+        "text": "Los registros de acceso SEC-LOG se retienen durante 7 años."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "11601b7e1ab9da79f47267586614055c893a344c1e8e711ba4a8db038b99b781",
+  "response_id": "resp_0331d4e94cdf3c36016b1083ced21887d1ab4f679f958f1079"
+}

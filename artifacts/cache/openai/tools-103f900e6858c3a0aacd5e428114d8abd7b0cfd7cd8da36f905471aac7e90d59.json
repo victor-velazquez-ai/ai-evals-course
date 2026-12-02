@@ -1,0 +1,26 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 9.67e-05,
+  "input_tokens": 677,
+  "items": [
+    {
+      "arguments": "{\"shipment_id\": \"SHP-84115\"}",
+      "call_id": "call_ce611fd64933412ba05f82c95c51fe75",
+      "name": "inspect_shipment",
+      "type": "function_call"
+    },
+    {
+      "arguments": "{\"invoice_id\": \"INV-94115\"}",
+      "call_id": "call_fec37f6b13f4468797145c69cd17aee3",
+      "name": "inspect_invoice",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 58,
+  "reasoning_tokens": 0,
+  "request_hash": "103f900e6858c3a0aacd5e428114d8abd7b0cfd7cd8da36f905471aac7e90d59",
+  "response_id": "resp_06dadba40dcb8663016b108458b9d887d1a84a78527b065e08"
+}

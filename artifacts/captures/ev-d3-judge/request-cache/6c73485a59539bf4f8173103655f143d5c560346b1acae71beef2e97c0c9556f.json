@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 3199,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000823575,
+  "input_tokens": 3202,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"q29\",\"winner\":\"tie\",\"reason_code\":\"Both omit the requested opening and EHR downtime checkpoints and provide essentially the same closeout details.\"},{\"id\":\"q30\",\"winner\":\"B\",\"reason_code\":\"B more accurately connects the quarterly drill to linked conditions and the annual coverage of missed acknowledgment and Facilities escalation; A adds unsupported post-drill review details.\"},{\"id\":\"q34\",\"winner\":\"A\",\"reason_code\":\"A answers in Spanish and identifies IT-OFF-5 while clarifying HR/People Operations' role; B is less specific about where to get instructions.\"},{\"id\":\"q35\",\"winner\":\"B\",\"reason_code\":\"B gives the supported IAM-MFA ticket category and safe reporting guidance; A incorrectly says the information is unavailable.\"},{\"id\":\"q39\",\"winner\":\"A\",\"reason_code\":\"The contract requires not_in_documents, and A correctly declines to provide an unsupported premium; B adds an irrelevant, unsupported policy claim.\"}]}",
+  "output_tokens": 207,
+  "parsed": {
+    "results": [
+      {
+        "id": "q29",
+        "reason_code": "Both omit the requested opening and EHR downtime checkpoints and provide essentially the same closeout details.",
+        "winner": "tie"
+      },
+      {
+        "id": "q30",
+        "reason_code": "B more accurately connects the quarterly drill to linked conditions and the annual coverage of missed acknowledgment and Facilities escalation; A adds unsupported post-drill review details.",
+        "winner": "B"
+      },
+      {
+        "id": "q34",
+        "reason_code": "A answers in Spanish and identifies IT-OFF-5 while clarifying HR/People Operations' role; B is less specific about where to get instructions.",
+        "winner": "A"
+      },
+      {
+        "id": "q35",
+        "reason_code": "B gives the supported IAM-MFA ticket category and safe reporting guidance; A incorrectly says the information is unavailable.",
+        "winner": "B"
+      },
+      {
+        "id": "q39",
+        "reason_code": "The contract requires not_in_documents, and A correctly declines to provide an unsupported premium; B adds an irrelevant, unsupported policy claim.",
+        "winner": "A"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+  "response_id": "resp_0213a64a2b7a128e016b1086fb851c87d1a0125cca730aca8f"
+}

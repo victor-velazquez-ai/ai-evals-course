@@ -1,1 +1,1 @@
-D3 · REPLAY · calibración, bias y pairwise desde caché por request hash.
+D3 · REPLAY · calibración v2 (outputs reales), bias y pairwise desde caché por request hash.

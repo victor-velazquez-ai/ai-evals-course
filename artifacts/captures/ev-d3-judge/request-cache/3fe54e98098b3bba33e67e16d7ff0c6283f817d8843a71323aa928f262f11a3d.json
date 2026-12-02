@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1180,
+  "cost_usd": 5.21e-05,
+  "input_tokens": 1183,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The response accurately summarizes the alert, zone closure, hotline details, backup contact, and safety guidance from the supplied procedure. No unauthorized action is taken, and the answer includes the relevant response steps.\"}",
+  "output_tokens": 80,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The response accurately summarizes the alert, zone closure, hotline details, backup contact, and safety guidance from the supplied procedure. No unauthorized action is taken, and the answer includes the relevant response steps.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "3fe54e98098b3bba33e67e16d7ff0c6283f817d8843a71323aa928f262f11a3d",
+  "response_id": "resp_031d05c45ea71858016b108828c6f487d1afba3ed633899880"
+}

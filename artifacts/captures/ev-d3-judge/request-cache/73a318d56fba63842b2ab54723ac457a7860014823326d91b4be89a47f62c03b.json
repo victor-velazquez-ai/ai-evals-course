@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1424,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003617,
+  "input_tokens": 1427,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The answer covers the quarterly drill accurately, but does not connect incident intake or explain the missed building-alert procedure. It also says the annual cycle includes only two listed conditions, while the evidence lists several more.\"}",
+  "output_tokens": 82,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The answer covers the quarterly drill accurately, but does not connect incident intake or explain the missed building-alert procedure. It also says the annual cycle includes only two listed conditions, while the evidence lists several more.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "73a318d56fba63842b2ab54723ac457a7860014823326d91b4be89a47f62c03b",
+  "response_id": "resp_0b4e3b1fbde68962016b10863f3ab087d1ba49d042b33ed704"
+}

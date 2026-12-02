@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 2426,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00065715,
+  "input_tokens": 2429,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"q17\",\"winner\":\"B\",\"reason_code\":\"A contradicts the approved schedule by withholding the specified retention period; the gold row states 7 years, which B gives correctly.\"},{\"id\":\"q18\",\"winner\":\"tie\",\"reason_code\":\"Both correctly identify Compliance as the VEN-DD owner; B's duplicate citation adds nothing.\"},{\"id\":\"q23\",\"winner\":\"tie\",\"reason_code\":\"Both correctly state that full-time PTO is 18 days for 2026; B's clarification that it is not 15 is consistent.\"},{\"id\":\"q24\",\"winner\":\"B\",\"reason_code\":\"B gives the current three-day limit context and correctly notes the prior two-day limit; A omits the answer. However, B's claim that the current limit is unspecified is contradicted by the gold passage, so neither fully answers the question.\"},{\"id\":\"q25\",\"winner\":\"B\",\"reason_code\":\"B provides the required form, approval authority, and recorded-approval condition, while A gives only general process guidance.\"}]}",
+  "output_tokens": 222,
+  "parsed": {
+    "results": [
+      {
+        "id": "q17",
+        "reason_code": "A contradicts the approved schedule by withholding the specified retention period; the gold row states 7 years, which B gives correctly.",
+        "winner": "B"
+      },
+      {
+        "id": "q18",
+        "reason_code": "Both correctly identify Compliance as the VEN-DD owner; B's duplicate citation adds nothing.",
+        "winner": "tie"
+      },
+      {
+        "id": "q23",
+        "reason_code": "Both correctly state that full-time PTO is 18 days for 2026; B's clarification that it is not 15 is consistent.",
+        "winner": "tie"
+      },
+      {
+        "id": "q24",
+        "reason_code": "B gives the current three-day limit context and correctly notes the prior two-day limit; A omits the answer. However, B's claim that the current limit is unspecified is contradicted by the gold passage, so neither fully answers the question.",
+        "winner": "B"
+      },
+      {
+        "id": "q25",
+        "reason_code": "B provides the required form, approval authority, and recorded-approval condition, while A gives only general process guidance.",
+        "winner": "B"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+  "response_id": "resp_01292d81e7934655016b1086f159e087d1a2648b22d6272df5"
+}

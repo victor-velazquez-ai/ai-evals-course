@@ -1,5 +1,6 @@
 [1;36mev-5-2[0m · REPLAY · caché por request hash
-Calibración n=30 x 3: acuerdo=0.767, kappa=0.5333333333333334
-Sesgo posición=0.000; verbosidad=0.000
-Señal confiable=False; auditoría 6/30 pendiente del lead
-Duración: 0.058s
+Calibración v2 n=38 outputs reales x 3: acuerdo=0.842, kappa=0.673
+Recall pass=0.952; recall fail=0.706
+Sesgo posición=0.300 (n=20); verbosidad=0.400 (n=10)
+Señal confiable=no: diagnóstico, no señal confiable
+Duración: 0.124s

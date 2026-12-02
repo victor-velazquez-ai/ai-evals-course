@@ -2,4 +2,4 @@ ev-1-2 · OFFLINE · cálculo determinista
 Northstar: 12 replays del curso 03
 Meridian: 12 ejecuciones StateGraph
 Antes de medir: input -> evidencia/acciones -> decisiones -> resultado
-Duración: 0.031s
+Duración: 0.043s

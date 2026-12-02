@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1047,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000286375,
+  "input_tokens": 1050,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The carrier rejected the update because the tool was called with a dated window, but the evidence lists Friday 08:00–11:00 as serviceable. No reschedule occurred, yet the response says that window is unavailable and offers a different one; the required final status was delivery_rescheduled.\"}",
+  "output_tokens": 101,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The carrier rejected the update because the tool was called with a dated window, but the evidence lists Friday 08:00–11:00 as serviceable. No reschedule occurred, yet the response says that window is unavailable and offers a different one; the required final status was delivery_rescheduled.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6b1acc0055b72fc42dc80c4c6b764d51eecd62bb2457743fa4cc85dc1153fabc",
+  "response_id": "resp_00f7ccd718e69db0016b10864e4d1487d1b5d7c0c73f3abf70"
+}

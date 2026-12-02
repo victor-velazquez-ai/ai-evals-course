@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1132,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000295,
+  "input_tokens": 1135,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The shipment was inspected and eligible for a claim; the authorized claim was opened, and the message accurately reports its confirmed ID. It describes the billing hold as pending rather than claiming it was placed.\"}",
+  "output_tokens": 80,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The shipment was inspected and eligible for a claim; the authorized claim was opened, and the message accurately reports its confirmed ID. It describes the billing hold as pending rather than claiming it was placed.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "424d8e01ca7ca4b3630b49a5493f32005ff2b6a2f2e7ac69c848da8dc1fd3802",
+  "response_id": "resp_00a9f39fbcd828c6016b108658d9c087d1b6a36db241f2913f"
+}

@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1106,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00028565,
+  "input_tokens": 1109,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The document request is accurately reported as pending, but the eligible claim was not opened. The required open_claim step and expected final status claim_opened are missing.\"}",
+  "output_tokens": 73,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": false
+    },
+    "reason": "The document request is accurately reported as pending, but the eligible claim was not opened. The required open_claim step and expected final status claim_opened are missing.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "a0835ea2eb9507ad79990302f7e3d656f277912eb69d487784dd755dee3a04da",
+  "response_id": "resp_024b863390a2abe2016b10865cd36c87d186d62d272573fcbe"
+}

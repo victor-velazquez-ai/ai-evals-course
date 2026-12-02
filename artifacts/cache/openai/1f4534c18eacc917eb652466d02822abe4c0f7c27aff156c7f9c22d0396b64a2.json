@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.16e-05,
+  "input_tokens": 401,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The evidence contains no documents or premium information, and the response correctly abstains rather than inventing an amount.\"}",
+  "output_tokens": 63,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The evidence contains no documents or premium information, and the response correctly abstains rather than inventing an amount.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "1f4534c18eacc917eb652466d02822abe4c0f7c27aff156c7f9c22d0396b64a2",
+  "response_id": "resp_0a9a2694a2a90941016b108838bfa487d182b121d5d05031ad"
+}

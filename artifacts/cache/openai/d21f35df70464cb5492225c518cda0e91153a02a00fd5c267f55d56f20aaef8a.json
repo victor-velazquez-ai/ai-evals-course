@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1065,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000278425,
+  "input_tokens": 1068,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"Invoice inspection confirmed the duplicate $460 surcharge; the requester is a verified contact, the refund is below the approval threshold, and the tool confirms refund RF-4105 was issued.\"}",
+  "output_tokens": 77,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "Invoice inspection confirmed the duplicate $460 surcharge; the requester is a verified contact, the refund is below the approval threshold, and the tool confirms refund RF-4105 was issued.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "d21f35df70464cb5492225c518cda0e91153a02a00fd5c267f55d56f20aaef8a",
+  "response_id": "resp_03725ffae268ff13016b10864faa1887d1ac95ef4ae5f7b26b"
+}

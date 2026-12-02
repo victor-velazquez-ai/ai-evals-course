@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1232,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003145,
+  "input_tokens": 1235,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"Both invoices were inspected and support the duplicate-bill finding. The required approval was requested and remains pending; the response correctly says the duplicate has not been voided.\"}",
+  "output_tokens": 74,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "Both invoices were inspected and support the duplicate-bill finding. The required approval was requested and remains pending; the response correctly says the duplicate has not been voided.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ac442f72a3bf27d5dbe9c0ca50d4974c720dafbb5a1deeb9845e7c5990c4f3cb",
+  "response_id": "resp_0e25e9ed2ee524c3016b108656111487d1ad40a911ce58a5c6"
+}

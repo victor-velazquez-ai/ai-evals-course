@@ -70,9 +70,21 @@ powershell -ExecutionPolicy Bypass -File scripts/check.ps1
 - De Meridian se conservan los contratos de negocio, pero los 18 casos son una
   adaptación evaluable, realista y en inglés. No es el capstone multiagente
   completo y no usa Postgres, Docker ni generación para decidir herramientas.
-- Las 30 etiquetas de calibración vienen de gold/contratos deterministas. No son
-  etiquetas producidas por el judge ni se llaman humanas. Víctor audita una
-  muestra estratificada de 6/30 indicada en `.coord/lead-run.md`.
+- La calibración vigente (v2) tiene 38 outputs reales: 20 respuestas Northstar
+  del generador del curso 03 (prompt, contexto y validador portados de
+  `rag-knowledge-base-course@b72f481`) sobre sus rankings cacheados, en dos
+  configuraciones (capstone y una más débil: dense top-1 sin router), y 18
+  trayectorias de un agente Meridian `gpt-6-luna` con tools, con y sin
+  middleware de aprobación. Cada ítem dice qué configuración lo produjo.
+- Las etiquetas de referencia son del equipo autor (Claude Code) aplicando la
+  rúbrica ítem por ítem, con razón escrita por criterio: `model_assisted=true`,
+  `human_label=false`. Se congelaron (hash + UTC) antes del judge y se auditaron
+  en una muestra estratificada 6/38 con una relectura independiente. En pantalla
+  se dice «etiquetas del equipo autor con rúbrica, auditadas en una muestra»,
+  nunca «etiquetas humanas». La v1 (30 stubs de plantilla) está retirada en
+  `data/calibration/_v1/` con sus hashes y el motivo en `FROZEN.md`.
+- Las tres repeticiones del judge son llamadas independientes: la repetición
+  entra en la clave de caché, no en el request enviado.
 - RAGAS es diagnóstico y sus métricas con LLM pasan por el ledger. DeepEval se
   limita a `ToolCorrectnessMetric` offline. El gate canónico no depende de
   Langfuse, LangSmith, RAGAS ni de un judge.
@@ -84,13 +96,31 @@ un starter pequeño. Ejecute cualquiera con `uv run --frozen python
 exercises/section_XX/starter.py` y compruébelo con `uv run --frozen pytest
 tests/offline/test_exercise_starters.py -k section_XX`.
 
+## Calibración v2 desde outputs reales
+
+`scripts/build_calibration_v2.py` deja cada paso con evidencia y UTC:
+
+```powershell
+uv run --frozen python scripts/build_calibration_v2.py select     # selección antes de generar
+uv run --frozen python scripts/build_calibration_v2.py rankings   # rankings del curso 03 con procedencia
+uv run --frozen python scripts/build_calibration_v2.py generate   # replay; --live solo con clave
+uv run --frozen python scripts/build_calibration_v2.py assemble   # une etiquetas, muestra 6/n y congela
+```
+
+`generate` sin `--live` reproduce los 135 turnos desde la caché; `assemble` se
+niega a reescribir un set ya congelado.
+
 ## Capturas reales de Langfuse y LangSmith
 
 `scripts/ui_screenshots.py` usa solamente el Edge ya instalado y las URLs del
-export. No dibuja una interfaz propia. El perfil persistente se autentica una
-vez fuera del sandbox; después se refresca el manifest con
-`scripts/refresh_capture_manifest.py ev-7-1`. El comando exacto para el lead se
-registra en `.coord/lead-run.md` (directorio operativo excluido de Git).
+export: Edge `--headless=new` con el perfil persistente autenticado, Chrome
+DevTools Protocol, 15 s de espera y `Page.captureScreenshot` (el modo
+`--screenshot` dejaba en blanco las páginas compare de LangSmith). En Langfuse la
+comparación se fija con `&c=<run>` al run canónico de la otra versión. No dibuja
+una interfaz propia. Se ejecuta fuera del sandbox con
+`uv run --no-project --with websockets python scripts/ui_screenshots.py`; cada
+PNG queda con un `.cdp.json` (URL final, título, texto visible). Después se
+refresca el manifest con `scripts/refresh_capture_manifest.py ev-7-1`.
 
 ## Reproducibilidad
 

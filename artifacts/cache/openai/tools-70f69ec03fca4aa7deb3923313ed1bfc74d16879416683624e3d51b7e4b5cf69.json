@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001592,
+  "input_tokens": 997,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"refund_issued\",\"customer_message\":\"The replacement pumps are still in transit; the latest scan was Nashville at 1:40 p.m. CT on Dec. 1, and the revised ETA to Harbor Pump Services, Memphis dock 4, is Dec. 2 by 10:30 a.m. CT. The carrier-caused breakdown caused the guaranteed 2 p.m. window to be missed. The $1,280 expedited guaranteed service charge has been refunded (refund RF-4101).\"}",
+      "call_id": "call_17243965c36e4892a34e4285c2c1094a",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 119,
+  "reasoning_tokens": 0,
+  "request_hash": "70f69ec03fca4aa7deb3923313ed1bfc74d16879416683624e3d51b7e4b5cf69",
+  "response_id": "resp_0fbf8c872375b060016b108406c43887d1aea22939d7bfcf72"
+}

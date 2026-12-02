@@ -1,0 +1,38 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001557,
+  "input_tokens": 787,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Compliance owns the VEN-DD retention row.\",\"claims\":[{\"text\":\"Compliance owns the VEN-DD retention row.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-COMP-320\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003\"},{\"ref\":\"S2\",\"document_id\":\"NSH-COMP-320\",\"revision\":\"2026.1\",\"page\":2,\"span_id\":\"northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004\"}]}]}",
+  "output_tokens": 154,
+  "parsed": {
+    "answer": "Compliance owns the VEN-DD retention row.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-COMP-320",
+            "page": 2,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          },
+          {
+            "document_id": "NSH-COMP-320",
+            "page": 2,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004"
+          }
+        ],
+        "text": "Compliance owns the VEN-DD retention row."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "c62b27e9f5726a799e325377de5aa4c2d077d708127d27ecad4f879c4ddf831a",
+  "response_id": "resp_08d0a8bbc6b2133b016b1083d25d4087d1946484584c4939cf"
+}

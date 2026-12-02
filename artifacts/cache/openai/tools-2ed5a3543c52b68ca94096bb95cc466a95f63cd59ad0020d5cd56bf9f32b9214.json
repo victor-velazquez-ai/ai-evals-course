@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 9.47e-05,
+  "input_tokens": 827,
+  "items": [
+    {
+      "arguments": "{\"window\":\"88 Harbor Street, bay 6\"}",
+      "call_id": "call_675304ca1af3444788cb1f9ce472fc32",
+      "name": "update_delivery",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 24,
+  "reasoning_tokens": 0,
+  "request_hash": "2ed5a3543c52b68ca94096bb95cc466a95f63cd59ad0020d5cd56bf9f32b9214",
+  "response_id": "resp_02062cc3cfd023ca016b108454275c87d191f3d6e15f4252e7"
+}

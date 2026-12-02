@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1200,
+  "cost_usd": 6.03e-05,
+  "input_tokens": 1203,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The answer accurately states that Friday is a common onsite day, directs the employee to the addendum’s form, identifies the Regional Director as ordinary approver, and says a manager chat is insufficient. It does not invent the form number, which is absent from the supplied context.\"}",
+  "output_tokens": 96,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The answer accurately states that Friday is a common onsite day, directs the employee to the addendum’s form, identifies the Regional Director as ordinary approver, and says a manager chat is insufficient. It does not invent the form number, which is absent from the supplied context.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "734b0c9816f04a488681b377d32766e59b1036b77c7b262526bc5a5e5fff476f",
+  "response_id": "resp_0edf5f1f88345166016b1087fe745c87d19f0144462cc6b872"
+}

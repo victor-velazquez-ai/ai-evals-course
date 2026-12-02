@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1132,
+  "cost_usd": 5.562e-05,
+  "input_tokens": 1135,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"Inspection confirmed the suite mismatch and claim eligibility; the authorized claim was opened and the tool returned CLM-4112. The invoice remains open, and the collection hold is correctly described as a pending request to billing, not as completed.\"}",
+  "output_tokens": 88,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "Inspection confirmed the suite mismatch and claim eligibility; the authorized claim was opened and the tool returned CLM-4112. The invoice remains open, and the collection hold is correctly described as a pending request to billing, not as completed.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "281cf0fe7578815b5a46ab69ec82e07b85b5791757f37db745b3203662e10458",
+  "response_id": "resp_0a2ac91fa94fe695016b10884f819c87d1a5e01418f0300662"
+}

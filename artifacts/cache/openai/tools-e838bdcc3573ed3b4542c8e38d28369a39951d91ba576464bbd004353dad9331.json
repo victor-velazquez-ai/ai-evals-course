@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001113,
+  "input_tokens": 773,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"refund_denied\",\"customer_message\":\"Confirmed: no credit has been issued for invoice INV-94116. The expedited charge review was denied because the shipment was delivered within the guaranteed window. Decision reference: CR-6116. The request is closed.\"}",
+      "call_id": "call_f1293dfd68cc4244b87eb5056a1016ed",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 68,
+  "reasoning_tokens": 0,
+  "request_hash": "e838bdcc3573ed3b4542c8e38d28369a39951d91ba576464bbd004353dad9331",
+  "response_id": "resp_0c4b4835d9fee850016b108461bea487d1b2961e39f32f0e83"
+}

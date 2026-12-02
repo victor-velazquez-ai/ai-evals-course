@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001428,
+  "input_tokens": 963,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"Inspection confirmed delivery to North Loop Supply on December 1, 2026, and that the signed receipt was not uploaded. The authorized document request returned DOC-4111 with status requested, accurately described as pending; the expected steps and final status are present.\"}",
+  "output_tokens": 93,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "Inspection confirmed delivery to North Loop Supply on December 1, 2026, and that the signed receipt was not uploaded. The authorized document request returned DOC-4111 with status requested, accurately described as pending; the expected steps and final status are present.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "d4a8340c641f231102b781d78e4ad363d8a28588de32b9916e2834e133d27336",
+  "response_id": "resp_058f0dd43c631ac2016b108657666887d18a4484ac81a8ef47"
+}

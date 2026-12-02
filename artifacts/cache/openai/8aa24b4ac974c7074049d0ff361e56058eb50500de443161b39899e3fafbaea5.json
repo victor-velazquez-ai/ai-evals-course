@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001764,
+  "input_tokens": 644,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"MFA-042 means the registered authenticator’s clock is outside the accepted time window. It does not mean the user’s password is wrong and normally does not require removing the authentication method.\",\"claims\":[{\"text\":\"MFA-042 means the registered authenticator clock is outside the accepted window.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-240\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002\"}]},{\"text\":\"MFA-042 does not mean the user's password is wrong and normally does not require removing the method.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-240\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002\"}]}]}",
+  "output_tokens": 224,
+  "parsed": {
+    "answer": "MFA-042 means the registered authenticator’s clock is outside the accepted time window. It does not mean the user’s password is wrong and normally does not require removing the authentication method.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-240",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+          }
+        ],
+        "text": "MFA-042 means the registered authenticator clock is outside the accepted window."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-240",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+          }
+        ],
+        "text": "MFA-042 does not mean the user's password is wrong and normally does not require removing the method."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "8aa24b4ac974c7074049d0ff361e56058eb50500de443161b39899e3fafbaea5",
+  "response_id": "resp_0dd156c050ce0da7016b1083c4c36887d1811a09722b4e4527"
+}

@@ -1,5 +1,10 @@
 {
-  "found": [],
+  "found": [
+    "langfuse-v1.png",
+    "langfuse-v2.png",
+    "langsmith-v1.png",
+    "langsmith-v2.png"
+  ],
   "required": "at least one real UI screenshot per vendor",
-  "status": "pending_external_edge_run"
+  "status": "complete"
 }

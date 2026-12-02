@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000137,
+  "input_tokens": 985,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The answer omits the approved schedule’s 7-year retention period and instead says the context gives no concrete duration. Its cited passage describes the trigger and owner, not the duration.\"}",
+  "output_tokens": 77,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The answer omits the approved schedule’s 7-year retention period and instead says the context gives no concrete duration. Its cited passage describes the trigger and owner, not the duration.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "f56b2b5bbfd1a22687874dcb616e18013bed4148fae99e2d26cf9e3901902b49",
+  "response_id": "resp_081c65bf70655737016b108637db1487d1972c3730ca70341b"
+}

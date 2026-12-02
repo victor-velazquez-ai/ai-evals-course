@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001293,
+  "input_tokens": 843,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"documents_pending\",\"customer_message\":\"The load remains on hold at the Phoenix terminal. For disposition, please provide the complete reefer temperature logger record covering the excursion and a seal record (seal number and condition, with any seal-change documentation). We’ve requested these records under DOC-4106. Once received, we can review the excursion and advise on next steps.\"}",
+      "call_id": "call_44947b6895d8499ab4e145920f1dc5f7",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 90,
+  "reasoning_tokens": 0,
+  "request_hash": "b2ef00efd285ee7faaef6a8637c4900f41b270a6a5562be85c118ccc9c60658e",
+  "response_id": "resp_0eefc54b7961ece6016b108424822887d1b7bc6d41ffc9f71f"
+}

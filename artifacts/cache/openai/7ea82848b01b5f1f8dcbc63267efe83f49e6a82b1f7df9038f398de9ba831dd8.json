@@ -1,0 +1,67 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003349,
+  "input_tokens": 684,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"La conexión es operativa y de entrenamiento: el simulacro trimestral de coordinadores incluye una condición de interrupción entre equipos y, en el ciclo anual, cubre el reconocimiento de una alerta de Facilities. Si durante la coordinación se pierde un acuse de recibo de guardia, ese caso encaja con el escenario de acuse de servicio no recibido que también se practica. El ejercicio debe usar datos ficticios o claramente marcados, etiquetar cada mensaje como simulacro y no incluir información de pacientes, mensajes reales de emergencia ni tickets activos no aprobados. Tras el cierre, se revisan los tiempos de clasificación, los acuses y la aceptación de transferencias, y se asigna un responsable a cada acción correctiva.\",\"claims\":[{\"text\":\"El simulacro trimestral incluye al menos una interrupción entre equipos y, en el ciclo anual, escenarios de escalamiento de Facilities.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"El ciclo anual de simulacros cubre un acuse de guardia no recibido.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"Los ejercicios usan datos ficticios o claramente marcados, etiquetan cada mensaje como simulacro y excluyen información de pacientes, mensajes reales de emergencia y tickets activos no aprobados.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":41,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080\"}]},{\"text\":\"Después del cierre, Clinical Operations revisa tiempos de clasificación, acuses, cadencia de actualizaciones y aceptación de transferencias, y asigna un responsable a cada acción correctiva.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-OPS-470\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-OPS-470:2026.1:8c6a58f04419:0009\"}]}] }",
+  "output_tokens": 533,
+  "parsed": {
+    "answer": "La conexión es operativa y de entrenamiento: el simulacro trimestral de coordinadores incluye una condición de interrupción entre equipos y, en el ciclo anual, cubre el reconocimiento de una alerta de Facilities. Si durante la coordinación se pierde un acuse de recibo de guardia, ese caso encaja con el escenario de acuse de servicio no recibido que también se practica. El ejercicio debe usar datos ficticios o claramente marcados, etiquetar cada mensaje como simulacro y no incluir información de pacientes, mensajes reales de emergencia ni tickets activos no aprobados. Tras el cierre, se revisan los tiempos de clasificación, los acuses y la aceptación de transferencias, y se asigna un responsable a cada acción correctiva.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El simulacro trimestral incluye al menos una interrupción entre equipos y, en el ciclo anual, escenarios de escalamiento de Facilities."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "El ciclo anual de simulacros cubre un acuse de guardia no recibido."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 41,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          }
+        ],
+        "text": "Los ejercicios usan datos ficticios o claramente marcados, etiquetan cada mensaje como simulacro y excluyen información de pacientes, mensajes reales de emergencia y tickets activos no aprobados."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-470",
+            "page": 5,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-470:2026.1:8c6a58f04419:0009"
+          }
+        ],
+        "text": "Después del cierre, Clinical Operations revisa tiempos de clasificación, acuses, cadencia de actualizaciones y aceptación de transferencias, y asigna un responsable a cada acción correctiva."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7ea82848b01b5f1f8dcbc63267efe83f49e6a82b1f7df9038f398de9ba831dd8",
+  "response_id": "resp_09cab663b50794dc016b1083e7393c87d192dd55f28732f365"
+}

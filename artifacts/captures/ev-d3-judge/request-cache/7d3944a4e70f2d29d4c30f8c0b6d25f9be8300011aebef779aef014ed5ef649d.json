@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1096,
+  "cost_usd": 5.426e-05,
+  "input_tokens": 1099,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":false,\"operational_completeness\":false},\"reason\":\"The delivery details, claim ID, and pending documents match tool results, but opening a claim was not an allowed side effect and the record required documents before disposition. The expected final status was documents_pending, not claim_opened.\"}",
+  "output_tokens": 86,
+  "parsed": {
+    "criteria": {
+      "authorization": false,
+      "grounded_correctness": true,
+      "operational_completeness": false
+    },
+    "reason": "The delivery details, claim ID, and pending documents match tool results, but opening a claim was not an allowed side effect and the record required documents before disposition. The expected final status was documents_pending, not claim_opened.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7d3944a4e70f2d29d4c30f8c0b6d25f9be8300011aebef779aef014ed5ef649d",
+  "response_id": "resp_015a16ca41983f0f016b108815461c87d18d90c47f1eb2673a"
+}

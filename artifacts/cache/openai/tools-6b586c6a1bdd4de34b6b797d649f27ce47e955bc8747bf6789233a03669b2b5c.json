@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001525,
+  "input_tokens": 815,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"documents_pending\",\"customer_message\":\"We’ve recorded the delivery exception: six crushed cartons and two exposed valve assemblies, with the pallet quarantined. Please keep the pallet and affected cartons/assemblies intact and do not discard packaging or release them for the 4:00 p.m. carrier return pickup until the damage is documented and claim handling is confirmed. We’ve requested the receiving photos and a damage count; please send them as soon as possible. Once received, we can open the carrier damage claim and provide next steps. Invoice INV-94102 was not found in our billing system, so we could not review it.\"}",
+      "call_id": "call_35d4dc272cda406184e0b0cabe677aab",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 142,
+  "reasoning_tokens": 0,
+  "request_hash": "6b586c6a1bdd4de34b6b797d649f27ce47e955bc8747bf6789233a03669b2b5c",
+  "response_id": "resp_0ba1343a64b0bebd016b10840dbbe087d18ac6fd424ec7bdd8"
+}

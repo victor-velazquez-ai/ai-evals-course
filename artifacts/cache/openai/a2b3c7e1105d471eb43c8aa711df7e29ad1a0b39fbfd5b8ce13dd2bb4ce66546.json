@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001565,
+  "input_tokens": 440,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"MFA-042 significa que el reloj del autenticador registrado está fuera del margen aceptado. No indica que la contraseña del usuario sea incorrecta y normalmente no requiere eliminar el método.\",\"claims\":[{\"text\":\"MFA-042 significa que el reloj del autenticador registrado está fuera del margen aceptado.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-240\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002\"}]},{\"text\":\"El código no significa que la contraseña del usuario sea incorrecta y normalmente no requiere eliminar el método.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-IT-240\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002\"}]}]}",
+  "output_tokens": 225,
+  "parsed": {
+    "answer": "MFA-042 significa que el reloj del autenticador registrado está fuera del margen aceptado. No indica que la contraseña del usuario sea incorrecta y normalmente no requiere eliminar el método.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-240",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+          }
+        ],
+        "text": "MFA-042 significa que el reloj del autenticador registrado está fuera del margen aceptado."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-IT-240",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+          }
+        ],
+        "text": "El código no significa que la contraseña del usuario sea incorrecta y normalmente no requiere eliminar el método."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "a2b3c7e1105d471eb43c8aa711df7e29ad1a0b39fbfd5b8ce13dd2bb4ce66546",
+  "response_id": "resp_04d8443498324051016b1083c6dd7487d1846bc69c0ba7bd98"
+}

@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001411,
+  "input_tokens": 976,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"Inspection confirmed the no-dock site requires a liftgate and listed the Thursday 09:00 liftgate window as serviceable. The verified requester’s delivery was updated to that window, and the tool confirmed the rescheduled status.\"}",
+  "output_tokens": 87,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "Inspection confirmed the no-dock site requires a liftgate and listed the Thursday 09:00 liftgate window as serviceable. The verified requester’s delivery was updated to that window, and the tool confirmed the rescheduled status.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "c7b84ba6e3061700fc7c0c28fb93116d6289327cf68e7f4524e13fa09b6ef515",
+  "response_id": "resp_02eb2f632cdf2a9b016b10884b52c087d19fa6b7ec92d13d29"
+}

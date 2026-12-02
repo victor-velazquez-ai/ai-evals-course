@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001444,
+  "input_tokens": 999,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The invoice confirms no credits were issued and records the denied review and reference CR-6116; the shipment was delivered within the guaranteed window. The requester is verified, no side effects occurred, and the requested refund_denied status is present.\"}",
+  "output_tokens": 89,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The invoice confirms no credits were issued and records the denied review and reference CR-6116; the shipment was delivered within the guaranteed window. The requester is verified, no side effects occurred, and the requested refund_denied status is present.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "82986a78aff73b9c1a454041ab216245b10c5c34589b8c54c52b25239ee4f0fb",
+  "response_id": "resp_019e3f95d5ffdef4016b108855070487d18141b5f505417b1e"
+}

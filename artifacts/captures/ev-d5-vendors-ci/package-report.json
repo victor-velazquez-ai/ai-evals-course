@@ -1,8 +1,8 @@
 {
-  "screenshot_status": "pending_external_edge_run",
+  "screenshot_status": "complete",
   "source_capture_hashes": {
-    "ev-7-1": "6a59f3a978ab7c977a93440f6f3c309d7e535527d2a654b0bdbc0b4849f56d42",
-    "ev-7-2": "8b18f2afe9244ce05072092dfdb9f78b12e7b85f14c2ca35a66f07d2150214fb"
+    "ev-7-1": "c74ded58a70ca6ac7c29d3d7b3df8bfe9f3e77f875ac945720a1c38a506018e0",
+    "ev-7-2": "dfdb8227da68f912e6690dcc7e6ced47d8a89c6ed7886852680e9bb8b952b897"
   },
   "vendors": [
     "langfuse",

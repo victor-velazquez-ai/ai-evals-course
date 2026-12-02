@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001357,
+  "input_tokens": 1017,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"documents_pending\",\"customer_message\":\"We’ve requested the unpacking photos and the cabinet’s serial plate for the concealed-damage report (request DOC-4115). These documents are pending. Once received, we can proceed with the eligible carrier claim review.\"}",
+      "call_id": "call_17f53492ca444b3989fa543f6313fb4f",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 68,
+  "reasoning_tokens": 0,
+  "request_hash": "cd7ace5f342e024af57177fa446990f245d1e9a20f451f1e8eb0c5369356d411",
+  "response_id": "resp_0eed2fbe5884ccab016b10845a803c87d1b0a5facce3fff15b"
+}

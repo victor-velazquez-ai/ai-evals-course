@@ -1,14 +1,14 @@
 {
   "files": [
     {
-      "bytes": 358,
+      "bytes": 1769,
       "path": "ci-green.json",
-      "sha256": "bcce248c40e4c65710bcbfa62a2a601d3375f05860c5dea01c4173f5a879882c"
+      "sha256": "7c0831ac46c32d1d6cdac810b8872bd110dd6d39937b4dce5e59c85b64ccb367"
     },
     {
-      "bytes": 1551,
+      "bytes": 3465,
       "path": "ci-red.json",
-      "sha256": "2e91185a173eab9ad4261ef51d421e67d66efb725c4dd09204fb89d9f25d5926"
+      "sha256": "fafa2a7ff1e566143a49b2b0506c0b1765b717990d575d38194a9275af19c871"
     },
     {
       "bytes": 54,
@@ -16,19 +16,59 @@
       "sha256": "582d0bd2a9b2cdccc21ec93dcbffaa8c75916fe860902fdd382975cd5ea61c10"
     },
     {
-      "bytes": 304,
+      "bytes": 287,
       "path": "package-report.json",
-      "sha256": "091a3f56691b50a3a3fca3ddee3853688fbaff42dccf6825c5474e42c1ed89bc"
+      "sha256": "56ebd66d127aae87314a2c9d4e0b4ff7e0250486748413eece8e2abe594de96f"
     },
     {
-      "bytes": 1641,
+      "bytes": 1774,
       "path": "run.json",
-      "sha256": "1b8507572660f2b4070b05bea48a744ac5dbf8b12d343471e7d29211007b3f24"
+      "sha256": "2020607d9f3ed45d4110b0d3c2d885589c0b990d1be6a26ceaa24f5252abc481"
     },
     {
-      "bytes": 119,
+      "bytes": 198,
       "path": "screenshot-status.json",
-      "sha256": "2e47b74728d5a34582c34fe041eaac470f2f408afcd9e31fff0c095d3d72b363"
+      "sha256": "51fcf68f8847f539e47c476485313cabab96cb376cd5ea3f80ac2f281449e776"
+    },
+    {
+      "bytes": 2198,
+      "path": "screenshots/langfuse-v1.cdp.json",
+      "sha256": "39580513b6a10cda88923a404bcd3c3eeed5b09a9bc81653241da6289ca74a70"
+    },
+    {
+      "bytes": 126150,
+      "path": "screenshots/langfuse-v1.png",
+      "sha256": "0342e9a08332bdd54a5fb80cad0e7a2a6521dac8ad53fe2bb2370ee68f5f8979"
+    },
+    {
+      "bytes": 2198,
+      "path": "screenshots/langfuse-v2.cdp.json",
+      "sha256": "987c98eeab4e9524124d2510013d498bd0aeb6bd66dbe7607eeed49bb410eb8f"
+    },
+    {
+      "bytes": 126442,
+      "path": "screenshots/langfuse-v2.png",
+      "sha256": "757a59cb8eb882fbec7a3b340f043aff79c60ac06204f7b5d4a4904f2689eae7"
+    },
+    {
+      "bytes": 2360,
+      "path": "screenshots/langsmith-v1.cdp.json",
+      "sha256": "a7437298adcd4f643a7fc4705447ed40491c6065ba3696d489cf3c4258f73099"
+    },
+    {
+      "bytes": 185177,
+      "path": "screenshots/langsmith-v1.png",
+      "sha256": "468b3139615cff35af6b72e7053cc8c3f99088950fc0c673c554d37e59d5a46f"
+    },
+    {
+      "bytes": 2360,
+      "path": "screenshots/langsmith-v2.cdp.json",
+      "sha256": "64ae4efd761af6ec3a2c9c4a23b9233590588e97e557d03d772fabc212f81058"
+    },
+    {
+      "bytes": 185067,
+      "path": "screenshots/langsmith-v2.png",
+      "sha256": "528d8960e1b8ddcf98f556d7f6c9f8e6c165802e2c60f6d376ff911501704b22"
     },
     {
       "bytes": 0,
@@ -41,9 +81,9 @@
       "sha256": "e50b6e034476fbcc3d68d54e970272907fc135bce54e4b9ae6436d185c9eedc8"
     },
     {
-      "bytes": 4815,
+      "bytes": 1430,
       "path": "ui-screenshot-commands.json",
-      "sha256": "a40e3131d96ad375b9066965732049bc76df1369217db48621169f305d0bd2d0"
+      "sha256": "12f32bc7e410d3cb98be7553aa886e9c5743d58d79b93230325a553af225ad5d"
     },
     {
       "bytes": 14227,
@@ -56,6 +96,6 @@
       "sha256": "6788881ce18afff601ea4a6a726e2e874b30e9efce6cd256ec55a9358e9bb57a"
     }
   ],
-  "package_sha256": "15eb277ed390ab8f9d6d422265c3fc7abb51151747924d6a5b724ecec352052b",
+  "package_sha256": "b12a25f98d35e6310e6ffd390755b563be4fbed8e867d0cd85e30cf11945009d",
   "schema_version": 1
 }

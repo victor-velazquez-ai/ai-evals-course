@@ -2,4 +2,4 @@ ev-4-1 · OFFLINE · cálculo determinista
 Northstar: 49/50 PASS
 Meridian: 17/18 PASS
 Exact, regex y schema antes de consultar un juez.
-Duración: 0.033s
+Duración: 0.034s

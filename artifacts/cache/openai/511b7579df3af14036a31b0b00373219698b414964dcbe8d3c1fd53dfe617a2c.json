@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002012,
+  "input_tokens": 832,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Fuera del addendum del Southwest, el contexto indica que el límite anterior era de 2 días por semana, pero no especifica si el límite actual es de 2 o 3 días.\",\"claims\":[{\"text\":\"El límite de trabajo remoto descrito como anterior era de 2 días por semana.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101-2025\",\"revision\":\"2025.4\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006\"}]},{\"text\":\"El contexto no establece cuál es el límite actual fuera del addendum del Southwest.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101-2025\",\"revision\":\"2025.4\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006\"}]}]}",
+  "output_tokens": 236,
+  "parsed": {
+    "answer": "Fuera del addendum del Southwest, el contexto indica que el límite anterior era de 2 días por semana, pero no especifica si el límite actual es de 2 o 3 días.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-2025",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2025.4",
+            "span_id": "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006"
+          }
+        ],
+        "text": "El límite de trabajo remoto descrito como anterior era de 2 días por semana."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-2025",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2025.4",
+            "span_id": "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006"
+          }
+        ],
+        "text": "El contexto no establece cuál es el límite actual fuera del addendum del Southwest."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "511b7579df3af14036a31b0b00373219698b414964dcbe8d3c1fd53dfe617a2c",
+  "response_id": "resp_06f2621547e9b401016b1083d866d487d1b801f786ac55063c"
+}

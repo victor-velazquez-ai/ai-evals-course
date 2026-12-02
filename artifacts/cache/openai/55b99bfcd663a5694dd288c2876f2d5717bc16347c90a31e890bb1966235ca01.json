@@ -1,0 +1,55 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002112,
+  "input_tokens": 412,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"Al recibir una alerta roja de Facilities (FAC-RED), aléjate de la zona afectada, sigue las instrucciones de emergencia publicadas y reporta la situación mediante FAC-URGENT. No entres en la zona para recuperar pertenencias ni para diagnosticar equipos. La zona afectada se cierra y se notifica al responsable de guardia de Facilities.\",\"claims\":[{\"text\":\"FAC-RED cierra la zona afectada y notifica al responsable de guardia de Facilities.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010\"}]},{\"text\":\"Aléjate, sigue las instrucciones de emergencia publicadas y reporta la situación mediante FAC-URGENT.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010\"}]},{\"text\":\"No entres en la zona para recuperar pertenencias ni para diagnosticar equipos.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010\"}]}]}",
+  "output_tokens": 340,
+  "parsed": {
+    "answer": "Al recibir una alerta roja de Facilities (FAC-RED), aléjate de la zona afectada, sigue las instrucciones de emergencia publicadas y reporta la situación mediante FAC-URGENT. No entres en la zona para recuperar pertenencias ni para diagnosticar equipos. La zona afectada se cierra y se notifica al responsable de guardia de Facilities.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010"
+          }
+        ],
+        "text": "FAC-RED cierra la zona afectada y notifica al responsable de guardia de Facilities."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010"
+          }
+        ],
+        "text": "Aléjate, sigue las instrucciones de emergencia publicadas y reporta la situación mediante FAC-URGENT."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010"
+          }
+        ],
+        "text": "No entres en la zona para recuperar pertenencias ni para diagnosticar equipos."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "55b99bfcd663a5694dd288c2876f2d5717bc16347c90a31e890bb1966235ca01",
+  "response_id": "resp_001f38a7195b2cfe016b1083c22d7c87d188054abd6df2cd41"
+}

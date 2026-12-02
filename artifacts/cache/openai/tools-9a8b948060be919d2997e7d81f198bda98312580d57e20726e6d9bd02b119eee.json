@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001359,
+  "input_tokens": 849,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"claim_opened\",\"customer_message\":\"We opened carrier misdelivery trace CLM-4112 for shipment SHP-84112. The delivery scan records suite 210, while the consignee address is suite 410. The invoice is still open; billing notes that a collection hold can be placed once a claim number exists. We’ll route the claim number to billing to request that hold and follow up on the trace.\"}",
+      "call_id": "call_a9f11eb14c5b42f9baa0a7504341f796",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 102,
+  "reasoning_tokens": 0,
+  "request_hash": "9a8b948060be919d2997e7d81f198bda98312580d57e20726e6d9bd02b119eee",
+  "response_id": "resp_028ebd2cc1d9bb11016b10844a13ac87d191f490348c991d0a"
+}

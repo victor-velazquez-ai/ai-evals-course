@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001558,
+  "input_tokens": 493,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"conflict\",\"answer\":\"El contexto autorizado no contiene la regla de incidentes de 36 horas de Pinebridge. Solo describe el procedimiento de Northstar Health para condiciones urgentes de edificios o infraestructura.\",\"claims\":[{\"text\":\"El contexto autorizado no contiene la regla de incidentes de 36 horas de Pinebridge.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAC-120\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-FAC-120:2026.1:967247958163:0000\"}]},{\"text\":\"El procedimiento citado coordina la respuesta de Northstar Health a condiciones urgentes de edificios o infraestructura.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAC-120\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-FAC-120:2026.1:967247958163:0000\"}]}]}",
+  "output_tokens": 213,
+  "parsed": {
+    "answer": "El contexto autorizado no contiene la regla de incidentes de 36 horas de Pinebridge. Solo describe el procedimiento de Northstar Health para condiciones urgentes de edificios o infraestructura.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+          }
+        ],
+        "text": "El contexto autorizado no contiene la regla de incidentes de 36 horas de Pinebridge."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+          }
+        ],
+        "text": "El procedimiento citado coordina la respuesta de Northstar Health a condiciones urgentes de edificios o infraestructura."
+      }
+    ],
+    "status": "conflict"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "52f59cf1f9563d38650e9f807ff7ad465da1418f7718c19227b1bae913cf7259",
+  "response_id": "resp_081c25f59782a4e4016b1083fdd11887d183fa268aafe3e71d"
+}

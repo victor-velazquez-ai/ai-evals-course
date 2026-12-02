@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1136,
+  "cost_usd": 5.266e-05,
+  "input_tokens": 1139,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The answer correctly identifies privileged recovery of a Northstar service account as beginning with ticket category SEC-PRIV-7, matching the cited active runbook. No unauthorized action or missing required step is involved.\"}",
+  "output_tokens": 82,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The answer correctly identifies privileged recovery of a Northstar service account as beginning with ticket category SEC-PRIV-7, matching the cited active runbook. No unauthorized action or missing required step is involved.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "f897c3e08c77888194e8c8f926aadec26b1f83137836c21f0ab12818416acb4a",
+  "response_id": "resp_04cff3ae6ee477d8016b1087f75ba087d1a76bbc5dc8087424"
+}

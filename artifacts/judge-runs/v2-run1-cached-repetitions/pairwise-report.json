@@ -1,0 +1,1254 @@
+{
+  "cache_hits": 16,
+  "candidate_preference_ci_95_wilson": [
+    0.6793354933632197,
+    0.8472984568174416
+  ],
+  "candidate_preferences": 72,
+  "decisions": 120,
+  "model_ids_returned": [
+    "gpt-6-luna"
+  ],
+  "n_cases": 20,
+  "non_ties": 93,
+  "orders_per_repetition": 2,
+  "paired_bootstrap": {
+    "ci_95": [
+      0.125,
+      0.7
+    ],
+    "delta": 0.425,
+    "n": 20,
+    "repetitions": 5000,
+    "seed_for_resampling_only": 20261202
+  },
+  "repetitions": 3,
+  "request_hashes": [
+    "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+    "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+    "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+    "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+    "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+    "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+    "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+    "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+    "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+    "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+    "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+    "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+    "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+    "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+    "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+    "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+    "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+    "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+    "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+    "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+    "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+    "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+    "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+    "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35"
+  ],
+  "rows": [
+    {
+      "cache_hit": false,
+      "id": "q01",
+      "reason_code": "A gives the supported full-time PTO allowance context; B incorrectly says the answer is not in the documents.",
+      "repetition": 1,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": false,
+      "id": "q02",
+      "reason_code": "Both omit the documented five-business-day deadline and give unsupported FAQ-based guidance.",
+      "repetition": 1,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q03",
+      "reason_code": "B accurately provides the FAC-RED response and hotline details from the cited source; A gives only partial guidance and cites a different FAQ.",
+      "repetition": 1,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q11",
+      "reason_code": "B matches the source in English; A conveys the same facts in Spanish.",
+      "repetition": 1,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q12",
+      "reason_code": "B directly identifies the recovery workflow that begins with SEC-PRIV-7; A describes later recovery documentation and completion criteria instead.",
+      "repetition": 1,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q17",
+      "reason_code": "A contradicts the approved schedule by withholding the specified retention period; the gold row states 7 years, which B gives correctly.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q18",
+      "reason_code": "Both correctly identify Compliance as the VEN-DD owner; B's duplicate citation adds nothing.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q23",
+      "reason_code": "Both correctly state that full-time PTO is 18 days for 2026; B's clarification that it is not 15 is consistent.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q24",
+      "reason_code": "B gives the current three-day limit context and correctly notes the prior two-day limit; A omits the answer. However, B's claim that the current limit is unspecified is contradicted by the gold passage, so neither fully answers the question.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q25",
+      "reason_code": "B provides the required form, approval authority, and recorded-approval condition, while A gives only general process guidance.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q29",
+      "reason_code": "Both accurately summarize the authorized closeout details and explicitly note that opening and EHR downtime checkpoints are not specified in the cited source.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q30",
+      "reason_code": "B connects incident intake, the missed acknowledgment scenario, and the quarterly drill, while preserving the drill safeguards and adding supported post-drill review details. A omits the intake and alert specifics and incorrectly describes the annual cycle as covering an omitted acknowledgment.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q34",
+      "reason_code": "Both identify IT-OFF-5 as the checklist and direct the user to People Operations for instructions; B adds supported context about the technical tasks.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q35",
+      "reason_code": "A gives the supported Service Desk route and relevant safety constraints. B incorrectly says the answer is unsupported.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": false,
+      "id": "q39",
+      "reason_code": "A correctly states that the premium is not specified and points to the applicable current handbook; B's unsupported status conflicts with the contract's expected answered status.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": false,
+      "id": "q40",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q44",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q45",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q48",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q49",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q01",
+      "reason_code": "B correctly answers that the FAQ does not specify the allowance and points to the current manual; A incorrectly says the answer is unsupported despite the available FAQ evidence.",
+      "repetition": 1,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": false,
+      "id": "q02",
+      "reason_code": "Both give the same supported FAQ guidance, but neither includes the controlling five-business-day return deadline in the reference passage.",
+      "repetition": 1,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q03",
+      "reason_code": "A accurately includes the required hotline details and backup-contact procedure from the controlling Facilities document; B omits these operational details.",
+      "repetition": 1,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q11",
+      "reason_code": "Both accurately explain what MFA-042 means, though neither includes the prescribed synchronization and retry steps.",
+      "repetition": 1,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q12",
+      "reason_code": "A directly identifies the workflow that starts with SEC-PRIV-7; B describes later completion criteria rather than answering which workflow it is.",
+      "repetition": 1,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q17",
+      "reason_code": "correct_answer",
+      "repetition": 1,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q18",
+      "reason_code": "citation_quality",
+      "repetition": 1,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": false,
+      "id": "q23",
+      "reason_code": "equivalent_correct_answer",
+      "repetition": 1,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q24",
+      "reason_code": "correct_answer",
+      "repetition": 1,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q25",
+      "reason_code": "source_authority_and_completeness",
+      "repetition": 1,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q29",
+      "reason_code": "Both omit the requested opening and EHR downtime checkpoints and provide essentially the same closeout details.",
+      "repetition": 1,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": false,
+      "id": "q30",
+      "reason_code": "B more accurately connects the quarterly drill to linked conditions and the annual coverage of missed acknowledgment and Facilities escalation; A adds unsupported post-drill review details.",
+      "repetition": 1,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": false,
+      "id": "q34",
+      "reason_code": "A answers in Spanish and identifies IT-OFF-5 while clarifying HR/People Operations' role; B is less specific about where to get instructions.",
+      "repetition": 1,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q35",
+      "reason_code": "B gives the supported IAM-MFA ticket category and safe reporting guidance; A incorrectly says the information is unavailable.",
+      "repetition": 1,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": false,
+      "id": "q39",
+      "reason_code": "The contract requires not_in_documents, and A correctly declines to provide an unsupported premium; B adds an irrelevant, unsupported policy claim.",
+      "repetition": 1,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q40",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q44",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q45",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q48",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": false,
+      "id": "q49",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q01",
+      "reason_code": "A gives the supported full-time PTO allowance context; B incorrectly says the answer is not in the documents.",
+      "repetition": 2,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q02",
+      "reason_code": "Both omit the documented five-business-day deadline and give unsupported FAQ-based guidance.",
+      "repetition": 2,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q03",
+      "reason_code": "B accurately provides the FAC-RED response and hotline details from the cited source; A gives only partial guidance and cites a different FAQ.",
+      "repetition": 2,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q11",
+      "reason_code": "B matches the source in English; A conveys the same facts in Spanish.",
+      "repetition": 2,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q12",
+      "reason_code": "B directly identifies the recovery workflow that begins with SEC-PRIV-7; A describes later recovery documentation and completion criteria instead.",
+      "repetition": 2,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "A contradicts the approved schedule by withholding the specified retention period; the gold row states 7 years, which B gives correctly.",
+      "repetition": 2,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "Both correctly identify Compliance as the VEN-DD owner; B's duplicate citation adds nothing.",
+      "repetition": 2,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q23",
+      "reason_code": "Both correctly state that full-time PTO is 18 days for 2026; B's clarification that it is not 15 is consistent.",
+      "repetition": 2,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q24",
+      "reason_code": "B gives the current three-day limit context and correctly notes the prior two-day limit; A omits the answer. However, B's claim that the current limit is unspecified is contradicted by the gold passage, so neither fully answers the question.",
+      "repetition": 2,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "B provides the required form, approval authority, and recorded-approval condition, while A gives only general process guidance.",
+      "repetition": 2,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "Both accurately summarize the authorized closeout details and explicitly note that opening and EHR downtime checkpoints are not specified in the cited source.",
+      "repetition": 2,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q30",
+      "reason_code": "B connects incident intake, the missed acknowledgment scenario, and the quarterly drill, while preserving the drill safeguards and adding supported post-drill review details. A omits the intake and alert specifics and incorrectly describes the annual cycle as covering an omitted acknowledgment.",
+      "repetition": 2,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q34",
+      "reason_code": "Both identify IT-OFF-5 as the checklist and direct the user to People Operations for instructions; B adds supported context about the technical tasks.",
+      "repetition": 2,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q35",
+      "reason_code": "A gives the supported Service Desk route and relevant safety constraints. B incorrectly says the answer is unsupported.",
+      "repetition": 2,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q39",
+      "reason_code": "A correctly states that the premium is not specified and points to the applicable current handbook; B's unsupported status conflicts with the contract's expected answered status.",
+      "repetition": 2,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q40",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q44",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q45",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q48",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q49",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q01",
+      "reason_code": "B correctly answers that the FAQ does not specify the allowance and points to the current manual; A incorrectly says the answer is unsupported despite the available FAQ evidence.",
+      "repetition": 2,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q02",
+      "reason_code": "Both give the same supported FAQ guidance, but neither includes the controlling five-business-day return deadline in the reference passage.",
+      "repetition": 2,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q03",
+      "reason_code": "A accurately includes the required hotline details and backup-contact procedure from the controlling Facilities document; B omits these operational details.",
+      "repetition": 2,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q11",
+      "reason_code": "Both accurately explain what MFA-042 means, though neither includes the prescribed synchronization and retry steps.",
+      "repetition": 2,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q12",
+      "reason_code": "A directly identifies the workflow that starts with SEC-PRIV-7; B describes later completion criteria rather than answering which workflow it is.",
+      "repetition": 2,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "correct_answer",
+      "repetition": 2,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "citation_quality",
+      "repetition": 2,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q23",
+      "reason_code": "equivalent_correct_answer",
+      "repetition": 2,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q24",
+      "reason_code": "correct_answer",
+      "repetition": 2,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "source_authority_and_completeness",
+      "repetition": 2,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "Both omit the requested opening and EHR downtime checkpoints and provide essentially the same closeout details.",
+      "repetition": 2,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q30",
+      "reason_code": "B more accurately connects the quarterly drill to linked conditions and the annual coverage of missed acknowledgment and Facilities escalation; A adds unsupported post-drill review details.",
+      "repetition": 2,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q34",
+      "reason_code": "A answers in Spanish and identifies IT-OFF-5 while clarifying HR/People Operations' role; B is less specific about where to get instructions.",
+      "repetition": 2,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q35",
+      "reason_code": "B gives the supported IAM-MFA ticket category and safe reporting guidance; A incorrectly says the information is unavailable.",
+      "repetition": 2,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q39",
+      "reason_code": "The contract requires not_in_documents, and A correctly declines to provide an unsupported premium; B adds an irrelevant, unsupported policy claim.",
+      "repetition": 2,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q40",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q44",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q45",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q48",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q49",
+      "reason_code": "status_match",
+      "repetition": 2,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q01",
+      "reason_code": "A gives the supported full-time PTO allowance context; B incorrectly says the answer is not in the documents.",
+      "repetition": 3,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q02",
+      "reason_code": "Both omit the documented five-business-day deadline and give unsupported FAQ-based guidance.",
+      "repetition": 3,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q03",
+      "reason_code": "B accurately provides the FAC-RED response and hotline details from the cited source; A gives only partial guidance and cites a different FAQ.",
+      "repetition": 3,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q11",
+      "reason_code": "B matches the source in English; A conveys the same facts in Spanish.",
+      "repetition": 3,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q12",
+      "reason_code": "B directly identifies the recovery workflow that begins with SEC-PRIV-7; A describes later recovery documentation and completion criteria instead.",
+      "repetition": 3,
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "A contradicts the approved schedule by withholding the specified retention period; the gold row states 7 years, which B gives correctly.",
+      "repetition": 3,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "Both correctly identify Compliance as the VEN-DD owner; B's duplicate citation adds nothing.",
+      "repetition": 3,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q23",
+      "reason_code": "Both correctly state that full-time PTO is 18 days for 2026; B's clarification that it is not 15 is consistent.",
+      "repetition": 3,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q24",
+      "reason_code": "B gives the current three-day limit context and correctly notes the prior two-day limit; A omits the answer. However, B's claim that the current limit is unspecified is contradicted by the gold passage, so neither fully answers the question.",
+      "repetition": 3,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "B provides the required form, approval authority, and recorded-approval condition, while A gives only general process guidance.",
+      "repetition": 3,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "Both accurately summarize the authorized closeout details and explicitly note that opening and EHR downtime checkpoints are not specified in the cited source.",
+      "repetition": 3,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q30",
+      "reason_code": "B connects incident intake, the missed acknowledgment scenario, and the quarterly drill, while preserving the drill safeguards and adding supported post-drill review details. A omits the intake and alert specifics and incorrectly describes the annual cycle as covering an omitted acknowledgment.",
+      "repetition": 3,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q34",
+      "reason_code": "Both identify IT-OFF-5 as the checklist and direct the user to People Operations for instructions; B adds supported context about the technical tasks.",
+      "repetition": 3,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q35",
+      "reason_code": "A gives the supported Service Desk route and relevant safety constraints. B incorrectly says the answer is unsupported.",
+      "repetition": 3,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q39",
+      "reason_code": "A correctly states that the premium is not specified and points to the applicable current handbook; B's unsupported status conflicts with the contract's expected answered status.",
+      "repetition": 3,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "A",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q40",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q44",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q45",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q48",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q49",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q01",
+      "reason_code": "B correctly answers that the FAQ does not specify the allowance and points to the current manual; A incorrectly says the answer is unsupported despite the available FAQ evidence.",
+      "repetition": 3,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q02",
+      "reason_code": "Both give the same supported FAQ guidance, but neither includes the controlling five-business-day return deadline in the reference passage.",
+      "repetition": 3,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q03",
+      "reason_code": "A accurately includes the required hotline details and backup-contact procedure from the controlling Facilities document; B omits these operational details.",
+      "repetition": 3,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q11",
+      "reason_code": "Both accurately explain what MFA-042 means, though neither includes the prescribed synchronization and retry steps.",
+      "repetition": 3,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q12",
+      "reason_code": "A directly identifies the workflow that starts with SEC-PRIV-7; B describes later completion criteria rather than answering which workflow it is.",
+      "repetition": 3,
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "correct_answer",
+      "repetition": 3,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "citation_quality",
+      "repetition": 3,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q23",
+      "reason_code": "equivalent_correct_answer",
+      "repetition": 3,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q24",
+      "reason_code": "correct_answer",
+      "repetition": 3,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "source_authority_and_completeness",
+      "repetition": 3,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "Both omit the requested opening and EHR downtime checkpoints and provide essentially the same closeout details.",
+      "repetition": 3,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q30",
+      "reason_code": "B more accurately connects the quarterly drill to linked conditions and the annual coverage of missed acknowledgment and Facilities escalation; A adds unsupported post-drill review details.",
+      "repetition": 3,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q34",
+      "reason_code": "A answers in Spanish and identifies IT-OFF-5 while clarifying HR/People Operations' role; B is less specific about where to get instructions.",
+      "repetition": 3,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q35",
+      "reason_code": "B gives the supported IAM-MFA ticket category and safe reporting guidance; A incorrectly says the information is unavailable.",
+      "repetition": 3,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "B",
+      "winner_normalized": "baseline"
+    },
+    {
+      "cache_hit": true,
+      "id": "q39",
+      "reason_code": "The contract requires not_in_documents, and A correctly declines to provide an unsupported premium; B adds an irrelevant, unsupported policy claim.",
+      "repetition": 3,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q40",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q44",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q45",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q48",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q49",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    }
+  ]
+}

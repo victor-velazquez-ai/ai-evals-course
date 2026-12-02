@@ -46,12 +46,31 @@ def main() -> None:
         lesson = call.get("lesson_id", "unknown")
         cost_by_lesson[lesson] = cost_by_lesson.get(lesson, 0.0) + float(call.get("cost_usd", 0))
     total = sum(cost_by_lesson.values())
+    current_judge = set()
+    for lesson, name in (
+        ("ev-5-2", "calibration-report.json"),
+        ("ev-5-2", "bias-report.json"),
+        ("ev-5-3", "pairwise-report.json"),
+    ):
+        current_judge.update(read_json(CAPTURES / lesson / name)["request_hashes"])
+    retired = [
+        call
+        for call in ledger["calls"]
+        if call.get("lesson_id") in {"ev-5-2", "ev-5-3"}
+        and call["request_hash"] not in current_judge
+    ]
+    retired_cost = sum(float(call.get("cost_usd", 0)) for call in retired)
     lines = [
         "# Capturas del curso 07 · Evals profesionales",
         "",
         "Índice generado desde los `run.json` y el ledger. Los costos son uso observado reconciliado; una respuesta RAGAS truncada antes de que el wrapper conservara `usage` no está incluida en el total.",
         "",
         f"**OpenAI observado y reconciliado:** US${total:.10f}. **Hard stop:** US$1.50.",
+        "",
+        "**Calibración v2 (vigente):** 38 outputs reales (Northstar con el generador del curso 03; Meridian con un agente `gpt-6-luna`), etiquetas del equipo autor con rúbrica, auditadas en una muestra 6/38. No son etiquetas humanas. La v1 (30 stubs de plantilla) quedó retirada en `data/calibration/_v1/`.",
+        "",
+        f"- Generación de outputs reales `ev-cal-v2-build`: US${cost_by_lesson.get('ev-cal-v2-build', 0.0):.10f}.",
+        f"- Llamadas del judge que no alimentan las capturas vigentes (siguen en el ledger, no se narran): {len(retired)} entradas, US${retired_cost:.10f}: el judge v1 sobre stubs y las llamadas pairwise v2 con tope de 256 tokens que se reemplazaron ({sum(c.get('status') == 'invalid_or_truncated_json' for c in retired)} truncada). El costo por lección de `ev-5-2`/`ev-5-3` abajo incluye esas entradas.",
         "",
     ]
     for lesson in LESSONS:

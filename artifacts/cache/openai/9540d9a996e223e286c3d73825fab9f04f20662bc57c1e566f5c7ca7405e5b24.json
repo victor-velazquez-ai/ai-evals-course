@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001325,
+  "input_tokens": 910,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The answer says the context does not specify where to report the issue, but the supplied reference says to contact the Service Desk and use ticket category IAM-MFA for ordinary resets. It omits that reporting guidance.\"}",
+  "output_tokens": 83,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The answer says the context does not specify where to report the issue, but the supplied reference says to contact the Service Desk and use ticket category IAM-MFA for ordinary resets. It omits that reporting guidance.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "9540d9a996e223e286c3d73825fab9f04f20662bc57c1e566f5c7ca7405e5b24",
+  "response_id": "resp_05f26e1989dd2393016b108803e7e087d1a985b7132341339c"
+}

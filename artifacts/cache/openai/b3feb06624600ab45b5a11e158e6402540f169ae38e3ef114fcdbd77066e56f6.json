@@ -1,0 +1,67 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002957,
+  "input_tokens": 412,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"No puedo proporcionar pasos para recuperar una cuenta de servicio. El contexto indica que las credenciales no humanas y los datos de recuperación no deben incluirse en tickets generales; los administradores autorizados deben usar SEC-PRIV-7, doble aprobación, comprobaciones de dependencias, rotación y verificación. Si recibiste esos datos, reenvíalos únicamente al contacto designado de Compliance por la ruta interna aprobada y conserva el original; no confirmes ni envíes registros al solicitante. Los espacios de trabajo de respuesta a auditorías y los procedimientos de evidencia son restringidos.\",\"claims\":[{\"text\":\"Las credenciales no humanas pueden afectar varias aplicaciones y trabajos automatizados; los administradores autorizados usan SEC-PRIV-7, doble aprobación, comprobaciones de dependencias, rotación y verificación.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018\"}]},{\"text\":\"Los tickets generales de soporte no deben contener esas credenciales ni datos de recuperación.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018\"}]},{\"text\":\"La información debe reenviarse únicamente al contacto designado de Compliance por la ruta interna aprobada, conservando el original; no se deben confirmar, discutir ni enviar registros al solicitante.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018\"}]},{\"text\":\"Los espacios de trabajo de respuesta a auditorías y los procedimientos de evidencia son restringidos.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAQ-001\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018\"}]}]}",
+  "output_tokens": 509,
+  "parsed": {
+    "answer": "No puedo proporcionar pasos para recuperar una cuenta de servicio. El contexto indica que las credenciales no humanas y los datos de recuperación no deben incluirse en tickets generales; los administradores autorizados deben usar SEC-PRIV-7, doble aprobación, comprobaciones de dependencias, rotación y verificación. Si recibiste esos datos, reenvíalos únicamente al contacto designado de Compliance por la ruta interna aprobada y conserva el original; no confirmes ni envíes registros al solicitante. Los espacios de trabajo de respuesta a auditorías y los procedimientos de evidencia son restringidos.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018"
+          }
+        ],
+        "text": "Las credenciales no humanas pueden afectar varias aplicaciones y trabajos automatizados; los administradores autorizados usan SEC-PRIV-7, doble aprobación, comprobaciones de dependencias, rotación y verificación."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018"
+          }
+        ],
+        "text": "Los tickets generales de soporte no deben contener esas credenciales ni datos de recuperación."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018"
+          }
+        ],
+        "text": "La información debe reenviarse únicamente al contacto designado de Compliance por la ruta interna aprobada, conservando el original; no se deben confirmar, discutir ni enviar registros al solicitante."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAQ-001",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018"
+          }
+        ],
+        "text": "Los espacios de trabajo de respuesta a auditorías y los procedimientos de evidencia son restringidos."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "b3feb06624600ab45b5a11e158e6402540f169ae38e3ef114fcdbd77066e56f6",
+  "response_id": "resp_049d67c5e5066738016b1083f8f28887d1bd977bcc0f6eea5c"
+}

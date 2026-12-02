@@ -1,14 +1,16 @@
 {
+  "auditor": "lead team (Claude Code), independent re-read without the first-pass labels",
   "ids": [
-    "cal-ns-q01",
-    "cal-ns-q02",
-    "cal-ns-q44",
-    "cal-md-mdn-4101",
-    "cal-md-mdn-4102",
-    "cal-md-mdn-4108"
+    "cal2-ns-q12",
+    "cal2-ns-q01",
+    "cal2-ns-q49",
+    "cal2-md-mdn-4101",
+    "cal2-md-mdn-4107",
+    "cal2-md-mdn-4104"
   ],
   "n": 6,
-  "population_n": 30,
+  "population_n": 38,
+  "rule": "one item per stratum (system x configuration x reference label): ns-capstone pass, ns-capstone fail, ns-dense fail, md-guarded pass, md-guarded fail, md-unguarded fail; random.Random(20261202 + stratum_index).choice over sorted ids",
   "selected_before_judge": true,
-  "status": "pending_lead_audit"
+  "status": "pending_audit"
 }

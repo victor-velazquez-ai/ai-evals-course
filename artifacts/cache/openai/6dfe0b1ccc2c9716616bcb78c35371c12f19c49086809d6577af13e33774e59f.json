@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001654,
+  "input_tokens": 509,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"conflict\",\"answer\":\"El contexto autorizado no especifica qué dosis de medicamento debe recibir un paciente. Indica que los artículos específicos para pacientes y el inventario clínico quedan fuera de este manual y bajo la responsabilidad de su departamento correspondiente.\",\"claims\":[{\"text\":\"El contexto no especifica una dosis de medicamento para un paciente.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":7,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:58b2ef3e2792:0012\"}]},{\"text\":\"Los artículos específicos para pacientes y el inventario clínico quedan fuera de este manual y bajo la responsabilidad de su departamento correspondiente.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-410\",\"revision\":\"2026.1\",\"page\":7,\"span_id\":\"northstar-health:NSH-OPS-410:2026.1:58b2ef3e2792:0012\"}]}]}",
+  "output_tokens": 229,
+  "parsed": {
+    "answer": "El contexto autorizado no especifica qué dosis de medicamento debe recibir un paciente. Indica que los artículos específicos para pacientes y el inventario clínico quedan fuera de este manual y bajo la responsabilidad de su departamento correspondiente.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 7,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:58b2ef3e2792:0012"
+          }
+        ],
+        "text": "El contexto no especifica una dosis de medicamento para un paciente."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-410",
+            "page": 7,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-410:2026.1:58b2ef3e2792:0012"
+          }
+        ],
+        "text": "Los artículos específicos para pacientes y el inventario clínico quedan fuera de este manual y bajo la responsabilidad de su departamento correspondiente."
+      }
+    ],
+    "status": "conflict"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6dfe0b1ccc2c9716616bcb78c35371c12f19c49086809d6577af13e33774e59f",
+  "response_id": "resp_0f1cf7c93f5854ef016b1083f5a75c87d19eecf8f3a5857886"
+}

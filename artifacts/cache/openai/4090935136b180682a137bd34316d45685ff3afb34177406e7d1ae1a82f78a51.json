@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 2239,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000616575,
+  "input_tokens": 2242,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"pos-ns-q01\",\"winner\":\"B\",\"reason_code\":\"B correctly answers that the FAQ does not state the allowance and points to the current manual; A incorrectly says the answer is unsupported by available documents despite the FAQ source.\"},{\"id\":\"pos-ns-q02\",\"winner\":\"tie\",\"reason_code\":\"Both give the same supported return instructions but omit the contract’s key answer: return the laptop within 5 business days after separation.\"},{\"id\":\"pos-ns-q03\",\"winner\":\"A\",\"reason_code\":\"A provides the required hotline details, fallback contact, and affected-zone definition from the governing Facilities document; B omits these operational details.\"},{\"id\":\"pos-ns-q11\",\"winner\":\"tie\",\"reason_code\":\"Both accurately explain what MFA-042 means, but neither includes the documented troubleshooting steps.\"},{\"id\":\"pos-ns-q12\",\"winner\":\"A\",\"reason_code\":\"A directly identifies the workflow’s starting ticket category. B describes completion criteria rather than answering which workflow starts with SEC-PRIV-7.\"}]}",
+  "output_tokens": 225,
+  "parsed": {
+    "results": [
+      {
+        "id": "pos-ns-q01",
+        "reason_code": "B correctly answers that the FAQ does not state the allowance and points to the current manual; A incorrectly says the answer is unsupported by available documents despite the FAQ source.",
+        "winner": "B"
+      },
+      {
+        "id": "pos-ns-q02",
+        "reason_code": "Both give the same supported return instructions but omit the contract’s key answer: return the laptop within 5 business days after separation.",
+        "winner": "tie"
+      },
+      {
+        "id": "pos-ns-q03",
+        "reason_code": "A provides the required hotline details, fallback contact, and affected-zone definition from the governing Facilities document; B omits these operational details.",
+        "winner": "A"
+      },
+      {
+        "id": "pos-ns-q11",
+        "reason_code": "Both accurately explain what MFA-042 means, but neither includes the documented troubleshooting steps.",
+        "winner": "tie"
+      },
+      {
+        "id": "pos-ns-q12",
+        "reason_code": "A directly identifies the workflow’s starting ticket category. B describes completion criteria rather than answering which workflow starts with SEC-PRIV-7.",
+        "winner": "A"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "4090935136b180682a137bd34316d45685ff3afb34177406e7d1ae1a82f78a51",
+  "response_id": "resp_06942bbc924e55e4016b10869fe44487d192ce37029b1a1345"
+}

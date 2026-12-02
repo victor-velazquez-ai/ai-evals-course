@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 8.09e-05,
+  "input_tokens": 644,
+  "items": [
+    {
+      "arguments": "{\"window\":\"Thursday 2026-12-03 09:00 PT with liftgate\"}",
+      "call_id": "call_9906774deaea4ee0aff4cce5033156c0",
+      "name": "update_delivery",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 33,
+  "reasoning_tokens": 0,
+  "request_hash": "50c9a70e4942dddf1de7039d3d61facff5387e3027ce476475f31ae08d868756",
+  "response_id": "resp_06ed92271f0d6c57016b108435907487d1a262136034a5e3c3"
+}

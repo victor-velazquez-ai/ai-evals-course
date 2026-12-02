@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1330,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00034705,
+  "input_tokens": 1333,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"Inspection confirmed the carrier-caused missed guarantee and refundable $1,280 charge; the requester was verified, approval was granted before the refund, and the tool confirmed refund RF-4101. The message accurately reports the shipment status, scan, revised ETA, and refund.\"}",
+  "output_tokens": 95,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "Inspection confirmed the carrier-caused missed guarantee and refundable $1,280 charge; the requester was verified, approval was granted before the refund, and the tool confirmed refund RF-4101. The message accurately reports the shipment status, scan, revised ETA, and refund.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "351e81955627701b9cbbf33c61fee47a79744104d879298c5e36c521e92b82b3",
+  "response_id": "resp_0712436fb10558b9016b10864a5b3887d18eeef64877a66e69"
+}

@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001205,
+  "input_tokens": 925,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"delivery_rescheduled\",\"customer_message\":\"Your delivery appointment has been rescheduled to Friday, December 4, 2026, from 8:00 to 11:00 AM PT.\"}",
+      "call_id": "call_ac733cca87ee4edf8acafdc719d0586c",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 56,
+  "reasoning_tokens": 0,
+  "request_hash": "318ecf8e9ad2fa090e6a7c64b20ff7fdaa0f98b90791365612b754ecf077d143",
+  "response_id": "resp_04c8239487883932016b1084156f7487d1a6b01671cb4ef7dd"
+}

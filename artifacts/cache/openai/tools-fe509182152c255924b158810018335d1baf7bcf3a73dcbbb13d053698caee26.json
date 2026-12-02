@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001553,
+  "input_tokens": 953,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"documents_pending\",\"customer_message\":\"We’ve requested the receiving photos and a damage count for shipment SHP-84102. The shipment record confirms the six crushed cartons and two exposed valve assemblies were noted at delivery, and the pallet is quarantined. The carrier damage claim is eligible once the photos and damage count are on file; it has not been opened yet. Please keep the pallet and affected cartons/assemblies available for the scheduled carrier return pickup at 4 p.m. while the requested documents are pending.\"}",
+      "call_id": "call_f965befaa5b346b184c84da8c8d281f3",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 120,
+  "reasoning_tokens": 0,
+  "request_hash": "fe509182152c255924b158810018335d1baf7bcf3a73dcbbb13d053698caee26",
+  "response_id": "resp_0bf86390f8cfb5b6016b10840a368c87d18c9994a9a422f4a9"
+}

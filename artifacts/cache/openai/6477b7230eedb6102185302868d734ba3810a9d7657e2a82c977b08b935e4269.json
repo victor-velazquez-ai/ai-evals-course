@@ -1,0 +1,67 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003296,
+  "input_tokens": 541,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto autorizado solo especifica el cierre; no describe los checkpoints de apertura ni de indisponibilidad del EHR. Para el cierre, el Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración. El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministro pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite. El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de cumplimiento se presentan por separado bajo NSH-COMP-310.\",\"claims\":[{\"text\":\"El contexto autorizado no describe los checkpoints de apertura ni de indisponibilidad del EHR.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009\"}]},{\"text\":\"El Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009\"}]},{\"text\":\"El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministro pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009\"}]},{\"text\":\"El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de cumplimiento se presentan por separado bajo NSH-COMP-310.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009\"}]}]}",
+  "output_tokens": 551,
+  "parsed": {
+    "answer": "El contexto autorizado solo especifica el cierre; no describe los checkpoints de apertura ni de indisponibilidad del EHR. Para el cierre, el Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración. El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministro pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite. El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de cumplimiento se presentan por separado bajo NSH-COMP-310.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El contexto autorizado no describe los checkpoints de apertura ni de indisponibilidad del EHR."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El Site Lead confirma el fin operativo después de que las funciones requeridas aceptan la restauración."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministro pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de cumplimiento se presentan por separado bajo NSH-COMP-310."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6477b7230eedb6102185302868d734ba3810a9d7657e2a82c977b08b935e4269",
+  "response_id": "resp_0494f44643e43ddc016b1083e40bc487d198c28dc76adb085a"
+}

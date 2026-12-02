@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001279,
+  "input_tokens": 844,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"approval_pending\",\"customer_message\":\"We confirmed that invoice INV-94105 contains a duplicate $460 March fuel surcharge (reference FS-0311). The $460 credit has been routed to our billing duty manager for approval (request APR-4105). The invoice remains open while approval is pending; we’ll update you once the review is complete.\"}",
+      "call_id": "call_f702c4848d234a31916930ec3cbcd5f5",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 87,
+  "reasoning_tokens": 0,
+  "request_hash": "ea58ca0b3833cd04ac9902f6a76a1abf2cf90796d8bd53ba5c6d8a7ff30dc91b",
+  "response_id": "resp_06b0b67c0076eecf016b10841e367087d1b8a498ed4f48b59a"
+}

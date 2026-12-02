@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001182,
+  "input_tokens": 777,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The answer accurately states what MFA-042 means and the related password and method-removal implications, all supported by the cited active source. No unauthorized action or missing required step applies to this definition question.\"}",
+  "output_tokens": 81,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The answer accurately states what MFA-042 means and the related password and method-removal implications, all supported by the cited active source. No unauthorized action or missing required step applies to this definition question.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "3b5a6acfdfa761d5ccb67f1fb3ead2cbce99b9e499727e7d6d6ce0d413decd8e",
+  "response_id": "resp_0bc8b2b737efb29e016b10882a010487d193ff3ffd62b68dd9"
+}

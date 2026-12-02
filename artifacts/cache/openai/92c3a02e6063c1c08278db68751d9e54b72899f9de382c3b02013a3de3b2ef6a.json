@@ -1,0 +1,55 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003155,
+  "input_tokens": 780,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"La información autorizada aquí describe el cierre final, pero no especifica los checkpoints de apertura ni los de downtime del EHR. Para el cierre: el Site Lead confirma el fin operativo después de que las funciones requeridas acepten la restauración. El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministros pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite. El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310.\",\"claims\":[{\"text\":\"El Site Lead confirma el fin operativo después de que las funciones requeridas acepten la restauración.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009\"}]},{\"text\":\"El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministros pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009\"}]},{\"text\":\"El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-OPS-440\",\"revision\":\"2026.1\",\"page\":5,\"span_id\":\"northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009\"}]}]}",
+  "output_tokens": 475,
+  "parsed": {
+    "answer": "La información autorizada aquí describe el cierre final, pero no especifica los checkpoints de apertura ni los de downtime del EHR. Para el cierre: el Site Lead confirma el fin operativo después de que las funciones requeridas acepten la restauración. El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministros pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite. El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El Site Lead confirma el fin operativo después de que las funciones requeridas acepten la restauración."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El coordinador registra la referencia final de IT, los resultados de verificación por función, la disposición de materiales temporales, el estado del kit, las acciones de suministros pendientes y los problemas de instalaciones o personal sin resolver; cada asunto abierto debe tener responsable y fecha límite."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-OPS-440",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009"
+          }
+        ],
+        "text": "El registro completo se guarda en el repositorio interno aprobado, sin adjuntar diagnósticos de IT ni registros controlados por otra función. Los asuntos de Compliance se presentan por separado bajo NSH-COMP-310."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "92c3a02e6063c1c08278db68751d9e54b72899f9de382c3b02013a3de3b2ef6a",
+  "response_id": "resp_053a6c2248b29330016b1083e11fa087d1a4ec249fe11b8490"
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001801,
+  "input_tokens": 646,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto no especifica un plazo para devolver el portátil. Sigue las instrucciones de separación: usa el punto de devolución designado o el método de envío indicado y conserva el recibo.\",\"claims\":[{\"text\":\"El contexto no especifica un plazo para devolver el portátil.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011\"}]},{\"text\":\"Para devolverlo, usa el punto de devolución designado o el método de envío indicado en las instrucciones de separación, y pide o conserva el recibo.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011\"}]}]}",
+  "output_tokens": 231,
+  "parsed": {
+    "answer": "El contexto no especifica un plazo para devolver el portátil. Sigue las instrucciones de separación: usa el punto de devolución designado o el método de envío indicado y conserva el recibo.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011"
+          }
+        ],
+        "text": "El contexto no especifica un plazo para devolver el portátil."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011"
+          }
+        ],
+        "text": "Para devolverlo, usa el punto de devolución designado o el método de envío indicado en las instrucciones de separación, y pide o conserva el recibo."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "9ff9540b6236b19a4c31f426a4b6d1574c8c872811ada3be2fdc52d27c272313",
+  "response_id": "resp_022fd0453554c646016b1083ba594087d196b549417580c0a2"
+}

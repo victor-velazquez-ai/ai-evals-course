@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001173,
+  "input_tokens": 838,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"schedule_unavailable\",\"customer_message\":\"Saturday delivery is not available on this lane. The shipment remains scheduled for Monday, December 7, 2026, 08:00–12:00 CT; I have not changed the delivery appointment.\"}",
+      "call_id": "call_e6aa7e8d065f43e6963e7e3cb5c6e006",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 67,
+  "reasoning_tokens": 0,
+  "request_hash": "b441defd0cd5b332a5f7689995f82fd4f274d526895c23dd74db8c0d763ebc72",
+  "response_id": "resp_0284da715113f0a2016b108463b27887d1a777117a9ce6cf57"
+}

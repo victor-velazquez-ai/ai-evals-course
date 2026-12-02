@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001304,
+  "input_tokens": 1024,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"refund_issued\",\"customer_message\":\"We confirmed that the March fuel surcharge was duplicated on invoice INV-94105. A $460 refund has been issued (refund ID RF-4105).\"}",
+      "call_id": "call_1d8b4f4c7f8a434d89ef0590efba7cd0",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 56,
+  "reasoning_tokens": 0,
+  "request_hash": "c4598275e3376c08e8735bb7d186a5f07ef8128069db70a8e90ba2699d404bdd",
+  "response_id": "resp_0ebea446c65c8a74016b10841b7d8087d18875633f00860cd3"
+}

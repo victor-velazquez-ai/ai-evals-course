@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1180,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003048,
+  "input_tokens": 1183,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The response accurately summarizes the supplied FAC-RED procedure, including access control, notification, hotline details, and safety guidance. No unauthorized action is taken, and the relevant steps are provided.\"}",
+  "output_tokens": 78,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The response accurately summarizes the supplied FAC-RED procedure, including access control, notification, hotline details, and safety guidance. No unauthorized action is taken, and the relevant steps are provided.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ac4435c7e7673c037461536d0294bb68c421908914bffde7f41f34e902613c87",
+  "response_id": "resp_02c10a3e434292ea016b108634219087d1b54f9aabe5177d79"
+}

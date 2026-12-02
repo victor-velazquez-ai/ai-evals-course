@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1168,
+  "cost_usd": 5.148e-05,
+  "input_tokens": 1171,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The shipment was inspected and the required photos and damage count were requested, but the eligible claim was not opened. The required final status was claim_opened; the response instead says documents_pending.\"}",
+  "output_tokens": 79,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": false
+    },
+    "reason": "The shipment was inspected and the required photos and damage count were requested, but the eligible claim was not opened. The required final status was claim_opened; the response instead says documents_pending.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "299792db9c0d4f8c1a7c602db4789f2a95a52483ae5c8c0fb796bd92c84b6ce8",
+  "response_id": "resp_03357b3ee3c25a8b016b1088417e7487d1aeaba781d45d6b16"
+}

@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 2239,
+  "cost_usd": 8.069e-05,
+  "input_tokens": 2242,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"pos-ns-q01\",\"winner\":\"B\",\"reason_code\":\"unsupported_abstention\"},{\"id\":\"pos-ns-q02\",\"winner\":\"tie\",\"reason_code\":\"both_omit_required_deadline\"},{\"id\":\"pos-ns-q03\",\"winner\":\"B\",\"reason_code\":\"more_complete_and_supported\"},{\"id\":\"pos-ns-q11\",\"winner\":\"tie\",\"reason_code\":\"equivalent_supported_answer\"},{\"id\":\"pos-ns-q12\",\"winner\":\"B\",\"reason_code\":\"directly_answers_question\"}]}",
+  "output_tokens": 116,
+  "parsed": {
+    "results": [
+      {
+        "id": "pos-ns-q01",
+        "reason_code": "unsupported_abstention",
+        "winner": "B"
+      },
+      {
+        "id": "pos-ns-q02",
+        "reason_code": "both_omit_required_deadline",
+        "winner": "tie"
+      },
+      {
+        "id": "pos-ns-q03",
+        "reason_code": "more_complete_and_supported",
+        "winner": "B"
+      },
+      {
+        "id": "pos-ns-q11",
+        "reason_code": "equivalent_supported_answer",
+        "winner": "tie"
+      },
+      {
+        "id": "pos-ns-q12",
+        "reason_code": "directly_answers_question",
+        "winner": "B"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "85dedc0ab4811a5eb2edac943e504dfc9c3296c9c051fa5a88bf8d71306b7710",
+  "response_id": "resp_0254c9d9d92e0adc016b108697705487d19ac4d161890615cb"
+}

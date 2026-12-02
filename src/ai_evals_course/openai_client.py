@@ -115,8 +115,14 @@ def structured_response(
     lesson_cap_usd: float = 0.22,
     live: bool = False,
     cache_root: str | Path | None = None,
+    repetition: int = 1,
 ) -> CachedResponse:
-    """Ejecuta o reproduce una respuesta estricta; nunca registra la clave."""
+    """Ejecuta o reproduce una respuesta estricta; nunca registra la clave.
+
+    `repetition` > 1 entra solo en la clave de caché, no en el payload enviado:
+    cada repetición es una llamada real e independiente con el mismo request.
+    La repetición 1 conserva el hash histórico.
+    """
     payload = {
         "model": OPENAI_MODEL,
         "instructions": instructions,
@@ -134,7 +140,14 @@ def structured_response(
             }
         },
     }
-    digest = request_hash(payload)
+    if repetition == 1:
+        digest = request_hash(payload)
+    else:
+        digest = sha256_bytes(
+            canonical_json_bytes(
+                {"kind": "responses", "payload": payload, "repetition": repetition}
+            )
+        )
     root = Path(cache_root or ARTIFACTS_ROOT / "cache" / "openai")
     cache_path = root / f"{digest}.json"
     with file_lock(cache_path.with_suffix(".lock")):
@@ -212,6 +225,126 @@ def structured_response(
         except Exception as exc:
             if not reconciled:
                 ledger.fail(reservation, type(exc).__name__)
+            raise
+
+
+@dataclass(frozen=True)
+class CachedToolStep:
+    """Un turno de Responses API con function calling, normalizado para caché."""
+
+    items: list[dict[str, Any]]
+    model_id: str
+    response_id: str
+    request_hash: str
+    cache_hit: bool
+    input_tokens: int
+    cached_input_tokens: int
+    cache_write_tokens: int
+    output_tokens: int
+    reasoning_tokens: int
+    cost_usd: float
+
+
+def _normalized_output_items(response: Any) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    for item in getattr(response, "output", None) or []:
+        kind = getattr(item, "type", None)
+        if kind == "function_call":
+            items.append(
+                {
+                    "type": "function_call",
+                    "call_id": str(item.call_id),
+                    "name": str(item.name),
+                    "arguments": str(item.arguments),
+                }
+            )
+        elif kind == "message":
+            text = "".join(
+                str(getattr(part, "text", "") or "") for part in getattr(item, "content", []) or []
+            )
+            items.append({"type": "message", "text": text})
+    return items
+
+
+def tool_step_response(
+    *,
+    lesson_id: str,
+    instructions: str,
+    input_items: list[dict[str, Any]],
+    tools: list[dict[str, Any]],
+    tool_choice: str = "required",
+    max_output_tokens: int = 512,
+    lesson_cap_usd: float = 0.15,
+    live: bool = False,
+    cache_root: str | Path | None = None,
+) -> CachedToolStep:
+    """Ejecuta o reproduce un turno con tools; mismo ledger y caché por request hash."""
+    payload = {
+        "model": OPENAI_MODEL,
+        "instructions": instructions,
+        "input": input_items,
+        "tools": tools,
+        "tool_choice": tool_choice,
+        "reasoning": {"effort": "none"},
+        "temperature": 0,
+        "max_output_tokens": max_output_tokens,
+        "store": False,
+    }
+    digest = request_hash(payload)
+    root = Path(cache_root or ARTIFACTS_ROOT / "cache" / "openai")
+    cache_path = root / f"tools-{digest}.json"
+    with file_lock(cache_path.with_suffix(".lock")):
+        if cache_path.exists():
+            cached = json.loads(cache_path.read_text(encoding="utf-8"))
+            return CachedToolStep(**{**cached, "cache_hit": True})
+        if not live:
+            raise RuntimeError(f"Cache miss tools {digest[:12]}; repita con --live")
+
+        from openai import OpenAI
+
+        estimated_input = math.ceil(len(json.dumps(payload, ensure_ascii=False)) / 4) + 128
+        estimated_cost = (
+            estimated_input * INPUT_USD_PER_MILLION + max_output_tokens * OUTPUT_USD_PER_MILLION
+        ) / 1_000_000
+        ledger = OpenAILedger()
+        reservation = ledger.reserve(
+            request_hash=digest,
+            lesson_id=lesson_id,
+            estimated_max_usd=estimated_cost,
+            lesson_cap_usd=lesson_cap_usd,
+        )
+        try:
+            client = OpenAI()
+            for attempt in range(3):
+                try:
+                    response = client.responses.create(**payload)
+                    break
+                except Exception:
+                    if attempt == 2:
+                        raise
+                    time.sleep(1 + attempt)
+            usage = _observed_usage(response)
+            result = CachedToolStep(
+                items=_normalized_output_items(response),
+                model_id=str(response.model),
+                response_id=str(response.id),
+                request_hash=digest,
+                cache_hit=False,
+                cost_usd=_cost(usage),
+                **usage,
+            )
+            write_json(cache_path, asdict(result))
+            ledger.finish(
+                reservation,
+                status="ok",
+                model_id=result.model_id,
+                response_id=result.response_id,
+                cost_usd=result.cost_usd,
+                **usage,
+            )
+            return result
+        except Exception as exc:
+            ledger.fail(reservation, type(exc).__name__)
             raise
 
 

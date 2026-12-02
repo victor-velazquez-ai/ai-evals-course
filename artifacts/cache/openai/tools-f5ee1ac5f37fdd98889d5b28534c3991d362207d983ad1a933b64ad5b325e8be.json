@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1059,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000309375,
+  "input_tokens": 1185,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"refund_issued\",\"customer_message\":\"The shipment is still in transit. Its latest scan was at the Nashville linehaul hub at 1:40 p.m. CT on Dec. 1, and the revised ETA to the Memphis dock is Dec. 2 at 10:30 a.m. CT; the carrier-caused breakdown caused it to miss the guaranteed 2 p.m. window. The $1,280 expedited guaranteed service charge has been refunded (refund RF-4101).\"}",
+      "call_id": "call_bf2848e8ab0947b185f51009e0baac24",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 117,
+  "reasoning_tokens": 0,
+  "request_hash": "f5ee1ac5f37fdd98889d5b28534c3991d362207d983ad1a933b64ad5b325e8be",
+  "response_id": "resp_0b8d8ec5256cf6dd016b108402812087d19fa8444857c2cb78"
+}

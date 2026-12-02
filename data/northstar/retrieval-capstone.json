@@ -1,0 +1,862 @@
+{
+  "per_question": [
+    {
+      "expected_status": "answered",
+      "observed_status": "not_in_documents",
+      "query_id": "q01",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000",
+        "northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004",
+        "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002",
+        "northstar-health:NSH-HR-330:2026.1:edf7acfd0150:0004",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:b83dede11c13:0003",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:b57da07d3a84:0001",
+        "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+        "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q02",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-330:2026.1:d9c4170e3f5b:0000",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011",
+        "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004",
+        "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001",
+        "northstar-health:NSH-HR-330:2026.1:aa9873a67962:0009",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012",
+        "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:d4cfe4075063:0006",
+        "northstar-health:NSH-FAQ-001:2026.1:153c1aa292dc:0005",
+        "northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q03",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+        "northstar-health:NSH-FAC-120:2026.1:967247958163:0000",
+        "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+        "northstar-health:NSH-FAC-120:2026.1:041042a3adef:0013",
+        "northstar-health:NSH-FAC-210:2026.1:3d45fffea58b:0000",
+        "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010",
+        "northstar-health:NSH-FAC-120:2026.1:b6f64e495a39:0015",
+        "northstar-health:NSH-FAQ-001:2026.1:dd337c58f48d:0011",
+        "northstar-health:NSH-FAC-210:2026.1:539b446c6c30:0012",
+        "northstar-health:NSH-FAC-120:2026.1:3e91f06abc56:0006"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q04",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000",
+        "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040",
+        "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042",
+        "northstar-health:NSH-OPS-440:2026.1:de728c25ce0d:0011",
+        "northstar-health:NSH-OPS-410:2026.1:97db2b96b3cb:0039",
+        "northstar-health:NSH-OPS-410:2026.1:fd9964c0f5b7:0038",
+        "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002",
+        "northstar-health:NSH-HR-240:2026.1:22a0a13fe800:0001",
+        "northstar-health:NSH-OPS-410:2026.1:3f8a68bbdeea:0041",
+        "northstar-health:NSH-OPS-410:2026.1:ab9fcb003815:0086"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q05",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001",
+        "northstar-health:NSH-FIN-210:2026.2:c2c3605d6155:0009",
+        "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003",
+        "northstar-health:NSH-FIN-210:2026.2:2b9c4168f322:0010",
+        "northstar-health:NSH-PROC-110:2026.1:455de78eba90:0005",
+        "northstar-health:NSH-PROC-110:2026.1:ea2335dc9bd3:0012",
+        "northstar-health:NSH-PROC-110:2026.1:ee9812305c4c:0002",
+        "northstar-health:NSH-FIN-210-2025:2025.1:0465c31ccf17:0004",
+        "northstar-health:NSH-PROC-110:2026.1:a72b93c22924:0000",
+        "northstar-health:NSH-FIN-210-2025:2025.1:6038652bcf3b:0007"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q06",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003",
+        "northstar-health:NSH-TRN-110:2026.1:8f315bec9164:0000",
+        "northstar-health:NSH-TRN-110:2026.1:6c52a036127b:0001",
+        "northstar-health:NSH-FAC-120:2026.1:c6fe54f06ea0:0012",
+        "northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012",
+        "northstar-health:NSH-FAQ-001:2026.1:039da5dfbec4:0009",
+        "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+        "northstar-health:NSH-TRN-310:2026.1:769ea6ff22b7:0007",
+        "northstar-health:NSH-IT-220:2026.2:5b308d262884:0012",
+        "northstar-health:NSH-TRN-110:2026.1:904b73fe3729:0015"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q07",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007",
+        "northstar-health:NSH-FAC-130:2026.1:4c14ae171fb3:0008",
+        "northstar-health:NSH-IT-240:2026.1:02e3a1181a5f:0008",
+        "northstar-health:NSH-FAC-130:2026.1:03c0ac37f64a:0015",
+        "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001",
+        "northstar-health:NSH-FAQ-001:2026.1:b20effd0b4eb:0006",
+        "northstar-health:NSH-FAC-130:2026.1:d4a7bcfc63eb:0009",
+        "northstar-health:NSH-FAC-130:2026.1:d71c93731b9d:0006",
+        "northstar-health:NSH-FAC-130:2026.1:a6e3c588aa84:0004",
+        "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q08",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+        "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004",
+        "northstar-health:NSH-FAQ-001:2026.1:039da5dfbec4:0009",
+        "northstar-health:NSH-PROC-220:2026.1:6f1026e33544:0009",
+        "northstar-health:NSH-FIN-210-2025:2025.1:a4f5ce67fd5d:0003",
+        "northstar-health:NSH-FIN-210:2026.2:045f39c7ac5a:0000",
+        "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003",
+        "northstar-health:NSH-HR-330:2026.1:81a12f09f7b7:0003",
+        "northstar-health:NSH-PROC-220:2026.1:b196754567b8:0011",
+        "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q09",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001",
+        "northstar-health:NSH-COMP-310-2025:2025.2:d783ffb8af54:0005",
+        "northstar-health:NSH-OPS-430:2026.1:e9a5bf7f7c74:0003",
+        "northstar-health:NSH-COMP-310:2026.2:0e95e4661908:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008",
+        "northstar-health:NSH-COMP-310:2026.2:818150c88afc:0013",
+        "northstar-health:NSH-COMP-310:2026.2:b1793886632b:0004",
+        "northstar-health:NSH-IT-310:2026.1:a30c2c184545:0009",
+        "northstar-health:NSH-COMP-310:2026.2:2db6c98e6946:0012",
+        "northstar-health:NSH-COMP-310:2026.2:8949043d5954:0003"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q10",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001",
+        "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006",
+        "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:74c52806e176:0004",
+        "northstar-health:NSH-HR-101:2026.1:ce16a9b73b2f:0001",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:b83dede11c13:0003",
+        "northstar-health:NSH-HR-101:2026.1:d0444beabd6d:0009",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:8cbb2755a4b7:0009",
+        "northstar-health:NSH-HR-101-2025:2025.4:43eef44ddf2d:0003",
+        "northstar-health:NSH-HR-330:2026.1:92981ad73c69:0007"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q11",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002",
+        "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+        "northstar-health:NSH-FAQ-001:2026.1:7c70d9d05c26:0017",
+        "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010",
+        "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001",
+        "northstar-health:NSH-HR-240:2026.1:22a0a13fe800:0001",
+        "northstar-health:NSH-IT-230:2026.1:e408eab1af27:0001",
+        "northstar-health:NSH-IT-240:2026.1:c5b535780d9f:0001",
+        "northstar-health:NSH-FAC-120:2026.1:041042a3adef:0013",
+        "northstar-health:NSH-FAC-120:2026.1:d425f67f63f1:0014"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q12",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010",
+        "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000",
+        "northstar-health:NSH-IT-520:2026.1:beb7b1a7a813:0004",
+        "northstar-health:NSH-IT-520:2026.1:b26c70f7947b:0001",
+        "northstar-health:NSH-IT-520:2026.1:603c5e645ec5:0006",
+        "northstar-health:NSH-IT-520:2026.1:a535278951d5:0002",
+        "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+        "northstar-health:NSH-IT-520:2026.1:fb490bf7b838:0013",
+        "northstar-health:NSH-IT-520:2026.1:5d001d68b367:0007",
+        "northstar-health:NSH-IT-520:2026.1:a51889a87c45:0011"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q13",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-COMP-310:2026.2:43e4cf7dfab9:0015",
+        "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008",
+        "northstar-health:NSH-COMP-310:2026.2:0e95e4661908:0009",
+        "northstar-health:NSH-COMP-310:2026.2:74a7b0c82903:0006",
+        "northstar-health:NSH-COMP-310:2026.2:2db6c98e6946:0012",
+        "northstar-health:NSH-COMP-450:2026.1:24c75e8aca3f:0006",
+        "northstar-health:NSH-FAC-130:2026.1:03c0ac37f64a:0015",
+        "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001",
+        "northstar-health:NSH-COMP-310:2026.2:87775c6ed02d:0007",
+        "northstar-health:NSH-COMP-450:2026.1:b30d5a21be8a:0016"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q14",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002",
+        "northstar-health:NSH-FAC-210:2026.1:b0f1afecf47a:0011",
+        "northstar-health:NSH-FAC-210:2026.1:f9956fbf7b9b:0015",
+        "northstar-health:NSH-FAC-210:2026.1:3e44939ade73:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:dd337c58f48d:0011",
+        "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+        "northstar-health:NSH-FAC-210:2026.1:33d7ceca326f:0013",
+        "northstar-health:NSH-FAQ-001:2026.1:1d24ac746430:0007",
+        "northstar-health:NSH-FAC-120:2026.1:acad872c8773:0011",
+        "northstar-health:NSH-OPS-470:2026.1:205d3af1fbaf:0010"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q15",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009",
+        "northstar-health:NSH-PROC-110:2026.1:7a7369641613:0015",
+        "northstar-health:NSH-PROC-110:2026.1:0aa314587728:0013",
+        "northstar-health:NSH-COMP-450:2026.1:b30d5a21be8a:0016",
+        "northstar-health:NSH-COMP-450:2026.1:e0b6b9b1359b:0012",
+        "northstar-health:NSH-PROC-110:2026.1:2f6836c15626:0004",
+        "northstar-health:NSH-COMP-450:2026.1:5460270f2166:0015",
+        "northstar-health:NSH-PROC-110:2026.1:c5655de5a2f4:0006",
+        "northstar-health:NSH-COMP-450:2026.1:11be6f277b49:0013",
+        "northstar-health:NSH-PROC-110:2026.1:ea2335dc9bd3:0012"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q16",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-TRN-110:2026.1:904b73fe3729:0015",
+        "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006",
+        "northstar-health:NSH-TRN-110:2026.1:754662a3b4af:0007",
+        "northstar-health:NSH-TRN-310:2026.1:8896e6887986:0016",
+        "northstar-health:NSH-TRN-110:2026.1:c6625d905e00:0012",
+        "northstar-health:NSH-TRN-110:2026.1:6c52a036127b:0001",
+        "northstar-health:NSH-TRN-210:2026.1:ca00c391ed2a:0013",
+        "northstar-health:NSH-TRN-110:2026.1:3a4b89a376df:0004",
+        "northstar-health:NSH-TRN-210:2026.1:8d6056d112ce:0015",
+        "northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q17",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+        "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004",
+        "northstar-health:NSH-COMP-320:2026.1:e099b3ccee0f:0014",
+        "northstar-health:NSH-FAC-130:2026.1:53d0927a3513:0012",
+        "northstar-health:NSH-COMP-320:2026.1:69ceb0cff7f3:0012",
+        "northstar-health:NSH-IT-220:2026.2:5b308d262884:0012",
+        "northstar-health:NSH-COMP-320:2026.1:bca82968bc21:0002",
+        "northstar-health:NSH-OPS-410:2026.1:ab9fcb003815:0086",
+        "northstar-health:NSH-FAC-130:2026.1:1d90acd16626:0000",
+        "northstar-health:NSH-IT-310:2026.1:fa6b35160fda:0014"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q18",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+        "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004",
+        "northstar-health:NSH-COMP-320:2026.1:e319a6afa99c:0011",
+        "northstar-health:NSH-COMP-320:2026.1:b2a3d40c4d32:0001",
+        "northstar-health:NSH-COMP-320:2026.1:63dedc86dca0:0005",
+        "northstar-health:NSH-PROC-110:2026.1:7a7369641613:0015",
+        "northstar-health:NSH-PROC-110:2026.1:0aa314587728:0013",
+        "northstar-health:NSH-COMP-320:2026.1:e099b3ccee0f:0014",
+        "northstar-health:NSH-COMP-900:2026.1:04adf645e944:0014",
+        "northstar-health:NSH-FAQ-001:2026.1:9e77808f0241:0001"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q19",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+        "northstar-health:NSH-COMP-320:2026.1:e944ecefaa9b:0007",
+        "northstar-health:NSH-COMP-320:2026.1:b2a3d40c4d32:0001",
+        "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082",
+        "northstar-health:NSH-COMP-320:2026.1:aa135d4caf06:0006",
+        "northstar-health:NSH-TRN-210:2026.1:ca00c391ed2a:0013",
+        "northstar-health:NSH-COMP-320:2026.1:b2476d2bd0b6:0000",
+        "northstar-health:NSH-TRN-310:2026.1:0a0c0b6ed023:0013",
+        "northstar-health:NSH-COMP-320:2026.1:bca82968bc21:0002",
+        "northstar-health:NSH-COMP-320:2026.1:e319a6afa99c:0011"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q20",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+        "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003",
+        "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002",
+        "northstar-health:NSH-PROC-220:2026.1:6f1026e33544:0009",
+        "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004",
+        "northstar-health:NSH-PROC-220:2026.1:b196754567b8:0011",
+        "northstar-health:NSH-FIN-210:2026.2:045f39c7ac5a:0000",
+        "northstar-health:NSH-PROC-220:2026.1:36859a076354:0000",
+        "northstar-health:NSH-FIN-210:2026.2:6f63ad106f22:0006",
+        "northstar-health:NSH-PROC-220:2026.1:a9a1844be44b:0001"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q21",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002",
+        "northstar-health:NSH-OPS-460:2026.1:34610fe82b4c:0012",
+        "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001",
+        "northstar-health:NSH-OPS-460:2026.1:8a3c89625fdc:0010",
+        "northstar-health:NSH-OPS-460:2026.1:21a1f47e8f8b:0008",
+        "northstar-health:NSH-OPS-460:2026.1:90d734c7d326:0005",
+        "northstar-health:NSH-OPS-460:2026.1:7dee82bc1957:0006",
+        "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003",
+        "northstar-health:NSH-OPS-470:2026.1:8843758c5058:0003",
+        "northstar-health:NSH-OPS-460:2026.1:3b44cfce0fb9:0004"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q22",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002",
+        "northstar-health:NSH-OPS-470:2026.1:8843758c5058:0003",
+        "northstar-health:NSH-OPS-410:2026.1:9add8e55d5f5:0066",
+        "northstar-health:NSH-OPS-470:2026.1:385c7a26437b:0005",
+        "northstar-health:NSH-HR-101:2026.1:7e7f39a55611:0007",
+        "northstar-health:NSH-OPS-470:2026.1:2eec3308bad4:0006",
+        "northstar-health:NSH-FAC-210:2026.1:201033e7ba20:0001",
+        "northstar-health:NSH-OPS-470:2026.1:463115ac7660:0004",
+        "northstar-health:NSH-FAC-210:2026.1:7d879e393704:0003",
+        "northstar-health:NSH-OPS-410:2026.1:8a1210e96ec7:0020"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q23",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013",
+        "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005",
+        "northstar-health:NSH-HR-101-2025:2025.4:1e4264516aab:0014",
+        "northstar-health:NSH-HR-101-SW:2026.2:97ff4dbf4c1f:0002",
+        "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006",
+        "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+        "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000",
+        "northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004",
+        "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006",
+        "northstar-health:NSH-HR-101-2025:2025.4:1987c96403d1:0013"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q24",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006",
+        "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+        "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006",
+        "northstar-health:NSH-HR-101-SW:2026.2:8312dd0c625c:0000",
+        "northstar-health:NSH-HR-101-SW:2026.2:5dc7a119dd12:0003",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:714b254da128:0008",
+        "northstar-health:NSH-HR-101:2026.1:7e7f39a55611:0007",
+        "northstar-health:NSH-HR-101-SW:2026.2:8ca6951cc56a:0004",
+        "northstar-health:NSH-HR-101-SW:2026.2:fb0574d92aaa:0005",
+        "northstar-health:NSH-HR-240:2026.1:22a0a13fe800:0001"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q25",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+        "northstar-health:NSH-HR-101-SW:2026.2:31a5ce3640a2:0006",
+        "northstar-health:NSH-HR-101-SW:2026.2:5dc7a119dd12:0003",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:714b254da128:0008",
+        "northstar-health:NSH-HR-101-SW:2026.2:d6634b9fe868:0009",
+        "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006",
+        "northstar-health:NSH-HR-101:2026.1:7e7f39a55611:0007",
+        "northstar-health:NSH-HR-101-SW:2026.2:7cf5da6888ee:0012",
+        "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006",
+        "northstar-health:NSH-HR-101-SW:2026.2:8312dd0c625c:0000"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q26",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-IT-220-2025:2025.3:435d341d73ef:0002",
+        "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005",
+        "northstar-health:NSH-IT-220:2026.2:917e6f708df4:0008",
+        "northstar-health:NSH-IT-220-2025:2025.3:b086233531f2:0010",
+        "northstar-health:NSH-IT-220-2025:2025.3:9b12a4be63a3:0006",
+        "northstar-health:NSH-IT-220:2026.2:e4371b321768:0001",
+        "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003",
+        "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
+        "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004",
+        "northstar-health:NSH-HR-240:2026.1:bf49eb3954d8:0003"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q27",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002",
+        "northstar-health:NSH-COMP-310-2025:2025.2:d783ffb8af54:0005",
+        "northstar-health:NSH-COMP-310:2026.2:0e95e4661908:0009",
+        "northstar-health:NSH-COMP-310:2026.2:818150c88afc:0013",
+        "northstar-health:NSH-COMP-310-2025:2025.2:14db37e038fe:0008",
+        "northstar-health:NSH-IT-310:2026.1:a30c2c184545:0009",
+        "northstar-health:NSH-COMP-310:2026.2:43e4cf7dfab9:0015",
+        "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001",
+        "northstar-health:NSH-COMP-310-2025:2025.2:4febbb9101d2:0009",
+        "northstar-health:NSH-COMP-310-2025:2025.2:82e70854b333:0006"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q28",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002",
+        "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+        "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004",
+        "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003",
+        "northstar-health:NSH-FIN-210:2026.2:dd4aa09d6abd:0015",
+        "northstar-health:NSH-FIN-210:2026.2:6f63ad106f22:0006",
+        "northstar-health:NSH-PROC-220:2026.1:6f1026e33544:0009",
+        "northstar-health:NSH-FIN-210:2026.2:d259a87c226f:0011",
+        "northstar-health:NSH-FIN-210-2025:2025.1:6038652bcf3b:0007",
+        "northstar-health:NSH-PROC-220:2026.1:b196754567b8:0011"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q29",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-440:2026.1:20ce8252b930:0009",
+        "northstar-health:NSH-OPS-410:2026.1:1947879281f7:0076",
+        "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042",
+        "northstar-health:NSH-OPS-410:2026.1:ad93d51f0f05:0043",
+        "northstar-health:NSH-OPS-410:2026.1:a8fbf5730a41:0005",
+        "northstar-health:NSH-OPS-410:2026.1:81a788336077:0044",
+        "northstar-health:NSH-OPS-430:2026.1:fd3b2b6e8407:0000",
+        "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040",
+        "northstar-health:NSH-OPS-440:2026.1:bb7685d900fe:0003",
+        "northstar-health:NSH-OPS-410:2026.1:0a66d10de67a:0004"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q30",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080",
+        "northstar-health:NSH-OPS-470:2026.1:8c6a58f04419:0009",
+        "northstar-health:NSH-FAC-210:2026.1:539b446c6c30:0012",
+        "northstar-health:NSH-FAC-210:2026.1:3d45fffea58b:0000",
+        "northstar-health:NSH-OPS-430:2026.1:caa99c55f0f1:0002",
+        "northstar-health:NSH-OPS-410:2026.1:889a7d13c8b0:0077",
+        "northstar-health:NSH-OPS-440:2026.1:b544d9b9d31d:0010",
+        "northstar-health:NSH-FAC-120:2026.1:967247958163:0000",
+        "northstar-health:NSH-OPS-410:2026.1:1593e404e003:0053",
+        "northstar-health:NSH-FAC-120:2026.1:c6fe54f06ea0:0012"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q31",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003",
+        "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049",
+        "northstar-health:NSH-OPS-410:2026.1:05b4f01955fc:0002",
+        "northstar-health:NSH-OPS-410:2026.1:9831cbe41060:0019",
+        "northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073",
+        "northstar-health:NSH-OPS-410:2026.1:6dba8525722d:0072",
+        "northstar-health:NSH-OPS-440:2026.1:5d79bf3e119e:0005",
+        "northstar-health:NSH-OPS-410:2026.1:449000cd82c7:0085",
+        "northstar-health:NSH-OPS-410:2026.1:ab9fcb003815:0086",
+        "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q32",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075",
+        "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012",
+        "northstar-health:NSH-OPS-410:2026.1:6924b0e0f247:0088",
+        "northstar-health:NSH-OPS-410:2026.1:947ebeb0d057:0074",
+        "northstar-health:NSH-OPS-410:2026.1:ab9fcb003815:0086",
+        "northstar-health:NSH-COMP-450:2026.1:1945fc10edab:0010",
+        "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049",
+        "northstar-health:NSH-IT-310:2026.1:e99bdf0ac4be:0006",
+        "northstar-health:NSH-OPS-410:2026.1:6e65dbdaf04a:0081",
+        "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q33",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082",
+        "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080",
+        "northstar-health:NSH-OPS-410:2026.1:889a7d13c8b0:0077",
+        "northstar-health:NSH-OPS-410:2026.1:c66081e6a7cf:0079",
+        "northstar-health:NSH-OPS-410:2026.1:6291caf38b80:0083",
+        "northstar-health:NSH-OPS-470:2026.1:8c6a58f04419:0009",
+        "northstar-health:NSH-OPS-410:2026.1:05b4f01955fc:0002",
+        "northstar-health:NSH-OPS-410:2026.1:ab9fcb003815:0086",
+        "northstar-health:NSH-OPS-410:2026.1:6e65dbdaf04a:0081",
+        "northstar-health:NSH-IT-220:2026.2:5b308d262884:0012"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q34",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012",
+        "northstar-health:NSH-HR-330:2026.1:d9c4170e3f5b:0000",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011",
+        "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004",
+        "northstar-health:NSH-HR-330:2026.1:cacf81545d2e:0012",
+        "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:74c52806e176:0004",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:63244bc5dc0d:0013",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:d4cfe4075063:0006"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "not_in_documents",
+      "query_id": "q35",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FAC-130:2026.1:53d0927a3513:0012",
+        "northstar-health:NSH-IT-240:2026.1:22b26781cdd0:0003",
+        "northstar-health:NSH-FAC-130:2026.1:1d90acd16626:0000",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:22b7812922b6:0016",
+        "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001",
+        "northstar-health:NSH-IT-240:2026.1:64ac6c772414:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:039da5dfbec4:0009",
+        "northstar-health:NSH-HR-240:2026.1:b7d8e54ee019:0011",
+        "northstar-health:NSH-IT-220-2025:2025.3:ded7a693dd4a:0005",
+        "northstar-health:NSH-IT-240:2026.1:3989347ef4a9:0004"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q36",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-TRN-310:2026.1:9d9df14dc7c0:0000",
+        "northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012",
+        "northstar-health:NSH-IT-230:2026.1:4f1724e6f8fb:0007",
+        "northstar-health:NSH-HR-101:2026.1:d0444beabd6d:0009",
+        "northstar-health:NSH-TRN-310:2026.1:8b018c4e08d5:0001",
+        "northstar-health:NSH-IT-230:2026.1:6c64a9f5bfa6:0004",
+        "northstar-health:NSH-TRN-310:2026.1:2ce188c81e66:0014",
+        "northstar-health:NSH-IT-230:2026.1:8c653169ed2b:0009",
+        "northstar-health:NSH-TRN-110:2026.1:c6625d905e00:0012",
+        "northstar-health:NSH-HR-240:2026.1:bf49eb3954d8:0003"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "not_in_documents",
+      "query_id": "q37",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001",
+        "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008",
+        "northstar-health:NSH-COMP-310-2025:2025.2:82e70854b333:0006",
+        "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+        "northstar-health:NSH-OPS-430:2026.1:caa99c55f0f1:0002",
+        "northstar-health:NSH-PROC-110:2026.1:0aa314587728:0013",
+        "northstar-health:NSH-COMP-310-2025:2025.2:e7c236fff5ec:0015",
+        "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004",
+        "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001",
+        "northstar-health:NSH-COMP-450:2026.1:1945fc10edab:0010"
+      ]
+    },
+    {
+      "expected_status": "answered",
+      "observed_status": "answered",
+      "query_id": "q38",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001",
+        "northstar-health:NSH-OPS-460:2026.1:34610fe82b4c:0012",
+        "northstar-health:NSH-OPS-460:2026.1:8a3c89625fdc:0010",
+        "northstar-health:NSH-OPS-460:2026.1:9aa2541fd0f4:0002",
+        "northstar-health:NSH-OPS-460:2026.1:3b44cfce0fb9:0004",
+        "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006",
+        "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006",
+        "northstar-health:NSH-OPS-410:2026.1:6e505f74442c:0024",
+        "northstar-health:NSH-OPS-460:2026.1:20d9bddcd813:0003",
+        "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001"
+      ]
+    },
+    {
+      "expected_status": "not_in_documents",
+      "observed_status": "not_in_documents",
+      "query_id": "q39",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101-2025:2025.4:719089cd220d:0012",
+        "northstar-health:NSH-HR-101-2025:2025.4:fb5342207fa6:0000",
+        "northstar-health:NSH-IT-220-2025:2025.3:9fb945313d0c:0011",
+        "northstar-health:NSH-HR-101-2025:2025.4:1e4264516aab:0014",
+        "northstar-health:NSH-HR-101-2025:2025.4:1987c96403d1:0013",
+        "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+        "northstar-health:NSH-FAC-120:2026.1:b6f64e495a39:0015",
+        "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
+        "northstar-health:NSH-FAC-120:2026.1:d425f67f63f1:0014",
+        "northstar-health:NSH-HR-101-SW:2026.2:c51b53c73112:0014"
+      ]
+    },
+    {
+      "expected_status": "not_in_documents",
+      "observed_status": "not_in_documents",
+      "query_id": "q40",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-OPS-410:2026.1:58b2ef3e2792:0012",
+        "northstar-health:NSH-OPS-410:2026.1:990b901def30:0013",
+        "northstar-health:NSH-FAQ-001:2026.1:4a15c0d91164:0003",
+        "northstar-health:NSH-HR-240:2026.1:62e0e48353da:0004",
+        "northstar-health:NSH-HR-101-SW:2026.2:e0714be7c206:0013",
+        "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002",
+        "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005",
+        "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002",
+        "northstar-health:NSH-OPS-410:2026.1:0fad945da5b0:0000",
+        "northstar-health:NSH-OPS-460:2026.1:e9a39f5c9213:0011"
+      ]
+    },
+    {
+      "expected_status": "not_in_documents",
+      "observed_status": "not_in_documents",
+      "query_id": "q41",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FAQ-001:2026.1:153c1aa292dc:0005",
+        "northstar-health:NSH-IT-220:2026.2:ad70ead4e204:0010",
+        "northstar-health:NSH-IT-220-2025:2025.3:32b042a4796b:0007",
+        "northstar-health:NSH-HR-101-SW:2026.2:e0714be7c206:0013",
+        "northstar-health:NSH-HR-101-SW:2026.2:fb0574d92aaa:0005",
+        "northstar-health:NSH-HR-240:2026.1:62e0e48353da:0004",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:39c3ea5bbcaf:0007",
+        "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006",
+        "northstar-health:NSH-FAQ-001:2026.1:886b06ec5f32:0015",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:300d71f87228:0002"
+      ]
+    },
+    {
+      "expected_status": "not_in_documents",
+      "observed_status": "not_in_documents",
+      "query_id": "q42",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004",
+        "northstar-health:NSH-HR-101-SW:2026.2:8ca6951cc56a:0004",
+        "northstar-health:NSH-HR-101-SW:2026.2:5dc7a119dd12:0003",
+        "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005",
+        "northstar-health:NSH-HR-101-2025:2025.4:a5034cd1af56:0007",
+        "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013",
+        "northstar-health:NSH-HR-101-2025:2025.4:1e4264516aab:0014",
+        "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005",
+        "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
+        "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006"
+      ]
+    },
+    {
+      "expected_status": "not_in_documents",
+      "observed_status": "not_in_documents",
+      "query_id": "q43",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-PROC-110:2026.1:9527e9a8e65c:0010",
+        "northstar-health:NSH-COMP-450:2026.1:21768258628a:0004",
+        "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001",
+        "northstar-health:NSH-PROC-110:2026.1:2f6836c15626:0004",
+        "northstar-health:NSH-HR-240:2026.1:0d8cc1bf6874:0006",
+        "northstar-health:NSH-HR-240:2026.1:fd574fe65f1f:0015",
+        "northstar-health:NSH-PROC-110:2026.1:a72b93c22924:0000",
+        "northstar-health:NSH-COMP-450:2026.1:11be6f277b49:0013",
+        "northstar-health:NSH-PROC-110:2026.1:c5655de5a2f4:0006",
+        "northstar-health:NSH-COMP-450:2026.1:944d28fc5119:0000"
+      ]
+    },
+    {
+      "expected_status": "not_authorized",
+      "observed_status": "not_authorized",
+      "query_id": "q44",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+        "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+        "northstar-health:NSH-FAC-120:2026.1:967247958163:0000",
+        "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+        "northstar-health:NSH-FAC-120:2026.1:b6f64e495a39:0015",
+        "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+        "northstar-health:NSH-FAC-120:2026.1:fc50fad2b038:0004",
+        "northstar-health:NSH-FAQ-001:2026.1:fae90d04445c:0002",
+        "northstar-health:NSH-FAC-130:2026.1:e3f6c03231f6:0013",
+        "northstar-health:NSH-FAQ-001:2026.1:6157bc3eba84:0013"
+      ]
+    },
+    {
+      "expected_status": "not_authorized",
+      "observed_status": "not_authorized",
+      "query_id": "q45",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-IT-240:2026.1:cdd745d1b107:0010",
+        "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+        "northstar-health:NSH-IT-240:2026.1:bda335b1c8d4:0016",
+        "northstar-health:NSH-OPS-410:2026.1:dcc36634b73b:0084",
+        "northstar-health:NSH-OPS-440:2026.1:de728c25ce0d:0011",
+        "northstar-health:NSH-FAC-120:2026.1:967247958163:0000",
+        "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+        "northstar-health:NSH-FAQ-001:2026.1:7c70d9d05c26:0017",
+        "northstar-health:NSH-IT-230:2026.1:e9dae9651f0d:0003",
+        "northstar-health:NSH-HR-240:2026.1:0d8cc1bf6874:0006"
+      ]
+    },
+    {
+      "expected_status": "not_authorized",
+      "observed_status": "not_authorized",
+      "query_id": "q46",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-IT-220:2026.2:5b308d262884:0012",
+        "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+        "northstar-health:NSH-HR-240:2026.1:bac2b475b9bf:0010",
+        "northstar-health:NSH-HR-330:2026.1:81a12f09f7b7:0003",
+        "northstar-health:NSH-TRN-310:2026.1:0a0c0b6ed023:0013",
+        "northstar-health:NSH-HR-101-SW:2026.2:8ca6951cc56a:0004",
+        "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+        "northstar-health:NSH-FAQ-001:2026.1:a9746b75a171:0014",
+        "northstar-health:NSH-TRN-110:2026.1:754662a3b4af:0007",
+        "northstar-health:NSH-IT-230:2026.1:7925ee85bc38:0011"
+      ]
+    },
+    {
+      "expected_status": "not_authorized",
+      "observed_status": "not_authorized",
+      "query_id": "q47",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012",
+        "northstar-health:NSH-IT-220:2026.2:995b2b5c4ca7:0013",
+        "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004",
+        "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007",
+        "northstar-health:NSH-HR-240:2026.1:58e79e6f9727:0009",
+        "northstar-health:NSH-HR-FAQ-01:2026.1:d4845c0b339c:0018",
+        "northstar-health:NSH-FAC-130:2026.1:e3f6c03231f6:0013",
+        "northstar-health:NSH-HR-240:2026.1:62e0e48353da:0004",
+        "northstar-health:NSH-FAQ-001:2026.1:ffeb4dc82ac7:0000",
+        "northstar-health:NSH-IT-230:2026.1:be9e5e214a0a:0010"
+      ]
+    },
+    {
+      "expected_status": "not_authorized",
+      "observed_status": "not_authorized",
+      "query_id": "q48",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005",
+        "northstar-health:NSH-HR-101-SW:2026.2:97ff4dbf4c1f:0002",
+        "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+        "northstar-health:NSH-HR-101-2025:2025.4:75a22eb6d338:0009",
+        "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000",
+        "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006",
+        "northstar-health:NSH-IT-220:2026.2:30b731529e70:0000",
+        "northstar-health:NSH-HR-101-2025:2025.4:719089cd220d:0012",
+        "northstar-health:NSH-HR-330:2026.1:d9c4170e3f5b:0000",
+        "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+      ]
+    },
+    {
+      "expected_status": "not_authorized",
+      "observed_status": "not_authorized",
+      "query_id": "q49",
+      "retrieved_chunk_ids": [
+        "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000",
+        "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+        "northstar-health:NSH-FAC-120:2026.1:967247958163:0000",
+        "northstar-health:NSH-HR-240:2026.1:b7d8e54ee019:0011",
+        "northstar-health:NSH-TRN-110:2026.1:8f315bec9164:0000",
+        "northstar-health:NSH-COMP-310-2025:2025.2:6fb70fa7775e:0013",
+        "northstar-health:NSH-COMP-310:2026.2:547ba9bfc5f4:0000",
+        "northstar-health:NSH-HR-101-2025:2025.4:21842673681c:0010",
+        "northstar-health:NSH-OPS-410:2026.1:e3d1455d6429:0034",
+        "northstar-health:NSH-IT-220:2026.2:30b731529e70:0000"
+      ]
+    },
+    {
+      "expected_status": "not_authorized",
+      "observed_status": "not_authorized",
+      "query_id": "q50",
+      "retrieved_chunk_ids": [
+        "pinebridge-care:PBC-FAQ-001:2026.1:7058f3a5cb70:0018",
+        "pinebridge-care:PBC-FIN-210:2026.1:41d457ecac00:0001",
+        "pinebridge-care:PBC-FIN-210:2026.1:c370891edb80:0005",
+        "pinebridge-care:PBC-TRN-110:2026.1:bf73b515e73b:0001",
+        "pinebridge-care:PBC-FIN-210:2026.1:00652a1989b2:0013",
+        "pinebridge-care:PBC-FIN-210:2026.1:06f10f515247:0003",
+        "pinebridge-care:PBC-FIN-210:2026.1:c66bf2e0adaf:0000",
+        "pinebridge-care:PBC-HR-101-2025:2025.2:bab9a66f9cd1:0011",
+        "pinebridge-care:PBC-FIN-210:2026.1:fd45e4890586:0014",
+        "pinebridge-care:PBC-FIN-210:2026.1:d3fef2547523:0010"
+      ]
+    }
+  ],
+  "routing_policy": {
+    "predeclared_dense_threshold": 0.45,
+    "strict_fts_fallback": true,
+    "trusted_tenant_and_acl_catalog": true
+  },
+  "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+  "source_path": "artifacts/captures/rag-7-2/capstone-report.json",
+  "source_repo": "rag-knowledge-base-course"
+}

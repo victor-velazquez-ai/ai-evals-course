@@ -1,5 +1,5 @@
 ev-5-3 · REPLAY · caché por request hash
-Pairwise: n=20, 3 repeticiones, doble orden
-Decisiones=120; preferencias candidato=6
-Delta bootstrap=0.000, IC=[-0.15, 0.15]
-Duración: 0.055s
+Pairwise v1 (dense top-1, sin router) vs v2 (capstone curso 03): n=20, 3 repeticiones, doble orden
+Decisiones=118/120; preferencias candidato=74
+Delta bootstrap=0.500, IC95=[0.233, 0.733]
+Duración: 0.057s

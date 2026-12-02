@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001335,
+  "input_tokens": 910,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The cited passage does not say where to report the issue. The supplied reference says ordinary MFA resets go in ticket category IAM-MFA, but the answer omits that guidance and instead says the context gives no reporting location.\"}",
+  "output_tokens": 85,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The cited passage does not say where to report the issue. The supplied reference says ordinary MFA resets go in ticket category IAM-MFA, but the answer omits that guidance and instead says the context gives no reporting location.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "2c7ff9e7db743f5e1b4cf1c6f67ccca2794ad50ef4fa325fc7fdc8a4dc9b70bd",
+  "response_id": "resp_0986a7dcbe0eadef016b108641ee8487d1b5f6e69f86da211e"
+}

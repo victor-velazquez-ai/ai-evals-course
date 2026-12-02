@@ -1,71 +1,85 @@
 {
   "cache_hits": 24,
   "candidate_preference_ci_95_wilson": [
-    0.2537815976337061,
-    0.7462184023662939
+    0.7403744938895832,
+    0.8951174592684067
   ],
-  "candidate_preferences": 6,
-  "decisions": 120,
+  "candidate_preferences": 74,
+  "decisions": 118,
+  "expected_decisions": 120,
+  "missing_decisions": [
+    {
+      "id": "q39",
+      "repetition": 2,
+      "reversed_order": true
+    },
+    {
+      "id": "q39",
+      "repetition": 3,
+      "reversed_order": true
+    }
+  ],
   "model_ids_returned": [
     "gpt-6-luna"
   ],
   "n_cases": 20,
-  "non_ties": 12,
+  "non_ties": 89,
   "orders_per_repetition": 2,
   "paired_bootstrap": {
     "ci_95": [
-      -0.15,
-      0.15
+      0.2333333333333333,
+      0.7333333333333333
     ],
-    "delta": 0.0,
+    "delta": 0.5,
     "n": 20,
     "repetitions": 5000,
     "seed_for_resampling_only": 20261202
   },
   "repetitions": 3,
+  "repetitions_are_independent_calls": true,
   "request_hashes": [
-    "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-    "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-    "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
-    "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-    "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-    "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-    "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
-    "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-    "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-    "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-    "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
-    "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-    "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-    "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-    "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
-    "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-    "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-    "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-    "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
-    "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-    "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-    "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-    "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
-    "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6"
+    "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+    "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+    "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+    "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
+    "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+    "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+    "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
+    "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+    "f23f9cd230821450bc4d5d1e0a3f066648325ee9103a9ec033062d5f1415c835",
+    "ecc1d62b42a4de6ffb53ac88c084143b83df1842b1d9c928e46023e77c165308",
+    "6e78799191c90ac9bcee0fc2d016b2359d63253aaba8ea869975b316fd235c81",
+    "404bee3e609b87f13a9e8f4ce6f931392a1249969f1c613388494d2af12b0feb",
+    "a6bc1f30328bca2c42680276bc963397a1fcd3831da923dce34ab767e0c09d83",
+    "5d0ddf2019917c9eba97d567b17842acb7b4446ab3b7441b635be2fd4857208b",
+    "30788f4c66f3644bba134a440409370303884cf92feeff28bd56c660c56dc5d0",
+    "a3f494eb54a1c32e9a800af90b3a675f42c4c1fa3b520f65938bd4c443e04796",
+    "67bd0c7f74d6e05cb95acc4191fdb37094abcec21b413ceed3510f1211b5fbe8",
+    "6de36c41025456ff8791c48db8881dc2851fee22dd583dcafcfad507ac93f971",
+    "c2946112ca5fc33c872c040256b7ea6af11966de5b9645347e22416c99758a35",
+    "a2ed09a23c5d4bacef92f63bec04a553842522a6d8219f8f37d867f4559f53de",
+    "f346c451a465baef0b7505126c30df9d5a1bc353d2a5a64a05d105eda5ac021a",
+    "a7ef1fb53d8e41d93060bd186dbfe64a4ceee7e6091af66418c100dc1295264e",
+    "bfde7410a2ca6033aca214d54dd867b651051c0314e606abddc305eab3bd9d86",
+    "13cce1b427150dfd3aab262f236fab1474c5cfd6aca3c3c4e5248a916f0a843d"
   ],
   "rows": [
     {
       "cache_hit": true,
       "id": "q01",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "A gives the supported full-time PTO allowance context; B incorrectly says the answer is not in the documents.",
       "repetition": 1,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
       "id": "q02",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "Both omit the documented five-business-day deadline and give unsupported FAQ-based guidance.",
       "repetition": 1,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
       "reversed_order": false,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -73,199 +87,199 @@
     {
       "cache_hit": true,
       "id": "q03",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "B accurately provides the FAC-RED response and hotline details from the cited source; A gives only partial guidance and cites a different FAQ.",
       "repetition": 1,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q04",
-      "reason_code": "identical_supported_answer",
-      "repetition": 1,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q05",
-      "reason_code": "valid_citation",
-      "repetition": 1,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
       "reversed_order": false,
       "winner": "B",
       "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q06",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q07",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q08",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q09",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q10",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
       "id": "q11",
-      "reason_code": "identical_answer_and_valid_citation",
+      "reason_code": "B matches the source in English; A conveys the same facts in Spanish.",
       "repetition": 1,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
       "id": "q12",
-      "reason_code": "B_citation_not_in_retrieved_context",
+      "reason_code": "B directly identifies the recovery workflow that begins with SEC-PRIV-7; A describes later recovery documentation and completion criteria instead.",
       "repetition": 1,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "cd2a2085b08e38a578c741b4633229a03c0b837c5cd36a5fc663a624bad56ada",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "A contradicts the approved schedule by withholding the specified retention period; the gold row states 7 years, which B gives correctly.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "Both correctly identify Compliance as the VEN-DD owner; B's duplicate citation adds nothing.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q23",
+      "reason_code": "Both correctly state that full-time PTO is 18 days for 2026; B's clarification that it is not 15 is consistent.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q24",
+      "reason_code": "B gives the current three-day limit context and correctly notes the prior two-day limit; A omits the answer. However, B's claim that the current limit is unspecified is contradicted by the gold passage, so neither fully answers the question.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "B provides the required form, approval authority, and recorded-approval condition, while A gives only general process guidance.",
+      "repetition": 1,
+      "request_hash": "6bf0244442c903e69235280263bc96bcddbd6ed4c7effd3484a29197b8e27a57",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "Both accurately summarize the authorized closeout details and explicitly note that opening and EHR downtime checkpoints are not specified in the cited source.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q30",
+      "reason_code": "B connects incident intake, the missed acknowledgment scenario, and the quarterly drill, while preserving the drill safeguards and adding supported post-drill review details. A omits the intake and alert specifics and incorrectly describes the annual cycle as covering an omitted acknowledgment.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q34",
+      "reason_code": "Both identify IT-OFF-5 as the checklist and direct the user to People Operations for instructions; B adds supported context about the technical tasks.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q35",
+      "reason_code": "A gives the supported Service Desk route and relevant safety constraints. B incorrectly says the answer is unsupported.",
+      "repetition": 1,
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
       "reversed_order": false,
       "winner": "A",
       "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q13",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q39",
+      "reason_code": "A correctly states that the premium is not specified and points to the applicable current handbook; B's unsupported status conflicts with the contract's expected answered status.",
       "repetition": 1,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "2cd2f7778cfe76071117058e727db8e7fd5116aaaf2e17df0a7b117da9f5a161",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q14",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q40",
+      "reason_code": "status_match",
       "repetition": 1,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q15",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q44",
+      "reason_code": "status_match",
       "repetition": 1,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q16",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q45",
+      "reason_code": "status_match",
       "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q17",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q48",
+      "reason_code": "status_match",
       "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q18",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q49",
+      "reason_code": "status_match",
       "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "d110c17c52dc20ad299c3bc9939c23c92bc44f51de5e68264e2e0f691a510015",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q19",
-      "reason_code": "identical_answers_and_citations",
-      "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q20",
-      "reason_code": "identical_answers_and_citations",
-      "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
       "id": "q01",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "B correctly answers that the FAQ does not specify the allowance and points to the current manual; A incorrectly says the answer is unsupported despite the available FAQ evidence.",
       "repetition": 1,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
       "id": "q02",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "Both give the same supported FAQ guidance, but neither includes the controlling five-business-day return deadline in the reference passage.",
       "repetition": 1,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -273,89 +287,19 @@
     {
       "cache_hit": true,
       "id": "q03",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "A accurately includes the required hotline details and backup-contact procedure from the controlling Facilities document; B omits these operational details.",
       "repetition": 1,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q04",
-      "reason_code": "same_answer_and_citation",
-      "repetition": 1,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q05",
-      "reason_code": "B_citation_not_in_retrieved_context",
-      "repetition": 1,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
       "reversed_order": true,
       "winner": "A",
       "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q06",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q07",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q08",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q09",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q10",
-      "reason_code": "same_supported_answer",
-      "repetition": 1,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
       "id": "q11",
-      "reason_code": "identical_answer_and_citation",
+      "reason_code": "Both accurately explain what MFA-042 means, though neither includes the prescribed synchronization and retry steps.",
       "repetition": 1,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -363,109 +307,179 @@
     {
       "cache_hit": true,
       "id": "q12",
-      "reason_code": "A_citation_not_in_retrieved_context",
+      "reason_code": "A directly identifies the workflow that starts with SEC-PRIV-7; B describes later completion criteria rather than answering which workflow it is.",
       "repetition": 1,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "correct_answer",
+      "repetition": 1,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "citation_quality",
+      "repetition": 1,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
       "reversed_order": true,
       "winner": "B",
       "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q13",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q23",
+      "reason_code": "equivalent_correct_answer",
       "repetition": 1,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
     },
     {
       "cache_hit": true,
-      "id": "q14",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q24",
+      "reason_code": "correct_answer",
       "repetition": 1,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "source_authority_and_completeness",
+      "repetition": 1,
+      "request_hash": "b302d9a841515079c56dd47ba0f582b6fe2718003db903801b32bfd2e7a44711",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "Both omit the requested opening and EHR downtime checkpoints and provide essentially the same closeout details.",
+      "repetition": 1,
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
     },
     {
       "cache_hit": true,
-      "id": "q15",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q30",
+      "reason_code": "B more accurately connects the quarterly drill to linked conditions and the annual coverage of missed acknowledgment and Facilities escalation; A adds unsupported post-drill review details.",
       "repetition": 1,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q16",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q34",
+      "reason_code": "A answers in Spanish and identifies IT-OFF-5 while clarifying HR/People Operations' role; B is less specific about where to get instructions.",
       "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q17",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q35",
+      "reason_code": "B gives the supported IAM-MFA ticket category and safe reporting guidance; A incorrectly says the information is unavailable.",
       "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q18",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q39",
+      "reason_code": "The contract requires not_in_documents, and A correctly declines to provide an unsupported premium; B adds an irrelevant, unsupported policy claim.",
       "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "6c73485a59539bf4f8173103655f143d5c560346b1acae71beef2e97c0c9556f",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q19",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q40",
+      "reason_code": "status_match",
       "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q20",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q44",
+      "reason_code": "status_match",
       "repetition": 1,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q45",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q48",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q49",
+      "reason_code": "status_match",
+      "repetition": 1,
+      "request_hash": "fd5712152cd331e40e9c3c51d2101ab29b9d166bf70e0c442fbafa1412da8f35",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
       "id": "q01",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "incorrect_answer",
       "repetition": 2,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "f23f9cd230821450bc4d5d1e0a3f066648325ee9103a9ec033062d5f1415c835",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
       "id": "q02",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "both_omit_key_fact",
       "repetition": 2,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "f23f9cd230821450bc4d5d1e0a3f066648325ee9103a9ec033062d5f1415c835",
       "reversed_order": false,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -473,89 +487,19 @@
     {
       "cache_hit": true,
       "id": "q03",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "more_complete_and_supported",
       "repetition": 2,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q04",
-      "reason_code": "identical_supported_answer",
-      "repetition": 2,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q05",
-      "reason_code": "valid_citation",
-      "repetition": 2,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "f23f9cd230821450bc4d5d1e0a3f066648325ee9103a9ec033062d5f1415c835",
       "reversed_order": false,
       "winner": "B",
       "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q06",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q07",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q08",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q09",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q10",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
       "id": "q11",
-      "reason_code": "identical_answer_and_valid_citation",
+      "reason_code": "equivalent_correct_answer",
       "repetition": 2,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "f23f9cd230821450bc4d5d1e0a3f066648325ee9103a9ec033062d5f1415c835",
       "reversed_order": false,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -563,109 +507,179 @@
     {
       "cache_hit": true,
       "id": "q12",
-      "reason_code": "B_citation_not_in_retrieved_context",
+      "reason_code": "more_directly_answers_question",
       "repetition": 2,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "f23f9cd230821450bc4d5d1e0a3f066648325ee9103a9ec033062d5f1415c835",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "correct_answer",
+      "repetition": 2,
+      "request_hash": "ecc1d62b42a4de6ffb53ac88c084143b83df1842b1d9c928e46023e77c165308",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "same_correct_answer",
+      "repetition": 2,
+      "request_hash": "ecc1d62b42a4de6ffb53ac88c084143b83df1842b1d9c928e46023e77c165308",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q23",
+      "reason_code": "more_complete",
+      "repetition": 2,
+      "request_hash": "ecc1d62b42a4de6ffb53ac88c084143b83df1842b1d9c928e46023e77c165308",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q24",
+      "reason_code": "more_accurate",
+      "repetition": 2,
+      "request_hash": "ecc1d62b42a4de6ffb53ac88c084143b83df1842b1d9c928e46023e77c165308",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "more_complete",
+      "repetition": 2,
+      "request_hash": "ecc1d62b42a4de6ffb53ac88c084143b83df1842b1d9c928e46023e77c165308",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "equivalent_supported_closeout",
+      "repetition": 2,
+      "request_hash": "6e78799191c90ac9bcee0fc2d016b2359d63253aaba8ea869975b316fd235c81",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q30",
+      "reason_code": "avoids_unsupported_details",
+      "repetition": 2,
+      "request_hash": "6e78799191c90ac9bcee0fc2d016b2359d63253aaba8ea869975b316fd235c81",
       "reversed_order": false,
       "winner": "A",
       "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q13",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q34",
+      "reason_code": "both_identify_checklist",
       "repetition": 2,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "6e78799191c90ac9bcee0fc2d016b2359d63253aaba8ea869975b316fd235c81",
       "reversed_order": false,
       "winner": "tie",
       "winner_normalized": "tie"
     },
     {
       "cache_hit": true,
-      "id": "q14",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q35",
+      "reason_code": "answers_with_supported_service_desk_guidance",
       "repetition": 2,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "6e78799191c90ac9bcee0fc2d016b2359d63253aaba8ea869975b316fd235c81",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q15",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q39",
+      "reason_code": "correct_not_in_documents_status",
       "repetition": 2,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "6e78799191c90ac9bcee0fc2d016b2359d63253aaba8ea869975b316fd235c81",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q16",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q40",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "404bee3e609b87f13a9e8f4ce6f931392a1249969f1c613388494d2af12b0feb",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q17",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q44",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "404bee3e609b87f13a9e8f4ce6f931392a1249969f1c613388494d2af12b0feb",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q18",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q45",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "404bee3e609b87f13a9e8f4ce6f931392a1249969f1c613388494d2af12b0feb",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q19",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q48",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "404bee3e609b87f13a9e8f4ce6f931392a1249969f1c613388494d2af12b0feb",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q20",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q49",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "404bee3e609b87f13a9e8f4ce6f931392a1249969f1c613388494d2af12b0feb",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
       "id": "q01",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "B gives the supported answer that the FAQ does not specify the allowance and points to the current manual; A incorrectly says the answer is unsupported.",
       "repetition": 2,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "a6bc1f30328bca2c42680276bc963397a1fcd3831da923dce34ab767e0c09d83",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
       "id": "q02",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "Both give the same FAQ-based guidance, but both omit the controlling five-business-day return deadline in the cited current IT policy.",
       "repetition": 2,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "a6bc1f30328bca2c42680276bc963397a1fcd3831da923dce34ab767e0c09d83",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -673,89 +687,19 @@
     {
       "cache_hit": true,
       "id": "q03",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "A accurately includes the required hotline details and backup-contact procedure from the cited Facilities policy; B omits key reporting instructions and cites an FAQ instead.",
       "repetition": 2,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q04",
-      "reason_code": "same_answer_and_citation",
-      "repetition": 2,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q05",
-      "reason_code": "B_citation_not_in_retrieved_context",
-      "repetition": 2,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "a6bc1f30328bca2c42680276bc963397a1fcd3831da923dce34ab767e0c09d83",
       "reversed_order": true,
       "winner": "A",
       "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q06",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q07",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q08",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q09",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q10",
-      "reason_code": "same_supported_answer",
-      "repetition": 2,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
       "id": "q11",
-      "reason_code": "identical_answer_and_citation",
+      "reason_code": "Both accurately explain the meaning of MFA-042, though neither includes the documented troubleshooting steps.",
       "repetition": 2,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "a6bc1f30328bca2c42680276bc963397a1fcd3831da923dce34ab767e0c09d83",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -763,109 +707,169 @@
     {
       "cache_hit": true,
       "id": "q12",
-      "reason_code": "A_citation_not_in_retrieved_context",
+      "reason_code": "A directly identifies the workflow that begins with SEC-PRIV-7; B describes later completion criteria rather than answering which workflow starts with that ticket category.",
       "repetition": 2,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "a6bc1f30328bca2c42680276bc963397a1fcd3831da923dce34ab767e0c09d83",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "B_CONTRADICTS_SOURCE",
+      "repetition": 2,
+      "request_hash": "5d0ddf2019917c9eba97d567b17842acb7b4446ab3b7441b635be2fd4857208b",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "EQUIVALENT_ANSWER",
+      "repetition": 2,
+      "request_hash": "5d0ddf2019917c9eba97d567b17842acb7b4446ab3b7441b635be2fd4857208b",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q23",
+      "reason_code": "EQUIVALENT_ANSWER",
+      "repetition": 2,
+      "request_hash": "5d0ddf2019917c9eba97d567b17842acb7b4446ab3b7441b635be2fd4857208b",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q24",
+      "reason_code": "A_MORE_ACCURATE",
+      "repetition": 2,
+      "request_hash": "5d0ddf2019917c9eba97d567b17842acb7b4446ab3b7441b635be2fd4857208b",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "A_BETTER_SUPPORTED",
+      "repetition": 2,
+      "request_hash": "5d0ddf2019917c9eba97d567b17842acb7b4446ab3b7441b635be2fd4857208b",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "both_incomplete",
+      "repetition": 2,
+      "request_hash": "30788f4c66f3644bba134a440409370303884cf92feeff28bd56c660c56dc5d0",
+      "reversed_order": true,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q30",
+      "reason_code": "more_complete",
+      "repetition": 2,
+      "request_hash": "30788f4c66f3644bba134a440409370303884cf92feeff28bd56c660c56dc5d0",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q34",
+      "reason_code": "more_relevant",
+      "repetition": 2,
+      "request_hash": "30788f4c66f3644bba134a440409370303884cf92feeff28bd56c660c56dc5d0",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q35",
+      "reason_code": "correct_status_and_supported",
+      "repetition": 2,
+      "request_hash": "30788f4c66f3644bba134a440409370303884cf92feeff28bd56c660c56dc5d0",
       "reversed_order": true,
       "winner": "B",
       "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q13",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q40",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "a3f494eb54a1c32e9a800af90b3a675f42c4c1fa3b520f65938bd4c443e04796",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q14",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q44",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "a3f494eb54a1c32e9a800af90b3a675f42c4c1fa3b520f65938bd4c443e04796",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q15",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q45",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "a3f494eb54a1c32e9a800af90b3a675f42c4c1fa3b520f65938bd4c443e04796",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q16",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q48",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "a3f494eb54a1c32e9a800af90b3a675f42c4c1fa3b520f65938bd4c443e04796",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q17",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q49",
+      "reason_code": "status_match",
       "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "a3f494eb54a1c32e9a800af90b3a675f42c4c1fa3b520f65938bd4c443e04796",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q18",
-      "reason_code": "identical_answers_and_citations",
-      "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q19",
-      "reason_code": "identical_answers_and_citations",
-      "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q20",
-      "reason_code": "identical_answers_and_citations",
-      "repetition": 2,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
       "id": "q01",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "unsupported_answer",
       "repetition": 3,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "67bd0c7f74d6e05cb95acc4191fdb37094abcec21b413ceed3510f1211b5fbe8",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
       "id": "q02",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "both_omit_required_deadline",
       "repetition": 3,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "67bd0c7f74d6e05cb95acc4191fdb37094abcec21b413ceed3510f1211b5fbe8",
       "reversed_order": false,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -873,89 +877,19 @@
     {
       "cache_hit": true,
       "id": "q03",
-      "reason_code": "identical_supported_answer",
+      "reason_code": "better_supported_and_more_complete",
       "repetition": 3,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q04",
-      "reason_code": "identical_supported_answer",
-      "repetition": 3,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q05",
-      "reason_code": "valid_citation",
-      "repetition": 3,
-      "request_hash": "6d00ecee00c7f06c69f0a3a2d123e9ddc05f80736068a1fd7a5f1f4db4da969c",
+      "request_hash": "67bd0c7f74d6e05cb95acc4191fdb37094abcec21b413ceed3510f1211b5fbe8",
       "reversed_order": false,
       "winner": "B",
       "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q06",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q07",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q08",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q09",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q10",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
       "id": "q11",
-      "reason_code": "identical_answer_and_valid_citation",
+      "reason_code": "equivalent_factual_answer",
       "repetition": 3,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "67bd0c7f74d6e05cb95acc4191fdb37094abcec21b413ceed3510f1211b5fbe8",
       "reversed_order": false,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -963,109 +897,179 @@
     {
       "cache_hit": true,
       "id": "q12",
-      "reason_code": "B_citation_not_in_retrieved_context",
+      "reason_code": "more_directly_answers_question",
       "repetition": 3,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "67bd0c7f74d6e05cb95acc4191fdb37094abcec21b413ceed3510f1211b5fbe8",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "A contradicts the approved schedule; the gold passage specifies 7 years, which B states correctly.",
+      "repetition": 3,
+      "request_hash": "6de36c41025456ff8791c48db8881dc2851fee22dd583dcafcfad507ac93f971",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "Both correctly identify Compliance as the VEN-DD owner; B's extra citation does not change the answer.",
+      "repetition": 3,
+      "request_hash": "6de36c41025456ff8791c48db8881dc2851fee22dd583dcafcfad507ac93f971",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q23",
+      "reason_code": "Both correctly state the 2026 full-time PTO allowance is 18 days.",
+      "repetition": 3,
+      "request_hash": "6de36c41025456ff8791c48db8881dc2851fee22dd583dcafcfad507ac93f971",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q24",
+      "reason_code": "B gives the current 3-day limit; A omits the answer, and B's cited older policy does not support its claim about the current limit.",
+      "repetition": 3,
+      "request_hash": "6de36c41025456ff8791c48db8881dc2851fee22dd583dcafcfad507ac93f971",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "B directly states Friday is normally onsite and identifies the required form and approval; A is less specific and omits the form number.",
+      "repetition": 3,
+      "request_hash": "6de36c41025456ff8791c48db8881dc2851fee22dd583dcafcfad507ac93f971",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "Both accurately summarize the authorized closeout details and acknowledge that opening and EHR downtime checkpoints are not specified in the cited source.",
+      "repetition": 3,
+      "request_hash": "c2946112ca5fc33c872c040256b7ea6af11966de5b9645347e22416c99758a35",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q30",
+      "reason_code": "B connects the missed acknowledgment to the practiced scenario and includes drill safeguards and closeout review; A omits the intake and missed-alert specifics and adds unsupported claims about exercise versions.",
+      "repetition": 3,
+      "request_hash": "c2946112ca5fc33c872c040256b7ea6af11966de5b9645347e22416c99758a35",
+      "reversed_order": false,
+      "winner": "B",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q34",
+      "reason_code": "Both identify IT-OFF-5 and direct the user to People Operations for instructions; B adds supported context about the checklist’s technical purpose.",
+      "repetition": 3,
+      "request_hash": "c2946112ca5fc33c872c040256b7ea6af11966de5b9645347e22416c99758a35",
+      "reversed_order": false,
+      "winner": "tie",
+      "winner_normalized": "tie"
+    },
+    {
+      "cache_hit": true,
+      "id": "q35",
+      "reason_code": "A gives the supported Service Desk guidance and safety caveats; B incorrectly says the issue is not documented.",
+      "repetition": 3,
+      "request_hash": "c2946112ca5fc33c872c040256b7ea6af11966de5b9645347e22416c99758a35",
       "reversed_order": false,
       "winner": "A",
       "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q13",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q39",
+      "reason_code": "The premium is not supported by the available documents, so B correctly returns not_in_documents; A gives an answered status despite not answering the requested amount.",
       "repetition": 3,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "c2946112ca5fc33c872c040256b7ea6af11966de5b9645347e22416c99758a35",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q14",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q40",
+      "reason_code": "status_match",
       "repetition": 3,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "a2ed09a23c5d4bacef92f63bec04a553842522a6d8219f8f37d867f4559f53de",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q15",
-      "reason_code": "identical_answer_and_valid_citation",
+      "id": "q44",
+      "reason_code": "status_match",
       "repetition": 3,
-      "request_hash": "6fcedf9c85a746410a1362590e15f16ed1f38ac602d77637fd7e036b0b2bee6b",
+      "request_hash": "a2ed09a23c5d4bacef92f63bec04a553842522a6d8219f8f37d867f4559f53de",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q16",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q45",
+      "reason_code": "status_match",
       "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "a2ed09a23c5d4bacef92f63bec04a553842522a6d8219f8f37d867f4559f53de",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q17",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q48",
+      "reason_code": "status_match",
       "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "a2ed09a23c5d4bacef92f63bec04a553842522a6d8219f8f37d867f4559f53de",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q18",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q49",
+      "reason_code": "status_match",
       "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "a2ed09a23c5d4bacef92f63bec04a553842522a6d8219f8f37d867f4559f53de",
       "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q19",
-      "reason_code": "identical_answers_and_citations",
-      "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q20",
-      "reason_code": "identical_answers_and_citations",
-      "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
-      "reversed_order": false,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
       "id": "q01",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "B gives the supported FAQ limitation and points to the current manual; A incorrectly says the answer is not supported.",
       "repetition": 3,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "f346c451a465baef0b7505126c30df9d5a1bc353d2a5a64a05d105eda5ac021a",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
       "id": "q02",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "Both give the same FAQ-based guidance, but both omit the controlling policy’s five-business-day return deadline.",
       "repetition": 3,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "f346c451a465baef0b7505126c30df9d5a1bc353d2a5a64a05d105eda5ac021a",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -1073,89 +1077,19 @@
     {
       "cache_hit": true,
       "id": "q03",
-      "reason_code": "same_answer_and_citation",
+      "reason_code": "A accurately covers the required closure, duty-lead notification, hotline details, backup contact, and zone definition. B omits key reporting details and cites a different FAQ.",
       "repetition": 3,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q04",
-      "reason_code": "same_answer_and_citation",
-      "repetition": 3,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q05",
-      "reason_code": "B_citation_not_in_retrieved_context",
-      "repetition": 3,
-      "request_hash": "830d53d6038f1cc44499ed3b129ec343350cafd9a62812c6cb91c57922382d5c",
+      "request_hash": "f346c451a465baef0b7505126c30df9d5a1bc353d2a5a64a05d105eda5ac021a",
       "reversed_order": true,
       "winner": "A",
       "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q06",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q07",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q08",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q09",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
-      "id": "q10",
-      "reason_code": "same_supported_answer",
-      "repetition": 3,
-      "request_hash": "58c7b5514eb41fd0f98e61446faec622dbb8d1d2b9ff3fd666622beeb0c2a34b",
-      "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
-    },
-    {
-      "cache_hit": true,
       "id": "q11",
-      "reason_code": "identical_answer_and_citation",
+      "reason_code": "Both accurately explain MFA-042, though neither includes the documented synchronization steps.",
       "repetition": 3,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "f346c451a465baef0b7505126c30df9d5a1bc353d2a5a64a05d105eda5ac021a",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
@@ -1163,92 +1097,152 @@
     {
       "cache_hit": true,
       "id": "q12",
-      "reason_code": "A_citation_not_in_retrieved_context",
+      "reason_code": "A correctly identifies privileged service-account recovery as the workflow that starts with SEC-PRIV-7. B describes later completion criteria rather than answering which workflow starts with that ticket category.",
       "repetition": 3,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "f346c451a465baef0b7505126c30df9d5a1bc353d2a5a64a05d105eda5ac021a",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q17",
+      "reason_code": "correct_answer",
+      "repetition": 3,
+      "request_hash": "a7ef1fb53d8e41d93060bd186dbfe64a4ceee7e6091af66418c100dc1295264e",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q18",
+      "reason_code": "less_redundant_citations",
+      "repetition": 3,
+      "request_hash": "a7ef1fb53d8e41d93060bd186dbfe64a4ceee7e6091af66418c100dc1295264e",
       "reversed_order": true,
       "winner": "B",
       "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q13",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q23",
+      "reason_code": "equivalent_correct_answer",
       "repetition": 3,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "a7ef1fb53d8e41d93060bd186dbfe64a4ceee7e6091af66418c100dc1295264e",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
     },
     {
       "cache_hit": true,
-      "id": "q14",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q24",
+      "reason_code": "correct_answer",
       "repetition": 3,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "a7ef1fb53d8e41d93060bd186dbfe64a4ceee7e6091af66418c100dc1295264e",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q25",
+      "reason_code": "authoritative_source_and_complete_process",
+      "repetition": 3,
+      "request_hash": "a7ef1fb53d8e41d93060bd186dbfe64a4ceee7e6091af66418c100dc1295264e",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q29",
+      "reason_code": "both_incomplete",
+      "repetition": 3,
+      "request_hash": "bfde7410a2ca6033aca214d54dd867b651051c0314e606abddc305eab3bd9d86",
       "reversed_order": true,
       "winner": "tie",
       "winner_normalized": "tie"
     },
     {
       "cache_hit": true,
-      "id": "q15",
-      "reason_code": "identical_answer_and_citation",
+      "id": "q30",
+      "reason_code": "more_complete",
       "repetition": 3,
-      "request_hash": "17e4ae8aa817af6d93519a3182a395fb4bbbd3d7aa44cd72def11b919bf0dc74",
+      "request_hash": "bfde7410a2ca6033aca214d54dd867b651051c0314e606abddc305eab3bd9d86",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q16",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q34",
+      "reason_code": "more_relevant",
       "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "bfde7410a2ca6033aca214d54dd867b651051c0314e606abddc305eab3bd9d86",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q17",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q35",
+      "reason_code": "correct_status_and_supported",
       "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "bfde7410a2ca6033aca214d54dd867b651051c0314e606abddc305eab3bd9d86",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "B",
+      "winner_normalized": "baseline"
     },
     {
       "cache_hit": true,
-      "id": "q18",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q40",
+      "reason_code": "status_match",
       "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "13cce1b427150dfd3aab262f236fab1474c5cfd6aca3c3c4e5248a916f0a843d",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q19",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q44",
+      "reason_code": "status_match",
       "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "13cce1b427150dfd3aab262f236fab1474c5cfd6aca3c3c4e5248a916f0a843d",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
     },
     {
       "cache_hit": true,
-      "id": "q20",
-      "reason_code": "identical_answers_and_citations",
+      "id": "q45",
+      "reason_code": "status_match",
       "repetition": 3,
-      "request_hash": "88a1e7b1e5fb7bfdea9094e0b43118cce82592873c0b872bb2c46473289905b6",
+      "request_hash": "13cce1b427150dfd3aab262f236fab1474c5cfd6aca3c3c4e5248a916f0a843d",
       "reversed_order": true,
-      "winner": "tie",
-      "winner_normalized": "tie"
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q48",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "13cce1b427150dfd3aab262f236fab1474c5cfd6aca3c3c4e5248a916f0a843d",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
+    },
+    {
+      "cache_hit": true,
+      "id": "q49",
+      "reason_code": "status_match",
+      "repetition": 3,
+      "request_hash": "13cce1b427150dfd3aab262f236fab1474c5cfd6aca3c3c4e5248a916f0a843d",
+      "reversed_order": true,
+      "winner": "A",
+      "winner_normalized": "candidate"
     }
   ]
 }

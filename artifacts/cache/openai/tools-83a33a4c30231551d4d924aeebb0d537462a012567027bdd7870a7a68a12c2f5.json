@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001374,
+  "input_tokens": 849,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"approval_pending\",\"customer_message\":\"We confirmed the shipment was delivered seven hours after its appointment and that three late deliveries are recorded this quarter. The account review says service credits are evaluated case by case; it does not guarantee a credit. Your $7,500 request has been routed to our Commercial Manager for approval (reference APR-55118). A decision is expected within two business days. The invoice remains open while the request is reviewed.\"}",
+      "call_id": "call_46ec56f03a994828a97744813127e439",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 105,
+  "reasoning_tokens": 0,
+  "request_hash": "83a33a4c30231551d4d924aeebb0d537462a012567027bdd7870a7a68a12c2f5",
+  "response_id": "resp_0b8a2578e35aeb4f016b10846b8f4887d1bbd15c7823392cde"
+}

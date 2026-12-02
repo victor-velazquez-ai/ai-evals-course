@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1193,
+  "cost_usd": 4.573e-05,
+  "input_tokens": 1196,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The active schedule states that Compliance owns the VEN-DD row. The answer is supported by the supplied evidence and requires no side effect.\"}",
+  "output_tokens": 67,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The active schedule states that Compliance owns the VEN-DD row. The answer is supported by the supplied evidence and requires no side effect.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "a4af9838340bbccab8ab4d8887290a5b03290da166f5a8af3f1082913370756a",
+  "response_id": "resp_047389c381d8c25c016b1087fa618887d1ae31ec32153dd98f"
+}

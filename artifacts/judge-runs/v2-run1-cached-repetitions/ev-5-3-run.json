@@ -1,0 +1,49 @@
+{
+  "capture_mode": "live",
+  "command": "uv run --frozen python -m ai_evals_course.demos.ev_5_3 --capture-dir artifacts/captures/ev-5-3 --live",
+  "data_hashes": {
+    "calibration_labels": "a91e733a8d68ba7d32a6bb151600a464e98723428027dfb0998940bb681115ec",
+    "calibration_v2_outputs": "2f2c50bbceddaa7631d0934e98e8362e3b34882064365ca2961bdf80ff557800",
+    "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
+    "meridian_tool_backend": "23e740a2e799124f7a86e6d567e14c4fad55d9239f29289a81f769cd0ff350f7",
+    "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
+    "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
+  },
+  "duration_seconds": 47.976954,
+  "exit_code": 0,
+  "git_commit": "2154111f13cb4c075e2f7b74f2cb3d59f9708782",
+  "git_dirty": true,
+  "heavy_lock": {
+    "available_memory_mb": 5518.79,
+    "minimum_available_mb": 4000.0,
+    "operation": "capture-ev-5-3"
+  },
+  "key_values": {
+    "bootstrap_delta": 0.425,
+    "candidate_preferences": 72,
+    "decisions": 120,
+    "n_cases": 20
+  },
+  "ledger_call_count": 335,
+  "ledger_spend_usd": 0.068652935,
+  "lesson_id": "ev-5-3",
+  "live_requested": true,
+  "model_id": "gpt-6-luna",
+  "package_versions": {
+    "ai-evals-course": "0.1.0",
+    "deepeval": "4.3.7",
+    "grpcio": "1.85.4",
+    "langfuse": "not-installed",
+    "langgraph": "1.2.25",
+    "langsmith": "0.16.5",
+    "openai": "3.62.2",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "ragas": "0.4.4",
+    "ruff": "0.17.6"
+  },
+  "provider": "openai",
+  "redaction_status": "passed",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T21:00:48.856180+00:00"
+}

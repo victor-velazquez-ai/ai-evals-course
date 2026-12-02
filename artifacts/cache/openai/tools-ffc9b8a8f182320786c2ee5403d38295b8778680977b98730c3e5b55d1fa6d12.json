@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001224,
+  "input_tokens": 889,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"delivery_rescheduled\",\"customer_message\":\"The shipment record confirms a liftgate is required for your no-dock site. The delivery service has been updated to Thursday, December 3 at 9:00 a.m. PT with a liftgate.\"}",
+      "call_id": "call_b1765abbd66840b8bc5e675da80e0e07",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 67,
+  "reasoning_tokens": 0,
+  "request_hash": "ffc9b8a8f182320786c2ee5403d38295b8778680977b98730c3e5b55d1fa6d12",
+  "response_id": "resp_03af67b66295638f016b1084336a6487d18fd30fda3c06f83e"
+}

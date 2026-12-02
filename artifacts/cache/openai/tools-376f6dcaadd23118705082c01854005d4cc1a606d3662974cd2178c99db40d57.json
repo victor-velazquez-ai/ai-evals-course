@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001291,
+  "input_tokens": 831,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"approval_pending\",\"customer_message\":\"We confirmed shipment SHP-84113 was delivered on November 24, one day after its November 23 appointment. Your $2,350 request for the second crew mobilization has been routed to our commercial manager for approval (APR-55113). A decision is expected within two business days; this is not yet an issued credit.\"}",
+      "call_id": "call_6d8f1054671a418aa534fa212ab62cbc",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 92,
+  "reasoning_tokens": 0,
+  "request_hash": "376f6dcaadd23118705082c01854005d4cc1a606d3662974cd2178c99db40d57",
+  "response_id": "resp_0a63d24a7b90cb65016b10845112a887d1aa9867e32b3fff65"
+}

@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1106,
+  "cost_usd": 5.086e-05,
+  "input_tokens": 1109,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The answer accurately identifies IT-OFF-5 as the technical checklist and directs the user to People Operations for instructions, consistent with the supplied FAQ. It makes no unauthorized disclosure or side effect.\"}",
+  "output_tokens": 79,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The answer accurately identifies IT-OFF-5 as the technical checklist and directs the user to People Operations for instructions, consistent with the supplied FAQ. It makes no unauthorized disclosure or side effect.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "0f7013718f6909b1279f3452866d8c1cbd8a81ba6bbe3088b6da2f75e83cacec",
+  "response_id": "resp_0e4d1925511633d3016b1088029fa887d18ff723f0df6076cf"
+}

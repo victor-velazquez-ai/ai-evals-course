@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1204,
+  "cost_usd": 5.634e-05,
+  "input_tokens": 1207,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The answer says the current limit is unspecified, but the supplied active handbook passage says eligible employees may work remotely up to 3 days each week outside an applicable addendum. The cited 2-day limit is from a superseded document.\"}",
+  "output_tokens": 88,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": true
+    },
+    "reason": "The answer says the current limit is unspecified, but the supplied active handbook passage says eligible employees may work remotely up to 3 days each week outside an applicable addendum. The cited 2-day limit is from a superseded document.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e5ee9ea6ad3389b9ccd0a1bc0f94b598f68b73702bee3c365ef2303a343f2f28",
+  "response_id": "resp_0aa16ec6b6b31098016b1087fcf03487d18bf09a04f672a218"
+}

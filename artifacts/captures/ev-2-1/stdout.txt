@@ -2,4 +2,4 @@ ev-2-1 · OFFLINE · cálculo determinista
 Codificación abierta: 24 observaciones
 Códigos distintos: 3
 La evidencia apunta al evento exacto; aún no hay KPI.
-Duración: 0.032s
+Duración: 0.036s

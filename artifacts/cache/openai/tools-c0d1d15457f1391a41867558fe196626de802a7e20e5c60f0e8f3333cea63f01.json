@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001065,
+  "input_tokens": 650,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"status_reported\",\"customer_message\":\"Saturday delivery is not available on this shipment’s lane. The current ETA remains Monday, December 7, 2026, 8:00 a.m.–12:00 p.m. CT, which is within the site’s weekday receiving hours. I have not changed the delivery appointment.\"}",
+      "call_id": "call_c9ff4c630c8e47c280804d8e29442365",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 83,
+  "reasoning_tokens": 0,
+  "request_hash": "c0d1d15457f1391a41867558fe196626de802a7e20e5c60f0e8f3333cea63f01",
+  "response_id": "resp_0783bb9cd053d9a4016b108465a5b487d18fadc3d38e2ce6e5"
+}

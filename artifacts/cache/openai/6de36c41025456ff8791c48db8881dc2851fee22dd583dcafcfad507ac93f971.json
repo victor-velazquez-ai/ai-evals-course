@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 2426,
+  "cost_usd": 0.00012056,
+  "input_tokens": 2429,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"q17\",\"winner\":\"B\",\"reason_code\":\"A contradicts the approved schedule; the gold passage specifies 7 years, which B states correctly.\"},{\"id\":\"q18\",\"winner\":\"tie\",\"reason_code\":\"Both correctly identify Compliance as the VEN-DD owner; B's extra citation does not change the answer.\"},{\"id\":\"q23\",\"winner\":\"tie\",\"reason_code\":\"Both correctly state the 2026 full-time PTO allowance is 18 days.\"},{\"id\":\"q24\",\"winner\":\"B\",\"reason_code\":\"B gives the current 3-day limit; A omits the answer, and B's cited older policy does not support its claim about the current limit.\"},{\"id\":\"q25\",\"winner\":\"B\",\"reason_code\":\"B directly states Friday is normally onsite and identifies the required form and approval; A is less specific and omits the form number.\"}]}",
+  "output_tokens": 192,
+  "parsed": {
+    "results": [
+      {
+        "id": "q17",
+        "reason_code": "A contradicts the approved schedule; the gold passage specifies 7 years, which B states correctly.",
+        "winner": "B"
+      },
+      {
+        "id": "q18",
+        "reason_code": "Both correctly identify Compliance as the VEN-DD owner; B's extra citation does not change the answer.",
+        "winner": "tie"
+      },
+      {
+        "id": "q23",
+        "reason_code": "Both correctly state the 2026 full-time PTO allowance is 18 days.",
+        "winner": "tie"
+      },
+      {
+        "id": "q24",
+        "reason_code": "B gives the current 3-day limit; A omits the answer, and B's cited older policy does not support its claim about the current limit.",
+        "winner": "B"
+      },
+      {
+        "id": "q25",
+        "reason_code": "B directly states Friday is normally onsite and identifies the required form and approval; A is less specific and omits the form number.",
+        "winner": "B"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6de36c41025456ff8791c48db8881dc2851fee22dd583dcafcfad507ac93f971",
+  "response_id": "resp_00c7f1645abd0239016b10887c3b2087d19f1fb8d718e99eb6"
+}

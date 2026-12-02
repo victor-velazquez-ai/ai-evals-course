@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001254,
+  "input_tokens": 934,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"documents_pending\",\"customer_message\":\"The shipment remains on hold at the Phoenix terminal. We’ve requested the temperature log and seal record needed to assess the excursion and determine disposition. Those records are pending; no disposition decision has been made.\"}",
+      "call_id": "call_6adbe231a3d848f8aca50fee0dde5307",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 64,
+  "reasoning_tokens": 0,
+  "request_hash": "684f7f8a409aecca9fbdf660448acc233c0d6075f7bb8cd154101dad77115fae",
+  "response_id": "resp_09e715168b6b9b83016b1084216eb887d18102b1e85dae95e3"
+}

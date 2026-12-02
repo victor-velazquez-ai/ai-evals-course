@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001871,
+  "input_tokens": 701,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"La checklist técnica está en IT-OFF-5. Para instrucciones, contacta a HR/People Operations; IT usa la checklist para desactivar cuentas, conciliar dispositivos y completar el manejo técnico.\",\"claims\":[{\"text\":\"La checklist técnica para el manejo del laptop durante la salida está en IT-OFF-5.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012\"}]},{\"text\":\"People Operations coordina las instrucciones, e IT usa la checklist para desactivar cuentas, conciliar dispositivos y completar el manejo técnico.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":4,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012\"}]}]}",
+  "output_tokens": 234,
+  "parsed": {
+    "answer": "La checklist técnica está en IT-OFF-5. Para instrucciones, contacta a HR/People Operations; IT usa la checklist para desactivar cuentas, conciliar dispositivos y completar el manejo técnico.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+          }
+        ],
+        "text": "La checklist técnica para el manejo del laptop durante la salida está en IT-OFF-5."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 4,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+          }
+        ],
+        "text": "People Operations coordina las instrucciones, e IT usa la checklist para desactivar cuentas, conciliar dispositivos y completar el manejo técnico."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "fd528f59119524486515fa0466472f3867708b8436c6a2741b00de7c60018669",
+  "response_id": "resp_0fb79ae6052b884f016b1083edea1487d19be1a2ce282974f1"
+}

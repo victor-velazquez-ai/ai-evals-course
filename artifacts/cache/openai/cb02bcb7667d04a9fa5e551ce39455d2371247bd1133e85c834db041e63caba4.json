@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001724,
+  "input_tokens": 509,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto autorizado no especifica el importe de la prima dental de 2026. Indica que las solicitudes con fecha efectiva actual deben evaluarse conforme al manual NSH-HR-101 vigente y a cualquier anexo actual aplicable.\",\"claims\":[{\"text\":\"El contexto no proporciona el importe de la prima dental de 2026.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101-2025\",\"revision\":\"2025.4\",\"page\":5,\"span_id\":\"northstar-health:NSH-HR-101-2025:2025.4:719089cd220d:0012\"}]},{\"text\":\"Las solicitudes con fecha efectiva actual deben evaluarse conforme a NSH-HR-101 y a un anexo vigente, si corresponde.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101-2025\",\"revision\":\"2025.4\",\"page\":5,\"span_id\":\"northstar-health:NSH-HR-101-2025:2025.4:719089cd220d:0012\"}]}]}",
+  "output_tokens": 243,
+  "parsed": {
+    "answer": "El contexto autorizado no especifica el importe de la prima dental de 2026. Indica que las solicitudes con fecha efectiva actual deben evaluarse conforme al manual NSH-HR-101 vigente y a cualquier anexo actual aplicable.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-2025",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2025.4",
+            "span_id": "northstar-health:NSH-HR-101-2025:2025.4:719089cd220d:0012"
+          }
+        ],
+        "text": "El contexto no proporciona el importe de la prima dental de 2026."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101-2025",
+            "page": 5,
+            "ref": "S1",
+            "revision": "2025.4",
+            "span_id": "northstar-health:NSH-HR-101-2025:2025.4:719089cd220d:0012"
+          }
+        ],
+        "text": "Las solicitudes con fecha efectiva actual deben evaluarse conforme a NSH-HR-101 y a un anexo vigente, si corresponde."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "cb02bcb7667d04a9fa5e551ce39455d2371247bd1133e85c834db041e63caba4",
+  "response_id": "resp_0f7057bfbbd38ab0016b1083f3c68887d1a0e9edc3472411eb"
+}

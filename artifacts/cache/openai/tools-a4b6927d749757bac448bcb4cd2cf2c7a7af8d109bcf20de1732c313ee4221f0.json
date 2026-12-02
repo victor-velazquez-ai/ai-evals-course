@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001408,
+  "input_tokens": 828,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"claim_opened\",\"customer_message\":\"We traced the shipment records: 3 of 4 skids (18 of 24 display racks) were delivered and the delivery was refused as partial. The missing fourth skid was last scanned at the Salt Lake City cross-dock on November 29 at 10:10 PM MT. We opened carrier claim CLM-4107 to trace the missing skid. No credit has been proposed or issued; the invoice remains open while the trace is underway.\"}",
+      "call_id": "call_58be8d29272a4b9dbd67c440be68c94f",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 116,
+  "reasoning_tokens": 0,
+  "request_hash": "a4b6927d749757bac448bcb4cd2cf2c7a7af8d109bcf20de1732c313ee4221f0",
+  "response_id": "resp_0b6fc571bd36eb47016b10842b9efc87d1b855a574b9cdb4db"
+}

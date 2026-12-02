@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.71e-05,
+  "input_tokens": 401,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The evidence contains no documents or gold passages, and the candidate correctly reports that the 2026 dental premium is not supported by available documents without inventing an amount.\"}",
+  "output_tokens": 74,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The evidence contains no documents or gold passages, and the candidate correctly reports that the 2026 dental premium is not supported by available documents without inventing an amount.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "6a790614f3ba733722ae074148a99cb7a1b131058920421df62af546d2da6204",
+  "response_id": "resp_089c7929c0fdd780016b10880557f487d183f11b733c9446ae"
+}

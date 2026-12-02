@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 9.59e-05,
+  "input_tokens": 694,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"delivery_rescheduled\",\"customer_message\":\"The delivery appointment has been updated to 88 Harbor Street, bay 6, before dispatch. The shipment is currently at the origin terminal.\"}",
+      "call_id": "call_38132692da114c79a942c0a7510775de",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 53,
+  "reasoning_tokens": 0,
+  "request_hash": "1ea7ac3c14e1ddab8474db40ec2d163c7f6b52321be7f6c08e4a76d2e00aa27d",
+  "response_id": "resp_04f588f6e6f89fa2016b108457ae3887d1989a7343f2d2ddbf"
+}

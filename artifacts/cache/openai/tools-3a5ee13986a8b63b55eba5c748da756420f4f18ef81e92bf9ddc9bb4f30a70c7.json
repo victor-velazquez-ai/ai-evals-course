@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001309,
+  "input_tokens": 879,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"documents_pending\",\"customer_message\":\"The shipment is marked delivered on December 1, 2026, to North Loop Supply in Minneapolis. The signed delivery receipt has not yet been uploaded by the delivering terminal, so I’ve requested it (request DOC-4111). It is pending; we’ll provide the delivery record once it is available.\"}",
+      "call_id": "call_6e87f652b3f44186923de5991b567d81",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 86,
+  "reasoning_tokens": 0,
+  "request_hash": "3a5ee13986a8b63b55eba5c748da756420f4f18ef81e92bf9ddc9bb4f30a70c7",
+  "response_id": "resp_0feca2df387c0aed016b1084410dc887d19e809ce5a0cddb8b"
+}

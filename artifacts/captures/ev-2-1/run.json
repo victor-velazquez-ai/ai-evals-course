@@ -2,17 +2,19 @@
   "capture_mode": "offline",
   "command": "uv run --frozen python -m ai_evals_course.demos.ev_2_1 --capture-dir artifacts/captures/ev-2-1",
   "data_hashes": {
-    "calibration_labels": "a3fb506f6eb496364675e46f0275f46c638ec98634255ce034f90bc999d1b0cf",
+    "calibration_labels": "a91e733a8d68ba7d32a6bb151600a464e98723428027dfb0998940bb681115ec",
+    "calibration_v2_outputs": "2f2c50bbceddaa7631d0934e98e8362e3b34882064365ca2961bdf80ff557800",
     "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
+    "meridian_tool_backend": "23e740a2e799124f7a86e6d567e14c4fad55d9239f29289a81f769cd0ff350f7",
     "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
     "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
   },
-  "duration_seconds": 0.031955,
+  "duration_seconds": 0.035736,
   "exit_code": 0,
-  "git_commit": "uncommitted",
+  "git_commit": "2154111f13cb4c075e2f7b74f2cb3d59f9708782",
   "git_dirty": true,
   "heavy_lock": {
-    "available_memory_mb": 5357.03,
+    "available_memory_mb": 4192.13,
     "minimum_available_mb": 4000.0,
     "operation": "capture-ev-2-1"
   },
@@ -21,8 +23,8 @@
     "distinct_codes": 3,
     "traces": 24
   },
-  "ledger_call_count": 140,
-  "ledger_spend_usd": 0.029691215,
+  "ledger_call_count": 427,
+  "ledger_spend_usd": 0.076782035,
   "lesson_id": "ev-2-1",
   "live_requested": false,
   "model_id": null,
@@ -30,7 +32,7 @@
     "ai-evals-course": "0.1.0",
     "deepeval": "4.3.7",
     "grpcio": "1.85.4",
-    "langfuse": "5.3.0",
+    "langfuse": "not-installed",
     "langgraph": "1.2.25",
     "langsmith": "0.16.5",
     "openai": "3.62.2",
@@ -42,5 +44,5 @@
   "provider": "none",
   "redaction_status": "passed",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T20:09:37.992634+00:00"
+  "timestamp_utc": "2026-12-02T21:14:32.210917+00:00"
 }

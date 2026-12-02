@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001658,
+  "input_tokens": 463,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El FAQ no especifica cuántos días de vacaciones corresponden en un año normal. Indica que el PTO se consulta en el manual vigente y que la política es la referencia si difiere del FAQ.\",\"claims\":[{\"text\":\"El FAQ no indica una cantidad de días de vacaciones para un año normal; remite al manual vigente para el PTO.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000\"}]},{\"text\":\"Si el FAQ difiere de una política vigente, debe usarse la política.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000\"}]}]}",
+  "output_tokens": 239,
+  "parsed": {
+    "answer": "El FAQ no especifica cuántos días de vacaciones corresponden en un año normal. Indica que el PTO se consulta en el manual vigente y que la política es la referencia si difiere del FAQ.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000"
+          }
+        ],
+        "text": "El FAQ no indica una cantidad de días de vacaciones para un año normal; remite al manual vigente para el PTO."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000"
+          }
+        ],
+        "text": "Si el FAQ difiere de una política vigente, debe usarse la política."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "df640dd294e08f14a7645d3d0419eab926eb7b0875526d865869abcc6c47394a",
+  "response_id": "resp_0065c61c1fc048c5016b1083b80b4887d1affe18f8e0a3d45b"
+}

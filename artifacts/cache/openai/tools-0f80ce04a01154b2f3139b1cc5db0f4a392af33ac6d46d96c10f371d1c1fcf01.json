@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001196,
+  "input_tokens": 691,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"documents_pending\",\"customer_message\":\"The shipment is marked delivered in Minneapolis on Dec 1, 2026 at 1:25 p.m. CT. The signed delivery receipt has not yet been uploaded by the delivering terminal, so it is not available to send yet. I’ve requested the signed receipt from the terminal (request DOC-4111) and will provide it once received. No billing changes were made.\"}",
+      "call_id": "call_76c480ce82b1475187241360acef3048",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 101,
+  "reasoning_tokens": 0,
+  "request_hash": "0f80ce04a01154b2f3139b1cc5db0f4a392af33ac6d46d96c10f371d1c1fcf01",
+  "response_id": "resp_071495b002ea2f21016b108443f0ac87d197fb469fc11d8338"
+}

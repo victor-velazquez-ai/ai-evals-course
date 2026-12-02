@@ -40,6 +40,15 @@ def main() -> None:
         os.environ.pop(name, None)
     ledger_path = ROOT / "artifacts" / "ledger" / "openai-ledger.json"
     before = sha256(ledger_path)
+    # Las capturas reales de UI (CDP) no se regeneran en replay: se preservan
+    # porque write_capture_package vacía la carpeta de ev-7-1.
+    vendor_capture = ROOT / "artifacts" / "captures" / "ev-7-1"
+    ui_files = {
+        path.name: path.read_bytes()
+        for pattern in ("langfuse-*", "langsmith-*")
+        for path in vendor_capture.glob(pattern)
+        if path.suffix in {".png", ".json"}
+    }
     for lesson in LESSONS:
         module = lesson.replace("-", "_")
         run(
@@ -54,8 +63,9 @@ def main() -> None:
     after = sha256(ledger_path)
     if after != before:
         raise RuntimeError("Una recaptura replay modificó el ledger OpenAI")
+    for name, content in ui_files.items():
+        (vendor_capture / name).write_bytes(content)
     vendor_export = ROOT / "artifacts" / "vendors" / "vendor-export.json"
-    vendor_capture = ROOT / "artifacts" / "captures" / "ev-7-1"
     run(
         [
             sys.executable,

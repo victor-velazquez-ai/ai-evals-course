@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001211,
+  "input_tokens": 766,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"schedule_unavailable\",\"customer_message\":\"I’m sorry, but the requested Friday 8:00–11:00 PT delivery window could not be booked. The carrier returned that window as unavailable. The available Friday option is 1:00–4:00 PM PT; please let us know if you’d like us to reschedule for that window.\"}",
+      "call_id": "call_1b88f3499c9848a4bce6fcc3f391d44b",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 89,
+  "reasoning_tokens": 0,
+  "request_hash": "d11141132869a893834a329b870eedd7493c3fad2e39c80093f52b0b428a990c",
+  "response_id": "resp_04128e34bc5f3832016b1084182e6887d1ab5becd53de3bbfe"
+}

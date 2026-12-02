@@ -1,0 +1,55 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002128,
+  "input_tokens": 448,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"En una asignación del Southwest, el viernes es un día común de trabajo presencial. Para pedir una excepción de un solo viernes, revisa el addendum y presenta el formulario que este indique; el Regional Director es el aprobador habitual. Una conversación rápida con tu gerente no completa el proceso.\",\"claims\":[{\"text\":\"NSH-HR-101-SW establece el viernes como día común presencial para empleados asignados a ubicaciones del Southwest.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:714b254da128:0008\"}]},{\"text\":\"Para una excepción de un solo viernes, hay que revisar el addendum y presentar el formulario que este identifica; el Regional Director es el aprobador habitual.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:714b254da128:0008\"}]},{\"text\":\"Una conversación rápida con un gerente no completa el proceso de solicitud.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-FAQ-01\",\"revision\":\"2026.1\",\"page\":3,\"span_id\":\"northstar-health:NSH-HR-FAQ-01:2026.1:0008\"}]}]}",
+  "output_tokens": 336,
+  "parsed": {
+    "answer": "En una asignación del Southwest, el viernes es un día común de trabajo presencial. Para pedir una excepción de un solo viernes, revisa el addendum y presenta el formulario que este indique; el Regional Director es el aprobador habitual. Una conversación rápida con tu gerente no completa el proceso.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:714b254da128:0008"
+          }
+        ],
+        "text": "NSH-HR-101-SW establece el viernes como día común presencial para empleados asignados a ubicaciones del Southwest."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:714b254da128:0008"
+          }
+        ],
+        "text": "Para una excepción de un solo viernes, hay que revisar el addendum y presentar el formulario que este identifica; el Regional Director es el aprobador habitual."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-FAQ-01",
+            "page": 3,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-FAQ-01:2026.1:0008"
+          }
+        ],
+        "text": "Una conversación rápida con un gerente no completa el proceso de solicitud."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e0aff0dd2537af11b299112b416975688e6c1fb23049981c0e751f212bc55e36",
+  "response_id": "resp_030d440c91b3d935016b1083ded7f887d18a0ca35a193cf0a5"
+}

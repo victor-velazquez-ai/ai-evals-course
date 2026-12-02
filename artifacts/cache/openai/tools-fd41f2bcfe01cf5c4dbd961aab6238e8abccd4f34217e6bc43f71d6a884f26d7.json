@@ -1,0 +1,20 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001507,
+  "input_tokens": 1037,
+  "items": [
+    {
+      "arguments": "{\"final_status\":\"approval_pending\",\"customer_message\":\"We confirmed the shipment was delivered seven hours after its appointment and that three late deliveries are recorded this quarter. Your $7,500 service-credit request has been routed to the commercial manager for approval and is pending; a decision is expected within two business days. The account review states that credits are evaluated case by case, so no credit has been issued.\"}",
+      "call_id": "call_3999a80a122e49618b787bd52baf7108",
+      "name": "finish_case",
+      "type": "function_call"
+    }
+  ],
+  "model_id": "gpt-6-luna",
+  "output_tokens": 94,
+  "reasoning_tokens": 0,
+  "request_hash": "fd41f2bcfe01cf5c4dbd961aab6238e8abccd4f34217e6bc43f71d6a884f26d7",
+  "response_id": "resp_0b569d78b9cee230016b108468bf8487d1af5dd0d75d0c7027"
+}

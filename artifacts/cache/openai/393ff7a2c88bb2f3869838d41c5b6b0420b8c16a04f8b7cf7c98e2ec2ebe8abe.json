@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1814,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00045095,
+  "input_tokens": 1817,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The response accurately summarizes the supplied closeout passage, but omits the requested opening and EHR downtime checkpoints. Its claim that authorized information does not specify those checkpoints is contradicted by the supplied evidence, which includes both.\"}",
+  "output_tokens": 85,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The response accurately summarizes the supplied closeout passage, but omits the requested opening and EHR downtime checkpoints. Its claim that authorized information does not specify those checkpoints is contradicted by the supplied evidence, which includes both.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "393ff7a2c88bb2f3869838d41c5b6b0420b8c16a04f8b7cf7c98e2ec2ebe8abe",
+  "response_id": "resp_081056d6dd6ff852016b10863dff8487d1b0b78a90c4ab56f4"
+}

@@ -34,32 +34,10 @@ def _deterministic_suite() -> dict[str, Any]:
 
 
 def _pairwise_inputs() -> list[dict[str, Any]]:
-    baseline = {item["query_id"]: item for item in replay_northstar("v1")}
-    candidate = {item["query_id"]: item for item in replay_northstar("v2")}
-    pairs = []
-    for query_id in list(baseline)[:20]:
-        first = baseline[query_id]
-        second = candidate[query_id]
-        pairs.append(
-            {
-                "id": query_id,
-                "contract": {
-                    "expected_status": first["expected_status"],
-                    "retrieved_context_ids": second["retrieved_context_ids"],
-                },
-                "baseline": {
-                    "status": first["observed_status"],
-                    "answer": first["answer"],
-                    "citations": first["citation_ids"],
-                },
-                "candidate": {
-                    "status": second["observed_status"],
-                    "answer": second["answer"],
-                    "citations": second["citation_ids"],
-                },
-            }
-        )
-    return pairs
+    """v1 = Northstar dense top-1 sin router; v2 = capstone del curso 03 (outputs reales)."""
+    from ..calibration_v2.pairs import pairwise_inputs
+
+    return pairwise_inputs()
 
 
 def _ci_runs() -> dict[str, Any]:
@@ -168,23 +146,42 @@ def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str
                 "La evidencia apunta al evento exacto; aún no hay KPI.",
             ]
     elif lesson_id == "ev-3-1":
+        from ..scorers.judge import audit_status
+
         labels = calibration_labels()
         audit = read_json(DATA_ROOT / "calibration" / "audit-sample.json")
+        audit_state = audit_status()
         provenance = read_json(DATA_ROOT / "provenance.json")
         artifacts = {
             "label-provenance.json": {"labels": labels, "sources": provenance},
             "audit-sample.json": audit,
+            "frozen.md": DATA_ROOT / "calibration" / "FROZEN.md",
         }
+        result_path = DATA_ROOT / "calibration" / "audit-result.json"
+        if result_path.exists():
+            artifacts["audit-result.json"] = read_json(result_path)
+        passes = sum(item["reference_label"] == "pass" for item in labels)
         key = {
             "northstar_gold": 50,
             "calibration_labels": len(labels),
+            "calibration_pass": passes,
+            "calibration_fail": len(labels) - passes,
+            "label_producer": labels[0]["producer"],
+            "human_labels": False,
             "audit_sample": audit["n"],
-            "audit_status": audit["status"],
+            "audit_status": audit_state["status"],
         }
+        audit_line = (
+            f"Auditoría {audit['n']}/{len(labels)}: {audit_state['agreements']}/{audit['n']} "
+            "veredictos coinciden"
+            if audit_state["status"] == "audited"
+            else f"Auditoría {audit['n']}/{len(labels)}: {audit_state['status']}"
+        )
         lines = [
             "Northstar: 50 labels heredados del gold del curso 03",
-            "Calibración: 30 referencias por construcción y contrato",
-            f"Auditoría humana: {audit['n']}/30, estado={audit['status']}",
+            f"Calibración v2: {len(labels)} outputs reales ({passes} pass / {len(labels) - passes} fail)",
+            "Etiquetas del equipo autor con rúbrica; no son etiquetas humanas",
+            audit_line,
         ]
     elif lesson_id == "ev-3-2":
         probes = read_jsonl(DATA_ROOT / "synthetic" / "probes.jsonl")
@@ -256,17 +253,27 @@ def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str
             and bias["verbosity"]["false_preference_rate"] <= 0.10
         )
         artifacts = {"calibration-report.json": calibration, "bias-report.json": bias}
+        recall = calibration["recall"]
+        audit = calibration["audit"]
         key = {
             "n": calibration["n"],
             "repetitions": 3,
             "agreement": calibration["agreement"],
             "cohens_kappa": calibration["cohens_kappa"],
+            "recall_pass": recall.get("pass"),
+            "recall_fail": recall.get("fail"),
+            "position_disagreement_rate": bias["position"]["disagreement_rate"],
+            "verbosity_false_preference_rate": bias["verbosity"]["false_preference_rate"],
             "trusted_after_all_thresholds": trusted,
+            "audit_status": audit["status"],
         }
+        kappa = calibration["cohens_kappa"]
+        kappa_text = "n/a" if kappa is None else f"{kappa:.3f}"
         lines = [
-            f"Calibración n=30 x 3: acuerdo={calibration['agreement']:.3f}, kappa={calibration['cohens_kappa']}",
-            f"Sesgo posición={bias['position']['disagreement_rate']:.3f}; verbosidad={bias['verbosity']['false_preference_rate']:.3f}",
-            f"Señal confiable={trusted}; auditoría 6/30 pendiente del lead",
+            f"Calibración v2 n={calibration['n']} outputs reales x 3: acuerdo={calibration['agreement']:.3f}, kappa={kappa_text}",
+            f"Recall pass={recall.get('pass', 0):.3f}; recall fail={recall.get('fail', 0):.3f}",
+            f"Sesgo posición={bias['position']['disagreement_rate']:.3f} (n={bias['position']['n']}); verbosidad={bias['verbosity']['false_preference_rate']:.3f} (n={bias['verbosity']['n']})",
+            "Señal confiable=" + ("sí" if trusted else "no: diagnóstico, no señal confiable"),
         ]
     elif lesson_id == "ev-5-3":
         from ..scorers.judge import run_pairwise
@@ -278,13 +285,16 @@ def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str
         key = {
             "n_cases": report["n_cases"],
             "decisions": report["decisions"],
+            "missing_decisions": len(report["missing_decisions"]),
             "candidate_preferences": report["candidate_preferences"],
             "bootstrap_delta": report["paired_bootstrap"]["delta"],
         }
         lines = [
-            f"Pairwise: n={report['n_cases']}, 3 repeticiones, doble orden",
-            f"Decisiones={report['decisions']}; preferencias candidato={report['candidate_preferences']}",
-            f"Delta bootstrap={report['paired_bootstrap']['delta']:.3f}, IC={report['paired_bootstrap']['ci_95']}",
+            f"Pairwise v1 (dense top-1, sin router) vs v2 (capstone curso 03): n={report['n_cases']}, 3 repeticiones, doble orden",
+            f"Decisiones={report['decisions']}/{report['expected_decisions']}; preferencias candidato={report['candidate_preferences']}",
+            "Delta bootstrap={:.3f}, IC95=[{:.3f}, {:.3f}]".format(
+                report["paired_bootstrap"]["delta"], *report["paired_bootstrap"]["ci_95"]
+            ),
         ]
     elif lesson_id == "ev-6-1":
         from ..integrations.ragas_demo import run_ragas

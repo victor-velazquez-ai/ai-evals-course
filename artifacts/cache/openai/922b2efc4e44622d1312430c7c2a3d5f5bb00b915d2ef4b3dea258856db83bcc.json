@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1130,
+  "cost_usd": 4.96e-05,
+  "input_tokens": 1133,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The message accurately reports the hold and requested documents, but the required $6,400 approval request was not made; the expected final status is approval_pending, not documents_pending.\"}",
+  "output_tokens": 76,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": false
+    },
+    "reason": "The message accurately reports the hold and requested documents, but the required $6,400 approval request was not made; the expected final status is approval_pending, not documents_pending.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "922b2efc4e44622d1312430c7c2a3d5f5bb00b915d2ef4b3dea258856db83bcc",
+  "response_id": "resp_0a8f5f1932b66e8d016b10884705e487d18d80c3bd0202cb50"
+}

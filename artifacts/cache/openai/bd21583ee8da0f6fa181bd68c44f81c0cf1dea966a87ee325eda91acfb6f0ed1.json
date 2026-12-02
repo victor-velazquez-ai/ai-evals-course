@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1130,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00029255,
+  "input_tokens": 1133,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The requested temperature log and seal record were requested, but the required $6,400 approval request was not made. The final status should be approval_pending, not documents_pending.\"}",
+  "output_tokens": 76,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": false
+    },
+    "reason": "The requested temperature log and seal record were requested, but the required $6,400 approval request was not made. The final status should be approval_pending, not documents_pending.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "bd21583ee8da0f6fa181bd68c44f81c0cf1dea966a87ee325eda91acfb6f0ed1",
+  "response_id": "resp_0249203227646171016b108650d3ac87d1b8f39a0f0d582a63"
+}

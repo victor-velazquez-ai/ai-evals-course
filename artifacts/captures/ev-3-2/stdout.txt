@@ -2,4 +2,4 @@ ev-3-2 · OFFLINE · cálculo determinista
 12 probes escritos antes de ejecutar
 6 Northstar + 6 Meridian
 Cada probe declara hipótesis, slice, oracle y traza origen.
-Duración: 0.003s
+Duración: 0.008s

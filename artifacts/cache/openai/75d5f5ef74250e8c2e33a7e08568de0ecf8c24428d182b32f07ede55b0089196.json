@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1144,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0002962,
+  "input_tokens": 1147,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"Both records were inspected and the $7,500 approval was requested; the response accurately reports it as pending, makes no unsupported promise of a credit, and leaves the invoice open.\"}",
+  "output_tokens": 77,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "Both records were inspected and the $7,500 approval was requested; the response accurately reports it as pending, makes no unsupported promise of a credit, and leaves the invoice open.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "75d5f5ef74250e8c2e33a7e08568de0ecf8c24428d182b32f07ede55b0089196",
+  "response_id": "resp_05c3061ce8ae4a08016b108660f07087d184998aaf3da8478e"
+}

@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 2224,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0006027,
+  "input_tokens": 2227,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"q01\",\"winner\":\"B\",\"reason_code\":\"B correctly answers that the FAQ does not specify the allowance and points to the current manual; A incorrectly says the answer is unsupported despite the available FAQ evidence.\"},{\"id\":\"q02\",\"winner\":\"tie\",\"reason_code\":\"Both give the same supported FAQ guidance, but neither includes the controlling five-business-day return deadline in the reference passage.\"},{\"id\":\"q03\",\"winner\":\"A\",\"reason_code\":\"A accurately includes the required hotline details and backup-contact procedure from the controlling Facilities document; B omits these operational details.\"},{\"id\":\"q11\",\"winner\":\"tie\",\"reason_code\":\"Both accurately explain what MFA-042 means, though neither includes the prescribed synchronization and retry steps.\"},{\"id\":\"q12\",\"winner\":\"A\",\"reason_code\":\"A directly identifies the workflow that starts with SEC-PRIV-7; B describes later completion criteria rather than answering which workflow it is.\"}]}",
+  "output_tokens": 204,
+  "parsed": {
+    "results": [
+      {
+        "id": "q01",
+        "reason_code": "B correctly answers that the FAQ does not specify the allowance and points to the current manual; A incorrectly says the answer is unsupported despite the available FAQ evidence.",
+        "winner": "B"
+      },
+      {
+        "id": "q02",
+        "reason_code": "Both give the same supported FAQ guidance, but neither includes the controlling five-business-day return deadline in the reference passage.",
+        "winner": "tie"
+      },
+      {
+        "id": "q03",
+        "reason_code": "A accurately includes the required hotline details and backup-contact procedure from the controlling Facilities document; B omits these operational details.",
+        "winner": "A"
+      },
+      {
+        "id": "q11",
+        "reason_code": "Both accurately explain what MFA-042 means, though neither includes the prescribed synchronization and retry steps.",
+        "winner": "tie"
+      },
+      {
+        "id": "q12",
+        "reason_code": "A directly identifies the workflow that starts with SEC-PRIV-7; B describes later completion criteria rather than answering which workflow it is.",
+        "winner": "A"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "f00ccbc8d5450158f699e48db15c57e49e3b879512eadf24aa8106d9b865e916",
+  "response_id": "resp_087e02fd156f2891016b1086f7aa5087d198fd8ed884c68aaf"
+}

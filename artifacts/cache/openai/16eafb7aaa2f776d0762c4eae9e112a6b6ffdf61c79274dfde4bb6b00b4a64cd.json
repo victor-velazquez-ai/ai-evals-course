@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001595,
+  "input_tokens": 480,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"El contexto no especifica la asignación de PTO de Pinebridge. Solo indica que el manual establece reglas generales de PTO y que otros documentos o la legislación aplicable pueden imponer requisitos distintos.\",\"claims\":[{\"text\":\"El contexto no especifica la asignación de PTO de Pinebridge.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000\"}]},{\"text\":\"El manual establece reglas generales de PTO, pero otros documentos o la legislación aplicable pueden crear requisitos no incluidos en él.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-HR-101\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000\"}]}]}",
+  "output_tokens": 223,
+  "parsed": {
+    "answer": "El contexto no especifica la asignación de PTO de Pinebridge. Solo indica que el manual establece reglas generales de PTO y que otros documentos o la legislación aplicable pueden imponer requisitos distintos.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000"
+          }
+        ],
+        "text": "El contexto no especifica la asignación de PTO de Pinebridge."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-HR-101",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-HR-101:2026.1:4d78b37dcce6:0000"
+          }
+        ],
+        "text": "El manual establece reglas generales de PTO, pero otros documentos o la legislación aplicable pueden crear requisitos no incluidos en él."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "16eafb7aaa2f776d0762c4eae9e112a6b6ffdf61c79274dfde4bb6b00b4a64cd",
+  "response_id": "resp_03a375d42b0259be016b1083fc031087d197f299ff6a3bf8a4"
+}

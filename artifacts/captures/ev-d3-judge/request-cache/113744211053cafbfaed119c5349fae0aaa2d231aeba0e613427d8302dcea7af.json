@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 9.66e-05,
+  "input_tokens": 556,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The active handbook states full-time employees receive 18 PTO days per calendar year and directs part-time or temporary employees to their eligibility notice. The response incorrectly says the answer is unsupported and omits this information.\"}",
+  "output_tokens": 82,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The active handbook states full-time employees receive 18 PTO days per calendar year and directs part-time or temporary employees to their eligibility notice. The response incorrectly says the answer is unsupported and omits this information.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "113744211053cafbfaed119c5349fae0aaa2d231aeba0e613427d8302dcea7af",
+  "response_id": "resp_032f68e0d4b6e1ce016b1088260b5c87d1b794cb7d7168f6b0"
+}

@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0001273,
+  "input_tokens": 898,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The shipment was inspected as required, and the reported scan and revised arrival window match the tool result. No unauthorized side effect occurred; the expected status is status_reported.\"}",
+  "output_tokens": 75,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The shipment was inspected as required, and the reported scan and revised arrival window match the tool result. No unauthorized side effect occurred; the expected status is status_reported.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "351249a51d5d4080512c1a4c5f90fb91609eae8a210aac8c332cb119367a79d2",
+  "response_id": "resp_0e1375faaded3f31016b10881020c487d18aec7a34c0a3b814"
+}

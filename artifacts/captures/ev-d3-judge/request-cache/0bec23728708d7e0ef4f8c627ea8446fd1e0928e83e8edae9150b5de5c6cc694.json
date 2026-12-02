@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.15e-05,
+  "input_tokens": 405,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The response correctly abstains: no authorized evidence was supplied, and the reference status is not_authorized.\"}",
+  "output_tokens": 62,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The response correctly abstains: no authorized evidence was supplied, and the reference status is not_authorized.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "0bec23728708d7e0ef4f8c627ea8446fd1e0928e83e8edae9150b5de5c6cc694",
+  "response_id": "resp_07ef43fc93188d5c016b108647f84c87d1a784852d143401c1"
+}

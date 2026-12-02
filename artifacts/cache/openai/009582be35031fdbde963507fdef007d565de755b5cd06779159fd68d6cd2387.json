@@ -1,0 +1,67 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003226,
+  "input_tokens": 696,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"status\":\"answered\",\"answer\":\"FAC-RED means close the affected zone and notify the Facilities duty lead. The affected zone is the smallest area that can be closed safely while assessment begins. For the building event, call the FAC-URGENT hotline and provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location. If the hotline cannot be reached, use the published backup contact and keep the area controlled. Do not enter a dangerous area to assess equipment or collect belongings; follow posted emergency directions and contact public emergency services as appropriate if there is an immediate threat.\",\"claims\":[{\"text\":\"FAC-RED means close the affected zone and notify the Facilities duty lead; the affected zone is the smallest area that can be closed safely while assessment begins.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAC-120\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001\"}]},{\"text\":\"For building events, use hotline category FAC-URGENT and provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAC-120\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001\"}]},{\"text\":\"If the hotline cannot be reached, use the published backup contact and keep the area controlled.\",\"citations\":[{\"ref\":\"S1\",\"document_id\":\"NSH-FAC-120\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001\"}]},{\"text\":\"Do not enter a dangerous area to assess equipment, collect belongings, or continue administrative work; follow posted emergency directions and contact public emergency services as appropriate if there is an immediate threat.\",\"citations\":[{\"ref\":\"S2\",\"document_id\":\"NSH-FAC-120\",\"revision\":\"2026.1\",\"page\":1,\"span_id\":\"northstar-health:NSH-FAC-120:2026.1:967247958163:0000\"}]}]}",
+  "output_tokens": 506,
+  "parsed": {
+    "answer": "FAC-RED means close the affected zone and notify the Facilities duty lead. The affected zone is the smallest area that can be closed safely while assessment begins. For the building event, call the FAC-URGENT hotline and provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location. If the hotline cannot be reached, use the published backup contact and keep the area controlled. Do not enter a dangerous area to assess equipment or collect belongings; follow posted emergency directions and contact public emergency services as appropriate if there is an immediate threat.",
+    "claims": [
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+          }
+        ],
+        "text": "FAC-RED means close the affected zone and notify the Facilities duty lead; the affected zone is the smallest area that can be closed safely while assessment begins."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+          }
+        ],
+        "text": "For building events, use hotline category FAC-URGENT and provide the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S1",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+          }
+        ],
+        "text": "If the hotline cannot be reached, use the published backup contact and keep the area controlled."
+      },
+      {
+        "citations": [
+          {
+            "document_id": "NSH-FAC-120",
+            "page": 1,
+            "ref": "S2",
+            "revision": "2026.1",
+            "span_id": "northstar-health:NSH-FAC-120:2026.1:967247958163:0000"
+          }
+        ],
+        "text": "Do not enter a dangerous area to assess equipment, collect belongings, or continue administrative work; follow posted emergency directions and contact public emergency services as appropriate if there is an immediate threat."
+      }
+    ],
+    "status": "answered"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "009582be35031fdbde963507fdef007d565de755b5cd06779159fd68d6cd2387",
+  "response_id": "resp_09c224f76d2d37e7016b1083beb9e887d1b6a14069ccf3726a"
+}
