@@ -17,3 +17,11 @@ def block_network(request: pytest.FixtureRequest, monkeypatch: pytest.MonkeyPatc
 
     monkeypatch.setattr(socket, "create_connection", blocked)
     monkeypatch.setattr(socket.socket, "connect", blocked)
+
+
+def pytest_configure(config: pytest.Config) -> None:
+    """--basetemp=.cache/pytest (pyproject) no crea la carpeta padre en un clon limpio."""
+    import pathlib
+
+    if config.option.basetemp:
+        pathlib.Path(config.option.basetemp).parent.mkdir(parents=True, exist_ok=True)
