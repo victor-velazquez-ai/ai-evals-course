@@ -1,0 +1,106 @@
+{
+  "demo_passed": {
+    "v1": true,
+    "v2": true
+  },
+  "demo_query_id": "q03",
+  "suite": {
+    "v1": {
+      "by_slice": {
+        "acl_negative": {
+          "n": 4,
+          "pass_rate": 0.0
+        },
+        "ambiguous_underspecified": {
+          "n": 5,
+          "pass_rate": 1.0
+        },
+        "exact_code_form_id": {
+          "n": 6,
+          "pass_rate": 1.0
+        },
+        "long_manual_synthesis": {
+          "n": 5,
+          "pass_rate": 1.0
+        },
+        "near_domain_out_of_corpus": {
+          "n": 5,
+          "pass_rate": 0.0
+        },
+        "revision_addendum_confuser": {
+          "n": 6,
+          "pass_rate": 1.0
+        },
+        "table_cell": {
+          "n": 6,
+          "pass_rate": 1.0
+        },
+        "tenant_negative": {
+          "n": 3,
+          "pass_rate": 0.0
+        },
+        "vocabulary_mismatch": {
+          "n": 10,
+          "pass_rate": 0.9
+        }
+      },
+      "failed": 13,
+      "failure_reasons": {
+        "citation_outside_context": 1,
+        "citation_unknown": 1,
+        "status_mismatch": 12
+      },
+      "n": 50,
+      "pass_rate": 0.74,
+      "passed": 37
+    },
+    "v2": {
+      "by_slice": {
+        "acl_negative": {
+          "n": 4,
+          "pass_rate": 1.0
+        },
+        "ambiguous_underspecified": {
+          "n": 5,
+          "pass_rate": 1.0
+        },
+        "exact_code_form_id": {
+          "n": 6,
+          "pass_rate": 0.8333333333333334
+        },
+        "long_manual_synthesis": {
+          "n": 5,
+          "pass_rate": 1.0
+        },
+        "near_domain_out_of_corpus": {
+          "n": 5,
+          "pass_rate": 1.0
+        },
+        "revision_addendum_confuser": {
+          "n": 6,
+          "pass_rate": 1.0
+        },
+        "table_cell": {
+          "n": 6,
+          "pass_rate": 1.0
+        },
+        "tenant_negative": {
+          "n": 3,
+          "pass_rate": 1.0
+        },
+        "vocabulary_mismatch": {
+          "n": 10,
+          "pass_rate": 1.0
+        }
+      },
+      "failed": 1,
+      "failure_reasons": {
+        "citation_outside_context": 1,
+        "citation_unknown": 1
+      },
+      "n": 50,
+      "pass_rate": 0.98,
+      "passed": 49
+    }
+  }
+}

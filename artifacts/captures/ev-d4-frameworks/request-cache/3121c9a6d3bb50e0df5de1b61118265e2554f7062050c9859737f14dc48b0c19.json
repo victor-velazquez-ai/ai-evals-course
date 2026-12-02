@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1270,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00033505,
+  "input_tokens": 1273,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context directly identifies the internal technical offboarding checklist as IT-OFF-5, says IT administrators use it after an authorized People Operations event, and distinguishes it from the employee-facing return process in NSH-IT-220. This supports the answer's key information about where the checklist is and when it is used, though some detailed checklist contents in the answer are not stated in the context.\",\"verdict\":1}",
+  "output_tokens": 98,
+  "parsed": {
+    "reason": "The context directly identifies the internal technical offboarding checklist as IT-OFF-5, says IT administrators use it after an authorized People Operations event, and distinguishes it from the employee-facing return process in NSH-IT-220. This supports the answer's key information about where the checklist is and when it is used, though some detailed checklist contents in the answer are not stated in the context.",
+    "verdict": 1
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "3121c9a6d3bb50e0df5de1b61118265e2554f7062050c9859737f14dc48b0c19",
+  "response_id": "resp_0ca1ea1cec682d18016b1076ed07b487d1821b47bf0b572ca9"
+}

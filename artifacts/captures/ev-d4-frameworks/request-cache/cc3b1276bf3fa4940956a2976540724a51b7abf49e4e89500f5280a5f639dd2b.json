@@ -1,0 +1,19 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.06e-05,
+  "input_tokens": 456,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"The checklist guides Information Technology through the technical closeout of a worker's access.\",\"The checklist guides Information Technology through the technical closeout of a worker's assigned equipment.\"]}",
+  "output_tokens": 50,
+  "parsed": {
+    "statements": [
+      "The checklist guides Information Technology through the technical closeout of a worker's access.",
+      "The checklist guides Information Technology through the technical closeout of a worker's assigned equipment."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "cc3b1276bf3fa4940956a2976540724a51b7abf49e4e89500f5280a5f639dd2b",
+  "response_id": "resp_030245ad0d572e17016b1076f5d5b087d1bbb4639b8f030ee2"
+}

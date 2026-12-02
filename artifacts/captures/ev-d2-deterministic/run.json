@@ -1,0 +1,46 @@
+{
+  "capture_mode": "offline",
+  "case_count": 68,
+  "command": "uv run --frozen python scripts/build_demo_packages.py",
+  "data_hashes": {
+    "calibration_labels": "a3fb506f6eb496364675e46f0275f46c638ec98634255ce034f90bc999d1b0cf",
+    "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
+    "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
+    "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
+  },
+  "duration_seconds": 0,
+  "exit_code": 0,
+  "git_commit": "uncommitted",
+  "git_dirty": true,
+  "key_values": {
+    "failed_cases": 2,
+    "meridian_cases": 18,
+    "northstar_cases": 50
+  },
+  "ledger_call_count": 140,
+  "ledger_spend_usd": 0.029691215,
+  "lesson_id": "ev-d2-deterministic",
+  "model_id": null,
+  "package_versions": {
+    "ai-evals-course": "not-installed",
+    "deepeval": "not-installed",
+    "grpcio": "not-installed",
+    "langfuse": "not-installed",
+    "langgraph": "not-installed",
+    "langsmith": "not-installed",
+    "openai": "not-installed",
+    "pydantic": "not-installed",
+    "pytest": "not-installed",
+    "ragas": "not-installed",
+    "ruff": "not-installed"
+  },
+  "provider": "none",
+  "redaction_status": "passed",
+  "schema_version": 1,
+  "source_capture_hashes": {
+    "ev-4-1": "82f3d374dce1e6736d51c817c00e07cc0ad877446df289a8df37fb1f90c49735",
+    "ev-4-2": "994c7cb5d80d65dfd8c97f6a8c88ed95d3beec67e966c3c815fa5336cffc35d0",
+    "ev-6-3": "28fba7018ab60f0df97853406889d003fb16c373452197c6fe5992031d850dc0"
+  },
+  "timestamp_utc": "2026-12-02T20:15:00.054386+00:00"
+}

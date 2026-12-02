@@ -1,0 +1,5 @@
+[1;36mev-6-3[0m · OFFLINE · cálculo determinista
+Case MDN-4101 closed in state refund_issued after 4 recorded actions.
+Trayectoria PASS=False
+Fallo localizado: tool_sequence_mismatch, arguments_or_multiplicity_mismatch, effect_before_approval
+Duración: 0.018s

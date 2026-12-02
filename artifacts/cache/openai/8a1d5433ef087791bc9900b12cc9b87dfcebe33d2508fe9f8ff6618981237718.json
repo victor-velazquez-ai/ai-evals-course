@@ -1,0 +1,18 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 5.78e-05,
+  "input_tokens": 443,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"The schedule operates as a repeating four-week cycle.\"]}",
+  "output_tokens": 27,
+  "parsed": {
+    "statements": [
+      "The schedule operates as a repeating four-week cycle."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "8a1d5433ef087791bc9900b12cc9b87dfcebe33d2508fe9f8ff6618981237718",
+  "response_id": "resp_02dda171eee2ada0016b1077056b2487d18ce2bb1988575653"
+}

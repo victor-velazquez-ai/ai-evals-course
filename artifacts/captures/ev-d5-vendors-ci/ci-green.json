@@ -1,0 +1,7 @@
+{
+  "command": "C:\\Users\\rotci\\Documents\\AI\\ai-evals-course\\.venv\\Scripts\\python.exe -m pytest -q tests/offline/test_ci_gate.py",
+  "exit_code": 0,
+  "fixture": "fixed",
+  "stderr": "",
+  "stdout": ".                                                                        [100%]Running teardown with pytest sessionfinish...\n\n1 passed in 0.25s\n"
+}

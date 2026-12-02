@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "bytes": 17605,
+      "path": "bias-report.json",
+      "sha256": "0fc8f153c45a499d2515d6e583aeab33d63811172994e68a4bff1a78078d96c7"
+    },
+    {
+      "bytes": 58861,
+      "path": "calibration-report.json",
+      "sha256": "87f37b35e872673dbc121e89aaf7f04d0649f51453552a49addf478821c3dc52"
+    },
+    {
+      "bytes": 95,
+      "path": "command.txt",
+      "sha256": "d49c6f4f54a3a84e3841b1a212cce2c418fb0bff0d068edd37f4af749660d039"
+    },
+    {
+      "bytes": 1523,
+      "path": "run.json",
+      "sha256": "f53d923aa87b6a5b96995e0b5d7ce3272cd9669d5b36a6715038b47341146780"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 235,
+      "path": "stdout.ansi",
+      "sha256": "d06af1aba3c2b657ed2f362f1afc8ffbce84ba9995ab8ec7cee872b0ec9e588b"
+    },
+    {
+      "bytes": 224,
+      "path": "stdout.txt",
+      "sha256": "ea610f14232c58b3ea76905a1e167fb1450d2ef7950de70ed51e5222a9a9e352"
+    }
+  ],
+  "package_sha256": "466b3bd59f0f58a67cbf0eaebda779a0670e8261fc008aee0bf5df8c98c3eac6",
+  "schema_version": 1
+}

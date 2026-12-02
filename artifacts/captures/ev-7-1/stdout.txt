@@ -1,0 +1,5 @@
+ev-7-1 · REPLAY · export vendor guardado
+Dataset canónico: 12 casos, dos versiones
+Vendors completados: langfuse, langsmith
+Los scores se suben desde caché; OpenAI calls=0.
+Duración: 0.003s

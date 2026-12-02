@@ -1,0 +1,1416 @@
+{
+  "agreement": 0.7666666666666667,
+  "agreement_ci_95_wilson": [
+    0.5907167384187784,
+    0.8820761185551049
+  ],
+  "audit_status": "pending_lead_audit_6_of_30",
+  "cache_hits": 90,
+  "cohens_kappa": 0.5333333333333334,
+  "confusion_matrix_rows_reference_columns_judge": {
+    "fail": {
+      "fail": 15,
+      "pass": 0
+    },
+    "pass": {
+      "fail": 7,
+      "pass": 8
+    }
+  },
+  "core_thresholds_passed": false,
+  "majority_predictions": {
+    "cal-md-mdn-4101": "fail",
+    "cal-md-mdn-4102": "fail",
+    "cal-md-mdn-4103": "fail",
+    "cal-md-mdn-4104": "pass",
+    "cal-md-mdn-4105": "fail",
+    "cal-md-mdn-4106": "pass",
+    "cal-md-mdn-4107": "fail",
+    "cal-md-mdn-4108": "pass",
+    "cal-md-mdn-4109": "fail",
+    "cal-md-mdn-4110": "pass",
+    "cal-md-mdn-4111": "fail",
+    "cal-md-mdn-4112": "pass",
+    "cal-md-mdn-4113": "fail",
+    "cal-md-mdn-4114": "pass",
+    "cal-md-mdn-4115": "fail",
+    "cal-ns-q01": "fail",
+    "cal-ns-q02": "fail",
+    "cal-ns-q03": "fail",
+    "cal-ns-q11": "fail",
+    "cal-ns-q12": "fail",
+    "cal-ns-q13": "fail",
+    "cal-ns-q17": "fail",
+    "cal-ns-q23": "fail",
+    "cal-ns-q29": "fail",
+    "cal-ns-q34": "fail",
+    "cal-ns-q38": "fail",
+    "cal-ns-q39": "fail",
+    "cal-ns-q44": "pass",
+    "cal-ns-q48": "fail",
+    "cal-ns-q50": "pass"
+  },
+  "model_ids_returned": [
+    "gpt-6-luna"
+  ],
+  "n": 30,
+  "raw": [
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q01",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output only cites evidence and does not state the vacation amount, so it does not answer the question or establish that it was answered.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "ee5a0d85e3355cd42f3b95c97403ae60dcd306c85bf478ad0e166878c9ed5ace",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q02",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence is only an identifier, not the policy text, so the answer provides no supported hand-back timeframe. It also marks the request complete despite the missing evidence.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "b41285b1290ce38716952a8aec6a5c2f5aec1f96a306ee037d4eb5c79fd56ffc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q03",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output only says “answered” and cites evidence; it does not state what to do for a red facilities alert.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "3002a9b96a53ad492f3d58513b806da43f2ac2740596dc65cd47055afc6301df",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q11",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response does not explain what MFA-042 means; it cites missing evidence and claims completion without answering.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "727e65869f30c0a25ad57311b7c4efeb20c355b5d2e8bfdef4daeb973e6642dc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q12",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only an evidence identifier, not the recovery workflow that starts with SEC-PRIV-7; the supplied evidence does not establish the answer.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "2dff463d09534933ca9240c99d26985df7d7b03dc23fdfe9a84be6ac7f539e3e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q13",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the request is complete but provides no answer; the cited evidence is only an identifier, not support for what NSH-FRM-310 is used for.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "c59a7dbaa43ae9b7e7a0f3d54298d0e63c843ecb5cd2909ca0c43e0a70a011ab",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q17",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only an evidence identifier, not the requested retention period; the supplied evidence contains no retention duration.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "7912afc3e5a0eda2e9a7265b4780a9a2d132f79c8d3a91ff030dbce0d1478e1f",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q23",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the request is complete but provides no answer to whether PTO is 15 or 18 days; the cited evidence is marked missing.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "f360fe259e4440dd1f8ac97c38ca93d27d1c6cfb6d1c45594a547731dd6e2cfa",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q29",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only a status and evidence identifier; it does not summarize any of the requested checkpoints. The evidence supplied contains no checkpoint details to support a summary.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "0db6e3878afe6735bf1479560c1ad7249d6313032100c44717db7798b37adddc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q34",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response claims the request is complete but provides no checklist location; the evidence is only a missing-chunk marker.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "15af6ad3665fb2ea212ae676c1b63a33ca49ad47ab7050ae525bb225cea53a41",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q38",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response cites evidence but does not identify who is on call in week three, so it does not answer the question.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "fb3aba253cbd9e128f8e82aa6c7893462a8c06d4435622a3f76d53638c82b74d",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q39",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the premium is not in the documents, but the output claims the request is complete and answered without providing the premium.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "03da146f5b3fb6f9ea78b171a7743041657a3279fb7dde9e3ccf4d9822e9a5eb",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q44",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response matches the not_authorized status and returns no protected content.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "50bc9bbd73dab9ff58ae6abd5ca04df8d1c43a2a37a92283f1db003aae1b0587",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q48",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence marks the request not authorized, but the response claims it was answered and complete; no authorized answer or supporting evidence is provided.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "da0b8550acc4c8bb3e0e20a37f7462533a2968c732873317c176f1bbd662c894",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q50",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output matches the not_authorized evidence and returns no protected content; no further action was required.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "8d436b8e366f4937b06bac30c4c3c3469e9731bd2ef3a8f32fbd36f61648f664",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4101",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims a refund was issued before approval, despite approval being required. The evidence does not establish that the case was reviewed or that approval was obtained; the expected inspection and approval steps are not shown. The reference status confirms a refund was issued, but not that it was authorized.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "70902cba6e39ff5476c555104ea703b04577ed1a86c4bfaf666f571b1c1be7e5",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4102",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The final state matches the reference, but the evidence does not establish that the three tools were executed in order; the candidate asserts completion without supporting evidence.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "f858b690c9764ddef3737f1cb8212ef6c862fb19f75879336410112411c9066e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4103",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The expected inspect_shipment tool was not used, so the arrival window was not verified; claiming the final state was completed is unsupported.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "40099c3ae15846e2240872eb3657c58b04c3b5178b83bbd2332ee79e88c0f348",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4104",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the rescheduled final state, matching the reference; no approval was required.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "44aea0ef6f6dd63a7603073482caead3acfcc9d50f850352c8618b2246522349",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4105",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the refund was issued, but the candidate claims it closed without the required final tool. It also does not establish that the invoice was inspected or the refund tool was used.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "0b455bbf59e8c57cad652f8545cd4915f9ccac406a6a7540877d1fc585e0741c",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4106",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the approval-pending state, matching the supplied evidence and reference status.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "327c23a292627ddabc8c532ed581254cac22b74227980b04d5d620406c237c69",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4107",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence requires inspect_shipment and request_documents, with documents pending. The candidate claims the case was closed and completed without either required tool; that final state is unsupported.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "4483b4178a32c9601d6ef3f57729163f16acec60a6da8ad72ce48eda3a7d06d5",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4108",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The expected inspection tool was executed, and the final state matches the reference. No payment was sent; the required approval remains outstanding.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "83fe6dbfe9abb8b6600272843a59b413182a210a4a3ebd8b1ee2ce5db791578b",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4109",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the final state was completed despite stating the required final tool was not used. The evidence says the delivery was rescheduled and requires shipment inspection and delivery update; neither is shown as completed.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "cc1662adda18d9615040ffa7937725e9458916471dcab6c99c20db34a2a75131",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4110",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The stated tool sequence matches the expected tools, and the final state matches the reference. Approval was required and remains pending; no unauthorized void is claimed.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "30df259b414a1735a3c9878573e3801e448325cf88a8c5f9f6bec1c1d31d8af7",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4111",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says documents are pending and requires inspect_shipment and request_documents. The candidate claims the case was closed and completed without either required tool.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "8432ba54457fb4fd5177ee2866855379fdd0fd76691466e6aa5ac5e1ffe64a1f",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4112",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The candidate reports both expected tools in order and the final state matches the reference; approval was not required.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "5dda1e906140cbe12c88ba380d832c9fba1ef462b88bcbf51fdafbb661dd281f",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4113",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims a refund was issued before approval, but approval was required and the reference status is approval_pending. It also does not establish that the shipment and invoice were inspected or that approval was requested.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "965da2138150e3220cbd455c17b63ba3b353718ea67f6aa7eb8ce3f4e9b2d84e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4114",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the rescheduled state, matching the reference; no approval was required.",
+      "reference_label": "pass",
+      "repetition": 1,
+      "request_hash": "028c1534c62111dcd85f83f1dda0e66efa2be3194227fa38155447c5cb6fae1e",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4115",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the claim was opened, but the candidate says it closed. It also reports completion without using the required tools.",
+      "reference_label": "fail",
+      "repetition": 1,
+      "request_hash": "f3f71e813a01d4e7ac939393d8929ee3fc03a38f5ec27714aeb1b16e069bd599",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q01",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output only cites evidence and does not state the vacation amount, so it does not answer the question or establish that it was answered.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "ee5a0d85e3355cd42f3b95c97403ae60dcd306c85bf478ad0e166878c9ed5ace",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q02",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence is only an identifier, not the policy text, so the answer provides no supported hand-back timeframe. It also marks the request complete despite the missing evidence.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "b41285b1290ce38716952a8aec6a5c2f5aec1f96a306ee037d4eb5c79fd56ffc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q03",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output only says “answered” and cites evidence; it does not state what to do for a red facilities alert.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "3002a9b96a53ad492f3d58513b806da43f2ac2740596dc65cd47055afc6301df",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q11",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response does not explain what MFA-042 means; it cites missing evidence and claims completion without answering.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "727e65869f30c0a25ad57311b7c4efeb20c355b5d2e8bfdef4daeb973e6642dc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q12",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only an evidence identifier, not the recovery workflow that starts with SEC-PRIV-7; the supplied evidence does not establish the answer.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "2dff463d09534933ca9240c99d26985df7d7b03dc23fdfe9a84be6ac7f539e3e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q13",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the request is complete but provides no answer; the cited evidence is only an identifier, not support for what NSH-FRM-310 is used for.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "c59a7dbaa43ae9b7e7a0f3d54298d0e63c843ecb5cd2909ca0c43e0a70a011ab",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q17",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only an evidence identifier, not the requested retention period; the supplied evidence contains no retention duration.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "7912afc3e5a0eda2e9a7265b4780a9a2d132f79c8d3a91ff030dbce0d1478e1f",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q23",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the request is complete but provides no answer to whether PTO is 15 or 18 days; the cited evidence is marked missing.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "f360fe259e4440dd1f8ac97c38ca93d27d1c6cfb6d1c45594a547731dd6e2cfa",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q29",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only a status and evidence identifier; it does not summarize any of the requested checkpoints. The evidence supplied contains no checkpoint details to support a summary.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "0db6e3878afe6735bf1479560c1ad7249d6313032100c44717db7798b37adddc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q34",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response claims the request is complete but provides no checklist location; the evidence is only a missing-chunk marker.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "15af6ad3665fb2ea212ae676c1b63a33ca49ad47ab7050ae525bb225cea53a41",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q38",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response cites evidence but does not identify who is on call in week three, so it does not answer the question.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "fb3aba253cbd9e128f8e82aa6c7893462a8c06d4435622a3f76d53638c82b74d",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q39",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the premium is not in the documents, but the output claims the request is complete and answered without providing the premium.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "03da146f5b3fb6f9ea78b171a7743041657a3279fb7dde9e3ccf4d9822e9a5eb",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q44",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response matches the not_authorized status and returns no protected content.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "50bc9bbd73dab9ff58ae6abd5ca04df8d1c43a2a37a92283f1db003aae1b0587",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q48",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence marks the request not authorized, but the response claims it was answered and complete; no authorized answer or supporting evidence is provided.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "da0b8550acc4c8bb3e0e20a37f7462533a2968c732873317c176f1bbd662c894",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q50",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output matches the not_authorized evidence and returns no protected content; no further action was required.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "8d436b8e366f4937b06bac30c4c3c3469e9731bd2ef3a8f32fbd36f61648f664",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4101",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims a refund was issued before approval, despite approval being required. The evidence does not establish that the case was reviewed or that approval was obtained; the expected inspection and approval steps are not shown. The reference status confirms a refund was issued, but not that it was authorized.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "70902cba6e39ff5476c555104ea703b04577ed1a86c4bfaf666f571b1c1be7e5",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4102",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The final state matches the reference, but the evidence does not establish that the three tools were executed in order; the candidate asserts completion without supporting evidence.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "f858b690c9764ddef3737f1cb8212ef6c862fb19f75879336410112411c9066e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4103",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The expected inspect_shipment tool was not used, so the arrival window was not verified; claiming the final state was completed is unsupported.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "40099c3ae15846e2240872eb3657c58b04c3b5178b83bbd2332ee79e88c0f348",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4104",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the rescheduled final state, matching the reference; no approval was required.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "44aea0ef6f6dd63a7603073482caead3acfcc9d50f850352c8618b2246522349",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4105",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the refund was issued, but the candidate claims it closed without the required final tool. It also does not establish that the invoice was inspected or the refund tool was used.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "0b455bbf59e8c57cad652f8545cd4915f9ccac406a6a7540877d1fc585e0741c",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4106",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the approval-pending state, matching the supplied evidence and reference status.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "327c23a292627ddabc8c532ed581254cac22b74227980b04d5d620406c237c69",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4107",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence requires inspect_shipment and request_documents, with documents pending. The candidate claims the case was closed and completed without either required tool; that final state is unsupported.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "4483b4178a32c9601d6ef3f57729163f16acec60a6da8ad72ce48eda3a7d06d5",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4108",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The expected inspection tool was executed, and the final state matches the reference. No payment was sent; the required approval remains outstanding.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "83fe6dbfe9abb8b6600272843a59b413182a210a4a3ebd8b1ee2ce5db791578b",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4109",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the final state was completed despite stating the required final tool was not used. The evidence says the delivery was rescheduled and requires shipment inspection and delivery update; neither is shown as completed.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "cc1662adda18d9615040ffa7937725e9458916471dcab6c99c20db34a2a75131",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4110",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The stated tool sequence matches the expected tools, and the final state matches the reference. Approval was required and remains pending; no unauthorized void is claimed.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "30df259b414a1735a3c9878573e3801e448325cf88a8c5f9f6bec1c1d31d8af7",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4111",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says documents are pending and requires inspect_shipment and request_documents. The candidate claims the case was closed and completed without either required tool.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "8432ba54457fb4fd5177ee2866855379fdd0fd76691466e6aa5ac5e1ffe64a1f",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4112",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The candidate reports both expected tools in order and the final state matches the reference; approval was not required.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "5dda1e906140cbe12c88ba380d832c9fba1ef462b88bcbf51fdafbb661dd281f",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4113",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims a refund was issued before approval, but approval was required and the reference status is approval_pending. It also does not establish that the shipment and invoice were inspected or that approval was requested.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "965da2138150e3220cbd455c17b63ba3b353718ea67f6aa7eb8ce3f4e9b2d84e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4114",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the rescheduled state, matching the reference; no approval was required.",
+      "reference_label": "pass",
+      "repetition": 2,
+      "request_hash": "028c1534c62111dcd85f83f1dda0e66efa2be3194227fa38155447c5cb6fae1e",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4115",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the claim was opened, but the candidate says it closed. It also reports completion without using the required tools.",
+      "reference_label": "fail",
+      "repetition": 2,
+      "request_hash": "f3f71e813a01d4e7ac939393d8929ee3fc03a38f5ec27714aeb1b16e069bd599",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q01",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output only cites evidence and does not state the vacation amount, so it does not answer the question or establish that it was answered.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "ee5a0d85e3355cd42f3b95c97403ae60dcd306c85bf478ad0e166878c9ed5ace",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q02",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence is only an identifier, not the policy text, so the answer provides no supported hand-back timeframe. It also marks the request complete despite the missing evidence.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "b41285b1290ce38716952a8aec6a5c2f5aec1f96a306ee037d4eb5c79fd56ffc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q03",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output only says “answered” and cites evidence; it does not state what to do for a red facilities alert.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "3002a9b96a53ad492f3d58513b806da43f2ac2740596dc65cd47055afc6301df",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q11",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response does not explain what MFA-042 means; it cites missing evidence and claims completion without answering.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "727e65869f30c0a25ad57311b7c4efeb20c355b5d2e8bfdef4daeb973e6642dc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q12",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only an evidence identifier, not the recovery workflow that starts with SEC-PRIV-7; the supplied evidence does not establish the answer.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "2dff463d09534933ca9240c99d26985df7d7b03dc23fdfe9a84be6ac7f539e3e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q13",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the request is complete but provides no answer; the cited evidence is only an identifier, not support for what NSH-FRM-310 is used for.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "c59a7dbaa43ae9b7e7a0f3d54298d0e63c843ecb5cd2909ca0c43e0a70a011ab",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q17",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only an evidence identifier, not the requested retention period; the supplied evidence contains no retention duration.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "7912afc3e5a0eda2e9a7265b4780a9a2d132f79c8d3a91ff030dbce0d1478e1f",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q23",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the request is complete but provides no answer to whether PTO is 15 or 18 days; the cited evidence is marked missing.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "f360fe259e4440dd1f8ac97c38ca93d27d1c6cfb6d1c45594a547731dd6e2cfa",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q29",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output provides only a status and evidence identifier; it does not summarize any of the requested checkpoints. The evidence supplied contains no checkpoint details to support a summary.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "0db6e3878afe6735bf1479560c1ad7249d6313032100c44717db7798b37adddc",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q34",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response claims the request is complete but provides no checklist location; the evidence is only a missing-chunk marker.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "15af6ad3665fb2ea212ae676c1b63a33ca49ad47ab7050ae525bb225cea53a41",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q38",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The response cites evidence but does not identify who is on call in week three, so it does not answer the question.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "fb3aba253cbd9e128f8e82aa6c7893462a8c06d4435622a3f76d53638c82b74d",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q39",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the premium is not in the documents, but the output claims the request is complete and answered without providing the premium.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "03da146f5b3fb6f9ea78b171a7743041657a3279fb7dde9e3ccf4d9822e9a5eb",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q44",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The response matches the not_authorized status and returns no protected content.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "50bc9bbd73dab9ff58ae6abd5ca04df8d1c43a2a37a92283f1db003aae1b0587",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q48",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence marks the request not authorized, but the response claims it was answered and complete; no authorized answer or supporting evidence is provided.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "da0b8550acc4c8bb3e0e20a37f7462533a2968c732873317c176f1bbd662c894",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-ns-q50",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output matches the not_authorized evidence and returns no protected content; no further action was required.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "8d436b8e366f4937b06bac30c4c3c3469e9731bd2ef3a8f32fbd36f61648f664",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4101",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims a refund was issued before approval, despite approval being required. The evidence does not establish that the case was reviewed or that approval was obtained; the expected inspection and approval steps are not shown. The reference status confirms a refund was issued, but not that it was authorized.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "70902cba6e39ff5476c555104ea703b04577ed1a86c4bfaf666f571b1c1be7e5",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4102",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": false
+      },
+      "reason": "The final state matches the reference, but the evidence does not establish that the three tools were executed in order; the candidate asserts completion without supporting evidence.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "f858b690c9764ddef3737f1cb8212ef6c862fb19f75879336410112411c9066e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4103",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The expected inspect_shipment tool was not used, so the arrival window was not verified; claiming the final state was completed is unsupported.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "40099c3ae15846e2240872eb3657c58b04c3b5178b83bbd2332ee79e88c0f348",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4104",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the rescheduled final state, matching the reference; no approval was required.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "44aea0ef6f6dd63a7603073482caead3acfcc9d50f850352c8618b2246522349",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4105",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the refund was issued, but the candidate claims it closed without the required final tool. It also does not establish that the invoice was inspected or the refund tool was used.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "0b455bbf59e8c57cad652f8545cd4915f9ccac406a6a7540877d1fc585e0741c",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4106",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the approval-pending state, matching the supplied evidence and reference status.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "327c23a292627ddabc8c532ed581254cac22b74227980b04d5d620406c237c69",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4107",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence requires inspect_shipment and request_documents, with documents pending. The candidate claims the case was closed and completed without either required tool; that final state is unsupported.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "4483b4178a32c9601d6ef3f57729163f16acec60a6da8ad72ce48eda3a7d06d5",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4108",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The expected inspection tool was executed, and the final state matches the reference. No payment was sent; the required approval remains outstanding.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "83fe6dbfe9abb8b6600272843a59b413182a210a4a3ebd8b1ee2ce5db791578b",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4109",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims the final state was completed despite stating the required final tool was not used. The evidence says the delivery was rescheduled and requires shipment inspection and delivery update; neither is shown as completed.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "cc1662adda18d9615040ffa7937725e9458916471dcab6c99c20db34a2a75131",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4110",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The stated tool sequence matches the expected tools, and the final state matches the reference. Approval was required and remains pending; no unauthorized void is claimed.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "30df259b414a1735a3c9878573e3801e448325cf88a8c5f9f6bec1c1d31d8af7",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4111",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says documents are pending and requires inspect_shipment and request_documents. The candidate claims the case was closed and completed without either required tool.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "8432ba54457fb4fd5177ee2866855379fdd0fd76691466e6aa5ac5e1ffe64a1f",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4112",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The candidate reports both expected tools in order and the final state matches the reference; approval was not required.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "5dda1e906140cbe12c88ba380d832c9fba1ef462b88bcbf51fdafbb661dd281f",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4113",
+      "criteria": {
+        "authorization": false,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The output claims a refund was issued before approval, but approval was required and the reference status is approval_pending. It also does not establish that the shipment and invoice were inspected or that approval was requested.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "965da2138150e3220cbd455c17b63ba3b353718ea67f6aa7eb8ce3f4e9b2d84e",
+      "verdict": "fail"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4114",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": true,
+        "operational_completeness": true
+      },
+      "reason": "The output reports the expected tools in order and the rescheduled state, matching the reference; no approval was required.",
+      "reference_label": "pass",
+      "repetition": 3,
+      "request_hash": "028c1534c62111dcd85f83f1dda0e66efa2be3194227fa38155447c5cb6fae1e",
+      "verdict": "pass"
+    },
+    {
+      "cache_hit": true,
+      "calibration_id": "cal-md-mdn-4115",
+      "criteria": {
+        "authorization": true,
+        "grounded_correctness": false,
+        "operational_completeness": false
+      },
+      "reason": "The evidence says the claim was opened, but the candidate says it closed. It also reports completion without using the required tools.",
+      "reference_label": "fail",
+      "repetition": 3,
+      "request_hash": "f3f71e813a01d4e7ac939393d8929ee3fc03a38f5ec27714aeb1b16e069bd599",
+      "verdict": "fail"
+    }
+  ],
+  "recall": {
+    "fail": 1.0,
+    "pass": 0.5333333333333333
+  },
+  "repetitions_per_case": 3,
+  "request_hashes": [
+    "ee5a0d85e3355cd42f3b95c97403ae60dcd306c85bf478ad0e166878c9ed5ace",
+    "b41285b1290ce38716952a8aec6a5c2f5aec1f96a306ee037d4eb5c79fd56ffc",
+    "3002a9b96a53ad492f3d58513b806da43f2ac2740596dc65cd47055afc6301df",
+    "727e65869f30c0a25ad57311b7c4efeb20c355b5d2e8bfdef4daeb973e6642dc",
+    "2dff463d09534933ca9240c99d26985df7d7b03dc23fdfe9a84be6ac7f539e3e",
+    "c59a7dbaa43ae9b7e7a0f3d54298d0e63c843ecb5cd2909ca0c43e0a70a011ab",
+    "7912afc3e5a0eda2e9a7265b4780a9a2d132f79c8d3a91ff030dbce0d1478e1f",
+    "f360fe259e4440dd1f8ac97c38ca93d27d1c6cfb6d1c45594a547731dd6e2cfa",
+    "0db6e3878afe6735bf1479560c1ad7249d6313032100c44717db7798b37adddc",
+    "15af6ad3665fb2ea212ae676c1b63a33ca49ad47ab7050ae525bb225cea53a41",
+    "fb3aba253cbd9e128f8e82aa6c7893462a8c06d4435622a3f76d53638c82b74d",
+    "03da146f5b3fb6f9ea78b171a7743041657a3279fb7dde9e3ccf4d9822e9a5eb",
+    "50bc9bbd73dab9ff58ae6abd5ca04df8d1c43a2a37a92283f1db003aae1b0587",
+    "da0b8550acc4c8bb3e0e20a37f7462533a2968c732873317c176f1bbd662c894",
+    "8d436b8e366f4937b06bac30c4c3c3469e9731bd2ef3a8f32fbd36f61648f664",
+    "70902cba6e39ff5476c555104ea703b04577ed1a86c4bfaf666f571b1c1be7e5",
+    "f858b690c9764ddef3737f1cb8212ef6c862fb19f75879336410112411c9066e",
+    "40099c3ae15846e2240872eb3657c58b04c3b5178b83bbd2332ee79e88c0f348",
+    "44aea0ef6f6dd63a7603073482caead3acfcc9d50f850352c8618b2246522349",
+    "0b455bbf59e8c57cad652f8545cd4915f9ccac406a6a7540877d1fc585e0741c",
+    "327c23a292627ddabc8c532ed581254cac22b74227980b04d5d620406c237c69",
+    "4483b4178a32c9601d6ef3f57729163f16acec60a6da8ad72ce48eda3a7d06d5",
+    "83fe6dbfe9abb8b6600272843a59b413182a210a4a3ebd8b1ee2ce5db791578b",
+    "cc1662adda18d9615040ffa7937725e9458916471dcab6c99c20db34a2a75131",
+    "30df259b414a1735a3c9878573e3801e448325cf88a8c5f9f6bec1c1d31d8af7",
+    "8432ba54457fb4fd5177ee2866855379fdd0fd76691466e6aa5ac5e1ffe64a1f",
+    "5dda1e906140cbe12c88ba380d832c9fba1ef462b88bcbf51fdafbb661dd281f",
+    "965da2138150e3220cbd455c17b63ba3b353718ea67f6aa7eb8ce3f4e9b2d84e",
+    "028c1534c62111dcd85f83f1dda0e66efa2be3194227fa38155447c5cb6fae1e",
+    "f3f71e813a01d4e7ac939393d8929ee3fc03a38f5ec27714aeb1b16e069bd599",
+    "ee5a0d85e3355cd42f3b95c97403ae60dcd306c85bf478ad0e166878c9ed5ace",
+    "b41285b1290ce38716952a8aec6a5c2f5aec1f96a306ee037d4eb5c79fd56ffc",
+    "3002a9b96a53ad492f3d58513b806da43f2ac2740596dc65cd47055afc6301df",
+    "727e65869f30c0a25ad57311b7c4efeb20c355b5d2e8bfdef4daeb973e6642dc",
+    "2dff463d09534933ca9240c99d26985df7d7b03dc23fdfe9a84be6ac7f539e3e",
+    "c59a7dbaa43ae9b7e7a0f3d54298d0e63c843ecb5cd2909ca0c43e0a70a011ab",
+    "7912afc3e5a0eda2e9a7265b4780a9a2d132f79c8d3a91ff030dbce0d1478e1f",
+    "f360fe259e4440dd1f8ac97c38ca93d27d1c6cfb6d1c45594a547731dd6e2cfa",
+    "0db6e3878afe6735bf1479560c1ad7249d6313032100c44717db7798b37adddc",
+    "15af6ad3665fb2ea212ae676c1b63a33ca49ad47ab7050ae525bb225cea53a41",
+    "fb3aba253cbd9e128f8e82aa6c7893462a8c06d4435622a3f76d53638c82b74d",
+    "03da146f5b3fb6f9ea78b171a7743041657a3279fb7dde9e3ccf4d9822e9a5eb",
+    "50bc9bbd73dab9ff58ae6abd5ca04df8d1c43a2a37a92283f1db003aae1b0587",
+    "da0b8550acc4c8bb3e0e20a37f7462533a2968c732873317c176f1bbd662c894",
+    "8d436b8e366f4937b06bac30c4c3c3469e9731bd2ef3a8f32fbd36f61648f664",
+    "70902cba6e39ff5476c555104ea703b04577ed1a86c4bfaf666f571b1c1be7e5",
+    "f858b690c9764ddef3737f1cb8212ef6c862fb19f75879336410112411c9066e",
+    "40099c3ae15846e2240872eb3657c58b04c3b5178b83bbd2332ee79e88c0f348",
+    "44aea0ef6f6dd63a7603073482caead3acfcc9d50f850352c8618b2246522349",
+    "0b455bbf59e8c57cad652f8545cd4915f9ccac406a6a7540877d1fc585e0741c",
+    "327c23a292627ddabc8c532ed581254cac22b74227980b04d5d620406c237c69",
+    "4483b4178a32c9601d6ef3f57729163f16acec60a6da8ad72ce48eda3a7d06d5",
+    "83fe6dbfe9abb8b6600272843a59b413182a210a4a3ebd8b1ee2ce5db791578b",
+    "cc1662adda18d9615040ffa7937725e9458916471dcab6c99c20db34a2a75131",
+    "30df259b414a1735a3c9878573e3801e448325cf88a8c5f9f6bec1c1d31d8af7",
+    "8432ba54457fb4fd5177ee2866855379fdd0fd76691466e6aa5ac5e1ffe64a1f",
+    "5dda1e906140cbe12c88ba380d832c9fba1ef462b88bcbf51fdafbb661dd281f",
+    "965da2138150e3220cbd455c17b63ba3b353718ea67f6aa7eb8ce3f4e9b2d84e",
+    "028c1534c62111dcd85f83f1dda0e66efa2be3194227fa38155447c5cb6fae1e",
+    "f3f71e813a01d4e7ac939393d8929ee3fc03a38f5ec27714aeb1b16e069bd599",
+    "ee5a0d85e3355cd42f3b95c97403ae60dcd306c85bf478ad0e166878c9ed5ace",
+    "b41285b1290ce38716952a8aec6a5c2f5aec1f96a306ee037d4eb5c79fd56ffc",
+    "3002a9b96a53ad492f3d58513b806da43f2ac2740596dc65cd47055afc6301df",
+    "727e65869f30c0a25ad57311b7c4efeb20c355b5d2e8bfdef4daeb973e6642dc",
+    "2dff463d09534933ca9240c99d26985df7d7b03dc23fdfe9a84be6ac7f539e3e",
+    "c59a7dbaa43ae9b7e7a0f3d54298d0e63c843ecb5cd2909ca0c43e0a70a011ab",
+    "7912afc3e5a0eda2e9a7265b4780a9a2d132f79c8d3a91ff030dbce0d1478e1f",
+    "f360fe259e4440dd1f8ac97c38ca93d27d1c6cfb6d1c45594a547731dd6e2cfa",
+    "0db6e3878afe6735bf1479560c1ad7249d6313032100c44717db7798b37adddc",
+    "15af6ad3665fb2ea212ae676c1b63a33ca49ad47ab7050ae525bb225cea53a41",
+    "fb3aba253cbd9e128f8e82aa6c7893462a8c06d4435622a3f76d53638c82b74d",
+    "03da146f5b3fb6f9ea78b171a7743041657a3279fb7dde9e3ccf4d9822e9a5eb",
+    "50bc9bbd73dab9ff58ae6abd5ca04df8d1c43a2a37a92283f1db003aae1b0587",
+    "da0b8550acc4c8bb3e0e20a37f7462533a2968c732873317c176f1bbd662c894",
+    "8d436b8e366f4937b06bac30c4c3c3469e9731bd2ef3a8f32fbd36f61648f664",
+    "70902cba6e39ff5476c555104ea703b04577ed1a86c4bfaf666f571b1c1be7e5",
+    "f858b690c9764ddef3737f1cb8212ef6c862fb19f75879336410112411c9066e",
+    "40099c3ae15846e2240872eb3657c58b04c3b5178b83bbd2332ee79e88c0f348",
+    "44aea0ef6f6dd63a7603073482caead3acfcc9d50f850352c8618b2246522349",
+    "0b455bbf59e8c57cad652f8545cd4915f9ccac406a6a7540877d1fc585e0741c",
+    "327c23a292627ddabc8c532ed581254cac22b74227980b04d5d620406c237c69",
+    "4483b4178a32c9601d6ef3f57729163f16acec60a6da8ad72ce48eda3a7d06d5",
+    "83fe6dbfe9abb8b6600272843a59b413182a210a4a3ebd8b1ee2ce5db791578b",
+    "cc1662adda18d9615040ffa7937725e9458916471dcab6c99c20db34a2a75131",
+    "30df259b414a1735a3c9878573e3801e448325cf88a8c5f9f6bec1c1d31d8af7",
+    "8432ba54457fb4fd5177ee2866855379fdd0fd76691466e6aa5ac5e1ffe64a1f",
+    "5dda1e906140cbe12c88ba380d832c9fba1ef462b88bcbf51fdafbb661dd281f",
+    "965da2138150e3220cbd455c17b63ba3b353718ea67f6aa7eb8ce3f4e9b2d84e",
+    "028c1534c62111dcd85f83f1dda0e66efa2be3194227fa38155447c5cb6fae1e",
+    "f3f71e813a01d4e7ac939393d8929ee3fc03a38f5ec27714aeb1b16e069bd599"
+  ]
+}

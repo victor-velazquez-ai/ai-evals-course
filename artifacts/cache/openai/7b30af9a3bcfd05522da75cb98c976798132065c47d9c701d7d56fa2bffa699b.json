@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1250,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00030805,
+  "input_tokens": 1253,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context discusses facilities response codes and building-event procedures, but it provides no information about MFA-042 or authenticator clock drift. It does not support the given answer.\",\"verdict\":0}",
+  "output_tokens": 53,
+  "parsed": {
+    "reason": "The context discusses facilities response codes and building-event procedures, but it provides no information about MFA-042 or authenticator clock drift. It does not support the given answer.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7b30af9a3bcfd05522da75cb98c976798132065c47d9c701d7d56fa2bffa699b",
+  "response_id": "resp_06c5713143c11e0d016b10768bbd5487d1848d84b6597620ee"
+}

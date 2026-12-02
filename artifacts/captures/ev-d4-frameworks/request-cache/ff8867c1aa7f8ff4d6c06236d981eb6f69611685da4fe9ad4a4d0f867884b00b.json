@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1324,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.0003297,
+  "input_tokens": 1327,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context discusses how PTO is handled during a leave but does not state the normal annual vacation allowance or distinguish employee categories. The answer's specific claim of 18 PTO days for full-time employees is unsupported by the context.\",\"verdict\":0}",
+  "output_tokens": 63,
+  "parsed": {
+    "reason": "The context discusses how PTO is handled during a leave but does not state the normal annual vacation allowance or distinguish employee categories. The answer's specific claim of 18 PTO days for full-time employees is unsupported by the context.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ff8867c1aa7f8ff4d6c06236d981eb6f69611685da4fe9ad4a4d0f867884b00b",
+  "response_id": "resp_00496c1621b6ea13016b10762d51d887d1b7f5081fa2404115"
+}

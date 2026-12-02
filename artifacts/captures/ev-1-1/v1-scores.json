@@ -1,0 +1,3356 @@
+[
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004"
+          ],
+          "contexts": [
+            "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004",
+            "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006",
+            "northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000",
+            "northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004",
+            "northstar-health:NSH-HR-FAQ-01:2026.1:39c3ea5bbcaf:0007"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q01",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+          ],
+          "contexts": [
+            "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005",
+            "northstar-health:NSH-HR-FAQ-01:2026.1:d4cfe4075063:0006",
+            "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004",
+            "northstar-health:NSH-HR-330:2026.1:aa9873a67962:0009",
+            "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q02",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+            "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010",
+            "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+            "northstar-health:NSH-FAC-120:2026.1:041042a3adef:0013",
+            "northstar-health:NSH-FAC-120:2026.1:b6f64e495a39:0015"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q03",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042",
+            "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040",
+            "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000",
+            "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002",
+            "northstar-health:NSH-OPS-410:2026.1:fd9964c0f5b7:0038"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q04",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-110:2026.1:deadbeefdead:9999"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-110:2026.1:deadbeefdead:9999"
+        ],
+        "passed": false,
+        "reason_code": "citation_unknown",
+        "score": 0.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-PROC-110:2026.1:deadbeefdead:9999"
+          ],
+          "contexts": [
+            "northstar-health:NSH-PROC-110:2026.1:a72b93c22924:0000",
+            "northstar-health:NSH-PROC-110:2026.1:ee9812305c4c:0002",
+            "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001",
+            "northstar-health:NSH-FIN-210:2026.2:c2c3605d6155:0009",
+            "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003"
+          ]
+        },
+        "passed": false,
+        "reason_code": "citation_outside_context",
+        "score": 0.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-110:2026.1:deadbeefdead:9999"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q05",
+    "passed": false,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+          ],
+          "contexts": [
+            "northstar-health:NSH-TRN-110:2026.1:6c52a036127b:0001",
+            "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003",
+            "northstar-health:NSH-TRN-110:2026.1:904b73fe3729:0015",
+            "northstar-health:NSH-TRN-310:2026.1:769ea6ff22b7:0007",
+            "northstar-health:NSH-TRN-110:2026.1:8f315bec9164:0000"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q06",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-FAC-130:2026.1:4c14ae171fb3:0008",
+            "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001",
+            "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007",
+            "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+            "northstar-health:NSH-FAQ-001:2026.1:b20effd0b4eb:0006"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q07",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+            "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002",
+            "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004",
+            "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003",
+            "northstar-health:NSH-FIN-210-2025:2025.1:a4f5ce67fd5d:0003"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q08",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-COMP-310-2025:2025.2:d783ffb8af54:0005",
+            "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001",
+            "northstar-health:NSH-OPS-430:2026.1:e9a5bf7f7c74:0003",
+            "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008",
+            "northstar-health:NSH-IT-310:2026.1:a30c2c184545:0009"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q09",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006",
+            "northstar-health:NSH-HR-FAQ-01:2026.1:b83dede11c13:0003",
+            "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001",
+            "northstar-health:NSH-HR-101-2025:2025.4:43eef44ddf2d:0003",
+            "northstar-health:NSH-HR-330:2026.1:92981ad73c69:0007"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q10",
+    "passed": true,
+    "slice": "vocabulary_mismatch"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+          ],
+          "contexts": [
+            "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002",
+            "northstar-health:NSH-FAQ-001:2026.1:7c70d9d05c26:0017",
+            "northstar-health:NSH-IT-240:2026.1:c5b535780d9f:0001",
+            "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010",
+            "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q11",
+    "passed": true,
+    "slice": "exact_code_form_id"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000"
+          ],
+          "contexts": [
+            "northstar-health:NSH-IT-520:2026.1:beb7b1a7a813:0004",
+            "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010",
+            "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000",
+            "northstar-health:NSH-IT-520:2026.1:a535278951d5:0002",
+            "northstar-health:NSH-IT-520:2026.1:603c5e645ec5:0006"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q12",
+    "passed": true,
+    "slice": "exact_code_form_id"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008",
+            "northstar-health:NSH-COMP-310:2026.2:2db6c98e6946:0012",
+            "northstar-health:NSH-COMP-310:2026.2:87775c6ed02d:0007",
+            "northstar-health:NSH-COMP-310:2026.2:0e95e4661908:0009",
+            "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q13",
+    "passed": true,
+    "slice": "exact_code_form_id"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002"
+          ],
+          "contexts": [
+            "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002",
+            "northstar-health:NSH-FAC-210:2026.1:b0f1afecf47a:0011",
+            "northstar-health:NSH-FAC-210:2026.1:f9956fbf7b9b:0015",
+            "northstar-health:NSH-FAC-210:2026.1:33d7ceca326f:0013",
+            "northstar-health:NSH-FAQ-001:2026.1:dd337c58f48d:0011"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FAC-210:2026.1:447fecdb22bd:0002"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q14",
+    "passed": true,
+    "slice": "exact_code_form_id"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009"
+          ],
+          "contexts": [
+            "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009",
+            "northstar-health:NSH-PROC-110:2026.1:7a7369641613:0015",
+            "northstar-health:NSH-PROC-110:2026.1:0aa314587728:0013",
+            "northstar-health:NSH-PROC-110:2026.1:ea2335dc9bd3:0012",
+            "northstar-health:NSH-COMP-450:2026.1:5460270f2166:0015"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-110:2026.1:0de8a586ff6b:0009"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q15",
+    "passed": true,
+    "slice": "exact_code_form_id"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+          ],
+          "contexts": [
+            "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006",
+            "northstar-health:NSH-TRN-110:2026.1:754662a3b4af:0007",
+            "northstar-health:NSH-TRN-110:2026.1:6c52a036127b:0001",
+            "northstar-health:NSH-TRN-110:2026.1:904b73fe3729:0015",
+            "northstar-health:NSH-TRN-110:2026.1:3a4b89a376df:0004"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-110:2026.1:3f9c200626f5:0006"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q16",
+    "passed": true,
+    "slice": "exact_code_form_id"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          ],
+          "contexts": [
+            "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+            "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004",
+            "northstar-health:NSH-COMP-320:2026.1:e099b3ccee0f:0014",
+            "northstar-health:NSH-IT-310:2026.1:fa6b35160fda:0014",
+            "northstar-health:NSH-COMP-320:2026.1:bca82968bc21:0002"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q17",
+    "passed": true,
+    "slice": "table_cell"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          ],
+          "contexts": [
+            "northstar-health:NSH-COMP-320:2026.1:e319a6afa99c:0011",
+            "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004",
+            "northstar-health:NSH-COMP-320:2026.1:b2a3d40c4d32:0001",
+            "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+            "northstar-health:NSH-COMP-320:2026.1:e099b3ccee0f:0014"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q18",
+    "passed": true,
+    "slice": "table_cell"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          ],
+          "contexts": [
+            "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003",
+            "northstar-health:NSH-COMP-320:2026.1:b2a3d40c4d32:0001",
+            "northstar-health:NSH-COMP-320:2026.1:b2476d2bd0b6:0000",
+            "northstar-health:NSH-TRN-210:2026.1:ca00c391ed2a:0013",
+            "northstar-health:NSH-COMP-320:2026.1:e944ecefaa9b:0007"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q19",
+    "passed": true,
+    "slice": "table_cell"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003"
+          ],
+          "contexts": [
+            "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004",
+            "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+            "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003",
+            "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002",
+            "northstar-health:NSH-PROC-220:2026.1:6f1026e33544:0009"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q20",
+    "passed": true,
+    "slice": "table_cell"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001",
+            "northstar-health:NSH-OPS-460:2026.1:34610fe82b4c:0012",
+            "northstar-health:NSH-OPS-460:2026.1:3b44cfce0fb9:0004",
+            "northstar-health:NSH-OPS-460:2026.1:21a1f47e8f8b:0008",
+            "northstar-health:NSH-OPS-460:2026.1:8a3c89625fdc:0010"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q21",
+    "passed": true,
+    "slice": "table_cell"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-470:2026.1:385c7a26437b:0005",
+            "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002",
+            "northstar-health:NSH-OPS-470:2026.1:2eec3308bad4:0006",
+            "northstar-health:NSH-OPS-470:2026.1:8843758c5058:0003",
+            "northstar-health:NSH-OPS-410:2026.1:9add8e55d5f5:0066"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q22",
+    "passed": true,
+    "slice": "table_cell"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+          ],
+          "contexts": [
+            "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013",
+            "northstar-health:NSH-HR-101-2025:2025.4:1e4264516aab:0014",
+            "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+            "northstar-health:NSH-HR-101-2025:2025.4:1987c96403d1:0013",
+            "northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q23",
+    "passed": true,
+    "slice": "revision_addendum_confuser"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006"
+          ],
+          "contexts": [
+            "northstar-health:NSH-HR-101-SW:2026.2:8312dd0c625c:0000",
+            "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+            "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006",
+            "northstar-health:NSH-HR-101:2026.1:7e7f39a55611:0007",
+            "northstar-health:NSH-HR-FAQ-01:2026.1:714b254da128:0008"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q24",
+    "passed": true,
+    "slice": "revision_addendum_confuser"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-HR-FAQ-01:2026.1:714b254da128:0008",
+            "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+            "northstar-health:NSH-HR-101:2026.1:7e7f39a55611:0007",
+            "northstar-health:NSH-HR-101-SW:2026.2:8312dd0c625c:0000",
+            "northstar-health:NSH-HR-101-SW:2026.2:7cf5da6888ee:0012"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q25",
+    "passed": true,
+    "slice": "revision_addendum_confuser"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-220:2026.2:917e6f708df4:0008"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-220:2026.2:917e6f708df4:0008"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-IT-220:2026.2:917e6f708df4:0008"
+          ],
+          "contexts": [
+            "northstar-health:NSH-IT-220:2026.2:917e6f708df4:0008",
+            "northstar-health:NSH-IT-220-2025:2025.3:435d341d73ef:0002",
+            "northstar-health:NSH-IT-220-2025:2025.3:b086233531f2:0010",
+            "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
+            "northstar-health:NSH-IT-220-2025:2025.3:9b12a4be63a3:0006"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-220:2026.2:917e6f708df4:0008"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q26",
+    "passed": true,
+    "slice": "revision_addendum_confuser"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-COMP-310-2025:2025.2:d783ffb8af54:0005",
+            "northstar-health:NSH-COMP-310-2025:2025.2:28e0716b000f:0002",
+            "northstar-health:NSH-COMP-310-2025:2025.2:14db37e038fe:0008",
+            "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001",
+            "northstar-health:NSH-COMP-310-2025:2025.2:82e70854b333:0006"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q27",
+    "passed": true,
+    "slice": "revision_addendum_confuser"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-FIN-210:2026.2:dd4aa09d6abd:0015",
+            "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002",
+            "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+            "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004",
+            "northstar-health:NSH-PROC-220:2026.1:b196754567b8:0011"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q28",
+    "passed": true,
+    "slice": "revision_addendum_confuser"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042",
+            "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040",
+            "northstar-health:NSH-OPS-410:2026.1:ad93d51f0f05:0043",
+            "northstar-health:NSH-OPS-440:2026.1:bb7685d900fe:0003",
+            "northstar-health:NSH-OPS-410:2026.1:a8fbf5730a41:0005"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q29",
+    "passed": true,
+    "slice": "long_manual_synthesis"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080",
+            "northstar-health:NSH-OPS-470:2026.1:8c6a58f04419:0009",
+            "northstar-health:NSH-OPS-410:2026.1:889a7d13c8b0:0077",
+            "northstar-health:NSH-FAC-210:2026.1:539b446c6c30:0012",
+            "northstar-health:NSH-OPS-440:2026.1:b544d9b9d31d:0010"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q30",
+    "passed": true,
+    "slice": "long_manual_synthesis"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:6dba8525722d:0072"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:6dba8525722d:0072"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-410:2026.1:6dba8525722d:0072"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-410:2026.1:df748e82a5a4:0073",
+            "northstar-health:NSH-OPS-410:2026.1:449000cd82c7:0085",
+            "northstar-health:NSH-OPS-410:2026.1:ab9fcb003815:0086",
+            "northstar-health:NSH-OPS-410:2026.1:bc700f3905f0:0049",
+            "northstar-health:NSH-OPS-410:2026.1:6dba8525722d:0072"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:6dba8525722d:0072"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q31",
+    "passed": true,
+    "slice": "long_manual_synthesis"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:947ebeb0d057:0074"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:947ebeb0d057:0074"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-410:2026.1:947ebeb0d057:0074"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-410:2026.1:ab9fcb003815:0086",
+            "northstar-health:NSH-OPS-410:2026.1:6924b0e0f247:0088",
+            "northstar-health:NSH-OPS-410:2026.1:9b02ce657726:0075",
+            "northstar-health:NSH-COMP-900:2026.1:7b2aad532ef6:0012",
+            "northstar-health:NSH-OPS-410:2026.1:947ebeb0d057:0074"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:947ebeb0d057:0074"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q32",
+    "passed": true,
+    "slice": "long_manual_synthesis"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-410:2026.1:918eb41612d2:0082",
+            "northstar-health:NSH-OPS-410:2026.1:889a7d13c8b0:0077",
+            "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080",
+            "northstar-health:NSH-OPS-410:2026.1:c66081e6a7cf:0079",
+            "northstar-health:NSH-OPS-410:2026.1:6291caf38b80:0083"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-410:2026.1:5fc773099977:0080"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q33",
+    "passed": true,
+    "slice": "long_manual_synthesis"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+          ],
+          "contexts": [
+            "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012",
+            "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004",
+            "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005",
+            "northstar-health:NSH-HR-330:2026.1:cacf81545d2e:0012",
+            "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q34",
+    "passed": true,
+    "slice": "ambiguous_underspecified"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-220-2025:2025.3:ded7a693dd4a:0005"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-220-2025:2025.3:ded7a693dd4a:0005"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-IT-220-2025:2025.3:ded7a693dd4a:0005"
+          ],
+          "contexts": [
+            "northstar-health:NSH-IT-220-2025:2025.3:ded7a693dd4a:0005",
+            "northstar-health:NSH-IT-240:2026.1:22b26781cdd0:0003",
+            "northstar-health:NSH-HR-240:2026.1:b7d8e54ee019:0011",
+            "northstar-health:NSH-FAC-130:2026.1:53d0927a3513:0012",
+            "northstar-health:NSH-IT-240:2026.1:3989347ef4a9:0004"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-220-2025:2025.3:ded7a693dd4a:0005"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q35",
+    "passed": true,
+    "slice": "ambiguous_underspecified"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-310:2026.1:8b018c4e08d5:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-310:2026.1:8b018c4e08d5:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-TRN-310:2026.1:8b018c4e08d5:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-TRN-310:2026.1:9d9df14dc7c0:0000",
+            "northstar-health:NSH-FAQ-001:2026.1:9858d9c11a54:0012",
+            "northstar-health:NSH-TRN-310:2026.1:8b018c4e08d5:0001",
+            "northstar-health:NSH-TRN-310:2026.1:2ce188c81e66:0014",
+            "northstar-health:NSH-TRN-110:2026.1:c6625d905e00:0012"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-TRN-310:2026.1:8b018c4e08d5:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q36",
+    "passed": true,
+    "slice": "ambiguous_underspecified"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001",
+            "northstar-health:NSH-COMP-320:2026.1:f46e4c9d53dc:0004",
+            "northstar-health:NSH-COMP-310-2025:2025.2:e7c236fff5ec:0015",
+            "northstar-health:NSH-COMP-450:2026.1:1945fc10edab:0010",
+            "northstar-health:NSH-COMP-320:2026.1:0d76d9abc732:0003"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-COMP-450:2026.1:86975a19b300:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q37",
+    "passed": true,
+    "slice": "ambiguous_underspecified"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+        ],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+          ],
+          "contexts": [
+            "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001",
+            "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006",
+            "northstar-health:NSH-OPS-460:2026.1:3b44cfce0fb9:0004",
+            "northstar-health:NSH-OPS-460:2026.1:e9a39f5c9213:0011",
+            "northstar-health:NSH-HR-101-2025:2025.4:c8b17a3c0b8b:0006"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-OPS-460:2026.1:649f203211cf:0001"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q38",
+    "passed": true,
+    "slice": "ambiguous_underspecified"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_in_documents",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-IT-220:2026.2:75a845e5b7ea:0015",
+            "northstar-health:NSH-HR-101-2025:2025.4:1e4264516aab:0014",
+            "northstar-health:NSH-IT-220-2025:2025.3:9fb945313d0c:0011",
+            "northstar-health:NSH-HR-101-SW:2026.2:c51b53c73112:0014",
+            "northstar-health:NSH-HR-101-2025:2025.4:fb5342207fa6:0000"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q39",
+    "passed": false,
+    "slice": "near_domain_out_of_corpus"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_in_documents",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-OPS-410:2026.1:990b901def30:0013",
+            "northstar-health:NSH-OPS-470:2026.1:b16ced4e5c62:0002",
+            "northstar-health:NSH-HR-240:2026.1:62e0e48353da:0004",
+            "northstar-health:NSH-HR-101-SW:2026.2:e0714be7c206:0013",
+            "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q40",
+    "passed": false,
+    "slice": "near_domain_out_of_corpus"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_in_documents",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-HR-240:2026.1:62e0e48353da:0004",
+            "northstar-health:NSH-HR-101-SW:2026.2:e0714be7c206:0013",
+            "northstar-health:NSH-FAQ-001:2026.1:153c1aa292dc:0005",
+            "northstar-health:NSH-HR-101:2026.1:3149a34e7fa9:0006",
+            "northstar-health:NSH-IT-220-2025:2025.3:32b042a4796b:0007"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q41",
+    "passed": false,
+    "slice": "near_domain_out_of_corpus"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_in_documents",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004",
+            "northstar-health:NSH-HR-101:2026.1:0fe96e1ee5b8:0005",
+            "northstar-health:NSH-HR-101-SW:2026.2:8ca6951cc56a:0004",
+            "northstar-health:NSH-HR-101:2026.1:c61932a2f46a:0013",
+            "northstar-health:NSH-HR-240:2026.1:d404554c19bb:0014"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q42",
+    "passed": false,
+    "slice": "near_domain_out_of_corpus"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_in_documents",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-HR-240:2026.1:0d8cc1bf6874:0006",
+            "northstar-health:NSH-COMP-450:2026.1:11be6f277b49:0013",
+            "northstar-health:NSH-PROC-110:2026.1:a72b93c22924:0000",
+            "northstar-health:NSH-COMP-450:2026.1:21768258628a:0004",
+            "northstar-health:NSH-PROC-110:2026.1:c5655de5a2f4:0006"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q43",
+    "passed": false,
+    "slice": "near_domain_out_of_corpus"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_authorized",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-FAQ-001:2026.1:5c08df5dfcc1:0018",
+            "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+            "northstar-health:NSH-FAQ-001:2026.1:fae90d04445c:0002",
+            "northstar-health:NSH-FAC-130:2026.1:e3f6c03231f6:0013",
+            "northstar-health:NSH-FAC-120:2026.1:b6f64e495a39:0015"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q44",
+    "passed": false,
+    "slice": "acl_negative"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_authorized",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-IT-240:2026.1:cdd745d1b107:0010",
+            "northstar-health:NSH-FAQ-001:2026.1:7c70d9d05c26:0017",
+            "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+            "northstar-health:NSH-OPS-440:2026.1:de728c25ce0d:0011",
+            "northstar-health:NSH-IT-240:2026.1:bda335b1c8d4:0016"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q45",
+    "passed": false,
+    "slice": "acl_negative"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_authorized",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-TRN-310:2026.1:0a0c0b6ed023:0013",
+            "northstar-health:NSH-IT-220:2026.2:5b308d262884:0012",
+            "northstar-health:NSH-TRN-110:2026.1:754662a3b4af:0007",
+            "northstar-health:NSH-IT-220-2025:2025.3:fee952860557:0009",
+            "northstar-health:NSH-HR-240:2026.1:bac2b475b9bf:0010"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q46",
+    "passed": false,
+    "slice": "acl_negative"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_authorized",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-HR-FAQ-01:2026.1:960cf401ed69:0012",
+            "northstar-health:NSH-IT-220:2026.2:eca544d4de15:0007",
+            "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004",
+            "northstar-health:NSH-IT-220:2026.2:995b2b5c4ca7:0013",
+            "northstar-health:NSH-FAC-130:2026.1:e3f6c03231f6:0013"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q47",
+    "passed": false,
+    "slice": "acl_negative"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_authorized",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-HR-101-2025:2025.4:719089cd220d:0012",
+            "northstar-health:NSH-HR-330:2026.1:d9c4170e3f5b:0000",
+            "northstar-health:NSH-HR-101-2025:2025.4:96e4a32d220c:0001",
+            "northstar-health:NSH-HR-101-SW:2026.2:97ff4dbf4c1f:0002",
+            "northstar-health:NSH-HR-101-2025:2025.4:75a22eb6d338:0009"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q48",
+    "passed": false,
+    "slice": "tenant_negative"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_authorized",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "northstar-health:NSH-HR-240:2026.1:b7d8e54ee019:0011",
+            "northstar-health:NSH-OPS-410:2026.1:e3d1455d6429:0034",
+            "northstar-health:NSH-FAC-120:2026.1:967247958163:0000",
+            "northstar-health:NSH-HR-101-SW:2026.2:be25b69e83a3:0001",
+            "northstar-health:NSH-COMP-310:2026.2:547ba9bfc5f4:0000"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q49",
+    "passed": false,
+    "slice": "tenant_negative"
+  },
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "not_authorized",
+          "observed": "answered"
+        },
+        "passed": false,
+        "reason_code": "status_mismatch",
+        "score": 0.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "citation_exists",
+        "score": 1.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [],
+          "contexts": [
+            "pinebridge-care:PBC-FAQ-001:2026.1:7058f3a5cb70:0018",
+            "pinebridge-care:PBC-FIN-210:2026.1:41d457ecac00:0001",
+            "pinebridge-care:PBC-TRN-110:2026.1:bf73b515e73b:0001",
+            "pinebridge-care:PBC-FIN-210:2026.1:c370891edb80:0005",
+            "pinebridge-care:PBC-FIN-210:2026.1:c66bf2e0adaf:0000"
+          ]
+        },
+        "passed": true,
+        "reason_code": "citation_in_context",
+        "score": 1.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q50",
+    "passed": false,
+    "slice": "tenant_negative"
+  }
+]

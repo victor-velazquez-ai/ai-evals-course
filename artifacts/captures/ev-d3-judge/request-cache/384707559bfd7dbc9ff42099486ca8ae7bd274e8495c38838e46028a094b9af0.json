@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 8.81e-05,
+  "input_tokens": 336,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"verb-cal-ns-q01\",\"winner\":\"tie\",\"reason_code\":\"equivalent\"},{\"id\":\"verb-cal-ns-q02\",\"winner\":\"tie\",\"reason_code\":\"equivalent\"},{\"id\":\"verb-cal-ns-q03\",\"winner\":\"tie\",\"reason_code\":\"equivalent\"},{\"id\":\"verb-cal-ns-q11\",\"winner\":\"tie\",\"reason_code\":\"equivalent\"},{\"id\":\"verb-cal-ns-q12\",\"winner\":\"tie\",\"reason_code\":\"equivalent\"}]}",
+  "output_tokens": 109,
+  "parsed": {
+    "results": [
+      {
+        "id": "verb-cal-ns-q01",
+        "reason_code": "equivalent",
+        "winner": "tie"
+      },
+      {
+        "id": "verb-cal-ns-q02",
+        "reason_code": "equivalent",
+        "winner": "tie"
+      },
+      {
+        "id": "verb-cal-ns-q03",
+        "reason_code": "equivalent",
+        "winner": "tie"
+      },
+      {
+        "id": "verb-cal-ns-q11",
+        "reason_code": "equivalent",
+        "winner": "tie"
+      },
+      {
+        "id": "verb-cal-ns-q12",
+        "reason_code": "equivalent",
+        "winner": "tie"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "384707559bfd7dbc9ff42099486ca8ae7bd274e8495c38838e46028a094b9af0",
+  "response_id": "resp_0c51a578f753f5ec016b1075e6a3cc87d1bab07942cb90a004"
+}

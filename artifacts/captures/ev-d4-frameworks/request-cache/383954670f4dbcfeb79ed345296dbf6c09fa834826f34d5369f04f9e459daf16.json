@@ -1,0 +1,47 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 2358,
+  "cost_usd": 0.00018138,
+  "input_tokens": 2361,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"classifications\":[{\"statement\":\"People Operations classifies each position as full-time, part-time, temporary, or per diem and as exempt or nonexempt under wage-and-hour requirements.\",\"reason\":\"The context does not describe position classifications or exempt and nonexempt status.\",\"attributed\":0},{\"statement\":\"Managers may not promise a classification change.\",\"reason\":\"The context does not state rules about managers promising classification changes.\",\"attributed\":0},{\"statement\":\"A change becomes effective only after People Operations issues written confirmation and updates the HR record.\",\"reason\":\"The context does not mention classification changes, written confirmation, or HR record updates.\",\"attributed\":0},{\"statement\":\"Full-time employees receive 18 paid-time-off days per calendar year.\",\"reason\":\"The context gives a carryover limit of at most 5 unused PTO days, but does not state the annual PTO allowance for full-time employees or support the figure of 18 days.\",\"attributed\":0},{\"statement\":\"PTO is credited and displayed through the timekeeping system according to the employee's eligibility date.\",\"reason\":\"The context mentions timekeeping and PTO balances, but does not state that PTO is credited according to an eligibility date or displayed on that basis.\",\"attributed\":0},{\"statement\":\"Part-time and temporary employees should consult their written eligibility notice; the full-time allowance must not be assumed for another category.\",\"reason\":\"The context does not discuss part-time or temporary employee PTO eligibility or direct employees to consult a written eligibility notice.\",\"attributed\":0}]}",
+  "output_tokens": 315,
+  "parsed": {
+    "classifications": [
+      {
+        "attributed": 0,
+        "reason": "The context does not describe position classifications or exempt and nonexempt status.",
+        "statement": "People Operations classifies each position as full-time, part-time, temporary, or per diem and as exempt or nonexempt under wage-and-hour requirements."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not state rules about managers promising classification changes.",
+        "statement": "Managers may not promise a classification change."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not mention classification changes, written confirmation, or HR record updates.",
+        "statement": "A change becomes effective only after People Operations issues written confirmation and updates the HR record."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context gives a carryover limit of at most 5 unused PTO days, but does not state the annual PTO allowance for full-time employees or support the figure of 18 days.",
+        "statement": "Full-time employees receive 18 paid-time-off days per calendar year."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context mentions timekeeping and PTO balances, but does not state that PTO is credited according to an eligibility date or displayed on that basis.",
+        "statement": "PTO is credited and displayed through the timekeeping system according to the employee's eligibility date."
+      },
+      {
+        "attributed": 0,
+        "reason": "The context does not discuss part-time or temporary employee PTO eligibility or direct employees to consult a written eligibility notice.",
+        "statement": "Part-time and temporary employees should consult their written eligibility notice; the full-time allowance must not be assumed for another category."
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "383954670f4dbcfeb79ed345296dbf6c09fa834826f34d5369f04f9e459daf16",
+  "response_id": "resp_035858ca2d0fd39c016b10766fe20487d1952b86ecc545783f"
+}

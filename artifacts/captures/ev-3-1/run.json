@@ -1,0 +1,47 @@
+{
+  "capture_mode": "offline",
+  "command": "uv run --frozen python -m ai_evals_course.demos.ev_3_1 --capture-dir artifacts/captures/ev-3-1",
+  "data_hashes": {
+    "calibration_labels": "a3fb506f6eb496364675e46f0275f46c638ec98634255ce034f90bc999d1b0cf",
+    "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
+    "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
+    "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
+  },
+  "duration_seconds": 0.00201,
+  "exit_code": 0,
+  "git_commit": "uncommitted",
+  "git_dirty": true,
+  "heavy_lock": {
+    "available_memory_mb": 5418.21,
+    "minimum_available_mb": 4000.0,
+    "operation": "capture-ev-3-1"
+  },
+  "key_values": {
+    "audit_sample": 6,
+    "audit_status": "pending_lead_audit",
+    "calibration_labels": 30,
+    "northstar_gold": 50
+  },
+  "ledger_call_count": 140,
+  "ledger_spend_usd": 0.029691215,
+  "lesson_id": "ev-3-1",
+  "live_requested": false,
+  "model_id": null,
+  "package_versions": {
+    "ai-evals-course": "0.1.0",
+    "deepeval": "4.3.7",
+    "grpcio": "1.85.4",
+    "langfuse": "5.3.0",
+    "langgraph": "1.2.25",
+    "langsmith": "0.16.5",
+    "openai": "3.62.2",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "ragas": "0.4.4",
+    "ruff": "0.17.6"
+  },
+  "provider": "none",
+  "redaction_status": "passed",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T20:09:40.178940+00:00"
+}

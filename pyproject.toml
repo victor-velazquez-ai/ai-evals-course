@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-evals-course"
+version = "0.1.0"
+description = "Curso 07: Evals profesionales, del análisis de errores al CI gate"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Victor Miguel Velazquez Espitia" }]
+dependencies = [
+  "langgraph==1.2.25",
+  "pydantic==2.14.4",
+  "psutil==7.2.2",
+]
+
+[project.optional-dependencies]
+live = [
+  "openai==3.62.2",
+  "ragas==0.4.4",
+  "deepeval==4.3.7",
+  "grpcio==1.85.4",
+  "numpy==2.5.5",
+  "pandas==3.1.2",
+  "scipy==1.18.1",
+]
+vendors = [
+  "langfuse==5.3.0",
+  "langsmith==0.16.5",
+  "grpcio==1.85.4",
+]
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.6",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_evals_course"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --basetemp=.cache/pytest"
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+markers = [
+  "live: requiere OpenAI y presupuesto explícito",
+  "vendor: requiere una cuenta de Langfuse o LangSmith",
+  "optional: demostración complementaria",
+  "heavy: requiere el lock compartido y memoria disponible",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+

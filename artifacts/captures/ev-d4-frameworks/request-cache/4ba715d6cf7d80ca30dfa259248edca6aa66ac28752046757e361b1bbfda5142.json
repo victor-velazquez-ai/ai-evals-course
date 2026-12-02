@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1226,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00031065,
+  "input_tokens": 1229,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context only explains PTO carryover and expiration rules; it does not state whether the 2026 allowance is 15 or 18 days. The answer gives an 18-day full-time allowance, but that information is not supported by the context.\",\"verdict\":0}",
+  "output_tokens": 69,
+  "parsed": {
+    "reason": "The context only explains PTO carryover and expiration rules; it does not state whether the 2026 allowance is 15 or 18 days. The answer gives an 18-day full-time allowance, but that information is not supported by the context.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "4ba715d6cf7d80ca30dfa259248edca6aa66ac28752046757e361b1bbfda5142",
+  "response_id": "resp_05440aa1b05eb008016b1076cc27c487d19f0d8dd6ad922d85"
+}

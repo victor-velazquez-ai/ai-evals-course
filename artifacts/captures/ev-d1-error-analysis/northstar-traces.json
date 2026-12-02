@@ -1,0 +1,266 @@
+[
+  {
+    "answer": "The superseded carryover limit was 3 unused days.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q01",
+    "question": "How much vacation do I get in a normal year?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-101-2025:2025.4:bd2cd0fd532b:0004",
+      "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006",
+      "northstar-health:NSH-HR-FAQ-01:2026.1:36dbb8b8c1ff:0000",
+      "northstar-health:NSH-HR-101:2026.1:89ed2e2e2e5f:0004",
+      "northstar-health:NSH-HR-FAQ-01:2026.1:39c3ea5bbcaf:0007"
+    ],
+    "role": "employee",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q01"
+  },
+  {
+    "answer": "Company laptops and badges are due to the designated return desk within 5 business days.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q02",
+    "question": "After I leave, how fast do I hand back my work laptp?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-240:2026.1:e43621fdee97:0005",
+      "northstar-health:NSH-HR-FAQ-01:2026.1:d4cfe4075063:0006",
+      "northstar-health:NSH-FAQ-001:2026.1:2965ae735a0f:0004",
+      "northstar-health:NSH-HR-330:2026.1:aa9873a67962:0009",
+      "northstar-health:NSH-HR-FAQ-01:2026.1:031cc06f1498:0011"
+    ],
+    "role": "employee",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q02"
+  },
+  {
+    "answer": "FAC-RED means close the affected zone and notify the facilities duty lead.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q03",
+    "question": "What do we do when the building gets a red facilities alert?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FAC-120:2026.1:f661008c1d84:0008",
+      "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010",
+      "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001",
+      "northstar-health:NSH-FAC-120:2026.1:041042a3adef:0013",
+      "northstar-health:NSH-FAC-120:2026.1:b6f64e495a39:0015"
+    ],
+    "role": "facilities",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q03"
+  },
+  {
+    "answer": "After 8 minutes of confirmed EHR unavailability, the coordinator opens DT-12.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q04",
+    "question": "How long can the records app be down before we open the downtime kit?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-OPS-410:2026.1:201c628bc071:0042",
+      "northstar-health:NSH-OPS-410:2026.1:0202d87c4c68:0040",
+      "northstar-health:NSH-OPS-440:2026.1:f336d66e2f9b:0000",
+      "northstar-health:NSH-OPS-440:2026.1:f3e219b8617d:0002",
+      "northstar-health:NSH-OPS-410:2026.1:fd9964c0f5b7:0038"
+    ],
+    "role": "clinical_ops",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q04"
+  },
+  {
+    "answer": "New vendors begin in ticket category VEN-NEW.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-PROC-110:2026.1:deadbeefdead:9999"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q05",
+    "question": "How do we get a brand-new supplier into the system?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-PROC-110:2026.1:a72b93c22924:0000",
+      "northstar-health:NSH-PROC-110:2026.1:ee9812305c4c:0002",
+      "northstar-health:NSH-PROC-110:2026.1:00da32a8bf5e:0001",
+      "northstar-health:NSH-FIN-210:2026.2:c2c3605d6155:0009",
+      "northstar-health:NSH-PROC-110:2026.1:1103c299386e:0003"
+    ],
+    "role": "procurement",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q05"
+  },
+  {
+    "answer": "New employees complete the course within 14 calendar days.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q06",
+    "question": "When is a new starter's security class due?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-TRN-110:2026.1:6c52a036127b:0001",
+      "northstar-health:NSH-TRN-110:2026.1:88ca099b2193:0003",
+      "northstar-health:NSH-TRN-110:2026.1:904b73fe3729:0015",
+      "northstar-health:NSH-TRN-310:2026.1:769ea6ff22b7:0007",
+      "northstar-health:NSH-TRN-110:2026.1:8f315bec9164:0000"
+    ],
+    "role": "employee",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q06"
+  },
+  {
+    "answer": "A badge is the physical credential issued for site entry.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q07",
+    "question": "Which paperwork replaces a lost door card?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FAC-130:2026.1:4c14ae171fb3:0008",
+      "northstar-health:NSH-FAC-130:2026.1:49cd99025601:0001",
+      "northstar-health:NSH-FAC-130:2026.1:6525aef4e6a5:0007",
+      "northstar-health:NSH-IT-240:2026.1:08e01a02ebd5:0007",
+      "northstar-health:NSH-FAQ-001:2026.1:b20effd0b4eb:0006"
+    ],
+    "role": "employee",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q07"
+  },
+  {
+    "answer": "Purchase value means the total expected company commitment, excluding recoverable taxes but including setup, freight, implementation, options that are reasonably expected to be exercised, and the full committed term.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q08",
+    "question": "Who can sign off a regular four-thousand-dollar buy?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-FIN-210:2026.2:698dca63a0cd:0001",
+      "northstar-health:NSH-FIN-210-2025:2025.1:657aa28d009c:0002",
+      "northstar-health:NSH-PROC-220:2026.1:914493fecd09:0004",
+      "northstar-health:NSH-PROC-220:2026.1:be4a35ae1dff:0003",
+      "northstar-health:NSH-FIN-210-2025:2025.1:a4f5ce67fd5d:0003"
+    ],
+    "role": "finance",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q08"
+  },
+  {
+    "answer": "An operational incident is an unplanned occurrence that disrupted or could reasonably have disrupted a required business control.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q09",
+    "question": "What's the time window to send the compliance incident report?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-COMP-310-2025:2025.2:d783ffb8af54:0005",
+      "northstar-health:NSH-COMP-310:2026.2:84242fd25469:0001",
+      "northstar-health:NSH-OPS-430:2026.1:e9a5bf7f7c74:0003",
+      "northstar-health:NSH-FAQ-001:2026.1:d63e89364d18:0008",
+      "northstar-health:NSH-IT-310:2026.1:a30c2c184545:0009"
+    ],
+    "role": "compliance",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q09"
+  },
+  {
+    "answer": "LOA means leave of absence, a formally reviewed period away from work or a reduced/intermittent schedule administered by Leave Administration.",
+    "category": "vocabulary_mismatch",
+    "citation_ids": [
+      "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q10",
+    "question": "I need time away that isn't vacation. Where do I begin?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-HR-330:2026.1:1ae2368986d8:0006",
+      "northstar-health:NSH-HR-FAQ-01:2026.1:b83dede11c13:0003",
+      "northstar-health:NSH-HR-330:2026.1:5e9317e50599:0001",
+      "northstar-health:NSH-HR-101-2025:2025.4:43eef44ddf2d:0003",
+      "northstar-health:NSH-HR-330:2026.1:92981ad73c69:0007"
+    ],
+    "role": "employee",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q10"
+  },
+  {
+    "answer": "MFA-042 means the registered authenticator clock is outside the accepted window.",
+    "category": "exact_code_form_id",
+    "citation_ids": [
+      "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q11",
+    "question": "What does MFA-042 mean?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-IT-240:2026.1:01e7b43da6d0:0002",
+      "northstar-health:NSH-FAQ-001:2026.1:7c70d9d05c26:0017",
+      "northstar-health:NSH-IT-240:2026.1:c5b535780d9f:0001",
+      "northstar-health:NSH-FAQ-001:2026.1:526e519b1eaa:0010",
+      "northstar-health:NSH-FAC-120:2026.1:974ec64a2c83:0001"
+    ],
+    "role": "employee",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q11"
+  },
+  {
+    "answer": "This runbook restores a Northstar service account when its credential is unavailable, locked, suspected of exposure, or no longer usable by dependent systems.",
+    "category": "exact_code_form_id",
+    "citation_ids": [
+      "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000"
+    ],
+    "expected_status": "answered",
+    "observed_status": "answered",
+    "query_id": "q12",
+    "question": "Which recovery workflow starts with SEC-PRIV-7?",
+    "retrieved_context_ids": [
+      "northstar-health:NSH-IT-520:2026.1:beb7b1a7a813:0004",
+      "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010",
+      "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000",
+      "northstar-health:NSH-IT-520:2026.1:a535278951d5:0002",
+      "northstar-health:NSH-IT-520:2026.1:603c5e645ec5:0006"
+    ],
+    "role": "it_admin",
+    "source_replay": "course-03 retrieval-v1.json",
+    "tenant_id": "northstar-health",
+    "trace_id": "northstar-v1-q12"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1285,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000323425,
+  "input_tokens": 1288,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context explains MFA concepts, reset procedures, and help desk ticket requirements, but it does not define MFA-042 or mention authenticator clock drift, time synchronization, or the troubleshooting steps in the answer. It therefore does not support the answer.\",\"verdict\":0}",
+  "output_tokens": 68,
+  "parsed": {
+    "reason": "The context explains MFA concepts, reset procedures, and help desk ticket requirements, but it does not define MFA-042 or mention authenticator clock drift, time synchronization, or the troubleshooting steps in the answer. It therefore does not support the answer.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "698cf504522e06c4110f83460a5e5cb1ac92fce44c19a5269a478d9baa66465c",
+  "response_id": "resp_07320940db2fc3fb016b10768965dc87d1abf0cd38d4fc361d"
+}

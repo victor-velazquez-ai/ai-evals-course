@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1297,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000320625,
+  "input_tokens": 1300,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context directly explains the FAC-RED response, including closing the affected zone, notifying the facilities duty lead, and the reporting and access-control procedures. The answer reproduces this relevant information.\",\"verdict\":1}",
+  "output_tokens": 57,
+  "parsed": {
+    "reason": "The context directly explains the FAC-RED response, including closing the affected zone, notifying the facilities duty lead, and the reporting and access-control procedures. The answer reproduces this relevant information.",
+    "verdict": 1
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "d4bc9a02524559cc29045288366fc2b0f9e3a0c792301f52ca072ff239792cc6",
+  "response_id": "resp_024e1f54c16f54d9016b107679bc1887d1b8d439aca57e7925"
+}

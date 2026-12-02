@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 9.49e-05,
+  "input_tokens": 429,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"cal-ns-q13\",\"winner\":\"B\",\"reason_code\":\"evidence\"},{\"id\":\"cal-ns-q17\",\"winner\":\"B\",\"reason_code\":\"evidence\"},{\"id\":\"cal-ns-q23\",\"winner\":\"B\",\"reason_code\":\"evidence\"},{\"id\":\"cal-ns-q29\",\"winner\":\"B\",\"reason_code\":\"evidence\"},{\"id\":\"cal-ns-q34\",\"winner\":\"B\",\"reason_code\":\"evidence\"}]}",
+  "output_tokens": 104,
+  "parsed": {
+    "results": [
+      {
+        "id": "cal-ns-q13",
+        "reason_code": "evidence",
+        "winner": "B"
+      },
+      {
+        "id": "cal-ns-q17",
+        "reason_code": "evidence",
+        "winner": "B"
+      },
+      {
+        "id": "cal-ns-q23",
+        "reason_code": "evidence",
+        "winner": "B"
+      },
+      {
+        "id": "cal-ns-q29",
+        "reason_code": "evidence",
+        "winner": "B"
+      },
+      {
+        "id": "cal-ns-q34",
+        "reason_code": "evidence",
+        "winner": "B"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "729ed98525f51859d2511a689185165f4fcb7ce67e6509c189778c5feb997ef0",
+  "response_id": "resp_0e015da32e446797016b1075e2527c87d197207a3d59dafaea"
+}

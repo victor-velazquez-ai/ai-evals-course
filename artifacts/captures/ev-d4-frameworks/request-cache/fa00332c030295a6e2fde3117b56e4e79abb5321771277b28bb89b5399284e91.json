@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1315,
+  "cost_usd": 4.745e-05,
+  "input_tokens": 1318,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context discusses carryover limits, holiday coding, and leave procedures, but it does not state the normal annual vacation allowance or the eligibility categories. The answer's specific claim of 18 PTO days for full-time employees is unsupported by the context.\",\"verdict\":0}",
+  "output_tokens": 68,
+  "parsed": {
+    "reason": "The context discusses carryover limits, holiday coding, and leave procedures, but it does not state the normal annual vacation allowance or the eligibility categories. The answer's specific claim of 18 PTO days for full-time employees is unsupported by the context.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "fa00332c030295a6e2fde3117b56e4e79abb5321771277b28bb89b5399284e91",
+  "response_id": "resp_0246593d3fa80fdf016b10766a2f0c87d18f49a6952ac627fb"
+}

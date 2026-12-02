@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "citation_unknown": {
+      "cause": "invented evidence identifier",
+      "claim_scope": "these 24 traces only",
+      "count_in_24_traces": 1,
+      "impact": "unverifiable answer",
+      "proposed_oracle": "citation_membership",
+      "stage": "generation"
+    },
+    "contract_preserved": {
+      "cause": "contract preserved",
+      "claim_scope": "these 24 traces only",
+      "count_in_24_traces": 20,
+      "impact": "none observed",
+      "proposed_oracle": "contract_suite",
+      "stage": "control"
+    },
+    "tool_sequence_mismatch": {
+      "cause": "incorrect trajectory",
+      "claim_scope": "these 24 traces only",
+      "count_in_24_traces": 3,
+      "impact": "wrong or missing operation",
+      "proposed_oracle": "tool_order",
+      "stage": "execution"
+    }
+  },
+  "schema_version": 1,
+  "trace_count": 24
+}

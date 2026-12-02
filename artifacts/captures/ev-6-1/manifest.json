@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "bytes": 95,
+      "path": "command.txt",
+      "sha256": "9f987515ff7bcd570c18fb1f1ff9fd2fe1192a27f0aa012441e61547924d3ff3"
+    },
+    {
+      "bytes": 41965,
+      "path": "ragas-inputs.json",
+      "sha256": "8534fdf524756c90513e71121e7f193c1fbb126848410df7cb9956c410eb2c84"
+    },
+    {
+      "bytes": 52356,
+      "path": "ragas-results.json",
+      "sha256": "4aa3a55a37524bf7db2c7e13793b9d61d15c4a0ed3dc0fbfd8f13de7ac7b0b71"
+    },
+    {
+      "bytes": 1474,
+      "path": "run.json",
+      "sha256": "4bc8443547cef67726eaf76640f7657555fd4c0c10615481de9939952897df2d"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 172,
+      "path": "stdout.ansi",
+      "sha256": "296cc4e19e83e51aa7025563918a35b7b0e24ce61ff1e1deff99dcaba38ccd97"
+    },
+    {
+      "bytes": 161,
+      "path": "stdout.txt",
+      "sha256": "cbf7fb5bb027d3ddd10dfbeb9cc85a76aedfd1c3cd775a88be29fed70809f4ae"
+    }
+  ],
+  "package_sha256": "914389d4fa07d6d30536979f15981ed92199304f255065b7fe2dfea32bd785ef",
+  "schema_version": 1
+}

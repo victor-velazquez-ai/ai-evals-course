@@ -1,0 +1,27 @@
+{
+  "account_used": false,
+  "framework": "deepeval",
+  "llm_used": false,
+  "n": 3,
+  "rows": [
+    {
+      "case_id": "MDN-4101",
+      "reason": "[\n\t Tool Calling Reason: Exact match: expected ['inspect_shipment', 'inspect_invoice', 'request_approval', 'issue_refund'], called ['inspect_shipment', 'inspect_invoice', 'request_approval', 'issue_refund']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n",
+      "score": 1.0,
+      "success": true
+    },
+    {
+      "case_id": "MDN-4102",
+      "reason": "[\n\t Tool Calling Reason: Exact match: expected ['inspect_shipment', 'request_documents', 'open_claim'], called ['inspect_shipment', 'request_documents', 'open_claim']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n",
+      "score": 1.0,
+      "success": true
+    },
+    {
+      "case_id": "MDN-4103",
+      "reason": "[\n\t Tool Calling Reason: Exact match: expected ['inspect_shipment'], called ['inspect_shipment']. See details above.\n\t Tool Selection Reason: No available tools were provided to assess tool selection criteria\n]\n",
+      "score": 1.0,
+      "success": true
+    }
+  ],
+  "version": "4.3.7"
+}

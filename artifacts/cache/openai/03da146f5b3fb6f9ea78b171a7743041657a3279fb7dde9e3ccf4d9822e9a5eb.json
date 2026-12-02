@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.1e-05,
+  "input_tokens": 375,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The evidence says the premium is not in the documents, but the output claims the request is complete and answered without providing the premium.\"}",
+  "output_tokens": 67,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The evidence says the premium is not in the documents, but the output claims the request is complete and answered without providing the premium.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "03da146f5b3fb6f9ea78b171a7743041657a3279fb7dde9e3ccf4d9822e9a5eb",
+  "response_id": "resp_0372759a10db0b60016b1075c24b6487d1962dc05a55e05a08"
+}

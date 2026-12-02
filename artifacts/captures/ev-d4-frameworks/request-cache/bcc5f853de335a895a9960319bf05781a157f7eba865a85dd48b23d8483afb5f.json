@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1322,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00033875,
+  "input_tokens": 1325,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context describes the 2025 handbook and explicitly identifies 15 days as a superseded allowance, but it does not establish the 2026 policy or support the answer's claim that full-time employees receive 18 days. It therefore cannot verify whether the 2026 allowance is 15 or 18 days.\",\"verdict\":0}",
+  "output_tokens": 82,
+  "parsed": {
+    "reason": "The context describes the 2025 handbook and explicitly identifies 15 days as a superseded allowance, but it does not establish the 2026 policy or support the answer's claim that full-time employees receive 18 days. It therefore cannot verify whether the 2026 allowance is 15 or 18 days.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "bcc5f853de335a895a9960319bf05781a157f7eba865a85dd48b23d8483afb5f",
+  "response_id": "resp_061875d2d2e214d9016b1076c8deb887d19c3cb71a8356b433"
+}

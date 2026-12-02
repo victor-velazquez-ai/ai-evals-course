@@ -1,0 +1,67 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 2181,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000706025,
+  "input_tokens": 2184,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"classifications\":[{\"statement\":\"FAC-RED means close the affected zone and notify the facilities duty lead.\",\"reason\":\"The context explicitly defines FAC-RED as closing the affected zone and notifying the Facilities duty lead.\",\"attributed\":1},{\"statement\":\"The designation is used when a facilities condition requires immediate access control and coordinated assessment.\",\"reason\":\"The context states that FAC-RED is used when a facilities condition requires immediate access control and coordinated assessment.\",\"attributed\":1},{\"statement\":\"It does not describe a medical condition or authorize staff to perform technical repairs.\",\"reason\":\"The context explicitly says the designation does not describe a medical condition or authorize staff to perform technical repairs.\",\"attributed\":1},{\"statement\":\"Building events use hotline category FAC-URGENT.\",\"reason\":\"The context states that building events use hotline category FAC-URGENT.\",\"attributed\":1},{\"statement\":\"The caller gives the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location.\",\"reason\":\"The context lists each of these details as information the caller gives when reporting through FAC-URGENT.\",\"attributed\":1},{\"statement\":\"If the hotline cannot be reached, use the published backup contact and keep the area controlled.\",\"reason\":\"The context gives this exact instruction for when the hotline cannot be reached.\",\"attributed\":1},{\"statement\":\"The affected zone is the smallest area that can be closed safely while assessment begins.\",\"reason\":\"The context explicitly defines the affected zone this way.\",\"attributed\":1},{\"statement\":\"The Facilities duty lead is the role coordinating building response.\",\"reason\":\"The context explicitly identifies the Facilities duty lead as the role coordinating building response.\",\"attributed\":1},{\"statement\":\"A site coordinator manages local communications and operational relocation.\",\"reason\":\"The context explicitly states that a site coordinator manages local communications and operational relocation.\",\"attributed\":1},{\"statement\":\"Reentry is the documented decision that ordinary access may resume, sometimes with stated limitations.\",\"reason\":\"The context defines reentry as the documented decision that ordinary access may resume, sometimes with stated limitations.\",\"attributed\":1}]}",
+  "output_tokens": 430,
+  "parsed": {
+    "classifications": [
+      {
+        "attributed": 1,
+        "reason": "The context explicitly defines FAC-RED as closing the affected zone and notifying the Facilities duty lead.",
+        "statement": "FAC-RED means close the affected zone and notify the facilities duty lead."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context states that FAC-RED is used when a facilities condition requires immediate access control and coordinated assessment.",
+        "statement": "The designation is used when a facilities condition requires immediate access control and coordinated assessment."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context explicitly says the designation does not describe a medical condition or authorize staff to perform technical repairs.",
+        "statement": "It does not describe a medical condition or authorize staff to perform technical repairs."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context states that building events use hotline category FAC-URGENT.",
+        "statement": "Building events use hotline category FAC-URGENT."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context lists each of these details as information the caller gives when reporting through FAC-URGENT.",
+        "statement": "The caller gives the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context gives this exact instruction for when the hotline cannot be reached.",
+        "statement": "If the hotline cannot be reached, use the published backup contact and keep the area controlled."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context explicitly defines the affected zone this way.",
+        "statement": "The affected zone is the smallest area that can be closed safely while assessment begins."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context explicitly identifies the Facilities duty lead as the role coordinating building response.",
+        "statement": "The Facilities duty lead is the role coordinating building response."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context explicitly states that a site coordinator manages local communications and operational relocation.",
+        "statement": "A site coordinator manages local communications and operational relocation."
+      },
+      {
+        "attributed": 1,
+        "reason": "The context defines reentry as the documented decision that ordinary access may resume, sometimes with stated limitations.",
+        "statement": "Reentry is the documented decision that ordinary access may resume, sometimes with stated limitations."
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "f810e4ffee33595b2a7d8342498f2bb629f86ed3509be7a269d5338687fec83b",
+  "response_id": "resp_063aa27b8233d209016b10767f64f887d1acf02f292fc723cc"
+}

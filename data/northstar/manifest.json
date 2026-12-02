@@ -1,0 +1,12 @@
+{
+  "answerable_count": 38,
+  "chunk_count": 799,
+  "chunks_sha256": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
+  "corpus_hash": "c40b45bd9344075dd0ff9b0ad95c29257030135d27f486aef5b90b4242024e53",
+  "document_count": 44,
+  "eval_sha256": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
+  "question_count": 50,
+  "schema_version": 1,
+  "unanswerable_count": 12,
+  "validated_against_sources": true
+}

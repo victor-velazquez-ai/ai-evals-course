@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1739,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000433575,
+  "input_tokens": 1742,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context provides opening readiness and communication guidance, including OPS-OPEN-7 and final OPS-READY entry, but it contains no EHR downtime activation or closeout checkpoints. The answer's detailed opening checklist and downtime procedures are not supported by the context, so it was not useful for arriving at the answer as a whole.\",\"verdict\":0}",
+  "output_tokens": 84,
+  "parsed": {
+    "reason": "The context provides opening readiness and communication guidance, including OPS-OPEN-7 and final OPS-READY entry, but it contains no EHR downtime activation or closeout checkpoints. The answer's detailed opening checklist and downtime procedures are not supported by the context, so it was not useful for arriving at the answer as a whole.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "1fa0f9094fd3b95a97425505ba152e0577e2d4dbfdc80e3fc62b61c5baa6648a",
+  "response_id": "resp_0e9ab9cbb6b5c8f9016b1076dbceb487d18332a5f739434576"
+}

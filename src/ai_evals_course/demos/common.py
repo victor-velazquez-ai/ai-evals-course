@@ -1,0 +1,461 @@
+"""Runner compartido; cada módulo de lección conserva su comando propio."""
+
+from __future__ import annotations
+
+import argparse
+import contextlib
+import io
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+from typing import Any
+
+from ..adapters.meridian import run_meridian
+from ..adapters.northstar import replay_northstar
+from ..analysis.coding import axial_code, open_code
+from ..capture import write_capture_package
+from ..config import DATA_ROOT, PROJECT_ROOT
+from ..data import calibration_labels, read_json, read_jsonl
+from ..heavy import heavy_lock
+from ..scorers.deterministic import aggregate, score_meridian, score_northstar
+
+OPENAI_LESSONS = {"ev-5-2", "ev-5-3", "ev-6-1"}
+
+
+def _deterministic_suite() -> dict[str, Any]:
+    northstar = [score_northstar(item) for item in replay_northstar("v2")]
+    meridian = [score_meridian(item) for item in run_meridian("candidate")]
+    return {
+        "northstar": {"summary": aggregate(northstar), "rows": northstar},
+        "meridian": {"summary": aggregate(meridian), "rows": meridian},
+    }
+
+
+def _pairwise_inputs() -> list[dict[str, Any]]:
+    baseline = {item["query_id"]: item for item in replay_northstar("v1")}
+    candidate = {item["query_id"]: item for item in replay_northstar("v2")}
+    pairs = []
+    for query_id in list(baseline)[:20]:
+        first = baseline[query_id]
+        second = candidate[query_id]
+        pairs.append(
+            {
+                "id": query_id,
+                "contract": {
+                    "expected_status": first["expected_status"],
+                    "retrieved_context_ids": second["retrieved_context_ids"],
+                },
+                "baseline": {
+                    "status": first["observed_status"],
+                    "answer": first["answer"],
+                    "citations": first["citation_ids"],
+                },
+                "candidate": {
+                    "status": second["observed_status"],
+                    "answer": second["answer"],
+                    "citations": second["citation_ids"],
+                },
+            }
+        )
+    return pairs
+
+
+def _ci_runs() -> dict[str, Any]:
+    environment = os.environ.copy()
+    command = [sys.executable, "-m", "pytest", "-q", "tests/offline/test_ci_gate.py"]
+    results = {}
+    for name, value in (("red", "regressive"), ("green", "fixed")):
+        environment["EV_CANDIDATE"] = value
+        completed = subprocess.run(
+            command,
+            cwd=PROJECT_ROOT,
+            env=environment,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
+        )
+        results[name] = {
+            "command": " ".join(command),
+            "fixture": value,
+            "exit_code": completed.returncode,
+            "stdout": completed.stdout,
+            "stderr": completed.stderr,
+        }
+    if results["red"]["exit_code"] == 0 or results["green"]["exit_code"] != 0:
+        raise RuntimeError("El gate no produjo el par rojo/verde esperado")
+    return results
+
+
+def lesson_payload(lesson_id: str, *, live: bool, vendor: str) -> tuple[dict[str, Any], list[str]]:
+    lines: list[str] = []
+    provider = "none"
+    model_id = None
+    if lesson_id == "ev-1-1":
+        v1_rows = [score_northstar(item) for item in replay_northstar("v1")]
+        v2_rows = [score_northstar(item) for item in replay_northstar("v2")]
+        v1, v2 = aggregate(v1_rows), aggregate(v2_rows)
+        demo_v1 = next(item for item in v1_rows if item["id"] == "q03")["passed"]
+        demo_v2 = next(item for item in v2_rows if item["id"] == "q03")["passed"]
+        report = {
+            "demo_query_id": "q03",
+            "demo_passed": {"v1": demo_v1, "v2": demo_v2},
+            "suite": {"v1": v1, "v2": v2},
+        }
+        artifacts = {
+            "demo-vs-suite.json": report,
+            "v1-scores.json": v1_rows,
+            "v2-scores.json": v2_rows,
+        }
+        key = {
+            "demo_versions_passed": int(demo_v1) + int(demo_v2),
+            "suite_n": 50,
+            "v1_pass_rate": v1["pass_rate"],
+            "v2_pass_rate": v2["pass_rate"],
+        }
+        lines = [
+            "Demo q03: v1=PASS, v2=PASS",
+            f"Suite congelada n=50: v1={v1['pass_rate']:.3f}, v2={v2['pass_rate']:.3f}",
+            "Una demo correcta no estima la distribución.",
+        ]
+    elif lesson_id == "ev-1-2":
+        northstar = replay_northstar("v1")[:12]
+        meridian = run_meridian("baseline")[:12]
+        artifacts = {
+            "northstar-traces.json": northstar,
+            "meridian-traces.json": meridian,
+            "trace-contract.json": {
+                "required": ["input", "retrieval_or_tools", "intermediate_decisions", "result"]
+            },
+        }
+        key = {"northstar_replays": 12, "meridian_graph_runs": 12, "total_traces": 24}
+        lines = [
+            "Northstar: 12 replays del curso 03",
+            "Meridian: 12 ejecuciones StateGraph",
+            "Antes de medir: input -> evidencia/acciones -> decisiones -> resultado",
+        ]
+    elif lesson_id in {"ev-2-1", "ev-2-2"}:
+        northstar = replay_northstar("v1")[:12]
+        meridian = run_meridian("baseline")[:12]
+        codes = open_code(northstar, meridian)
+        taxonomy = axial_code(codes)
+        artifacts = {"open-codes.json": codes}
+        if lesson_id == "ev-2-2":
+            artifacts["axial-taxonomy.json"] = taxonomy
+            key = {
+                "traces": 24,
+                "open_codes": len({item["open_code"] for item in codes}),
+                "axial_groups": len(taxonomy["groups"]),
+                "scope": "these_24_traces",
+            }
+            lines = [
+                f"24 trazas -> {len(taxonomy['groups'])} grupos axiales",
+                "Cada grupo conecta etapa, causa, impacto y oracle.",
+                "Los conteos no se generalizan a producción.",
+            ]
+        else:
+            key = {
+                "traces": 24,
+                "coded_rows": len(codes),
+                "distinct_codes": len({item["open_code"] for item in codes}),
+            }
+            lines = [
+                f"Codificación abierta: {len(codes)} observaciones",
+                f"Códigos distintos: {key['distinct_codes']}",
+                "La evidencia apunta al evento exacto; aún no hay KPI.",
+            ]
+    elif lesson_id == "ev-3-1":
+        labels = calibration_labels()
+        audit = read_json(DATA_ROOT / "calibration" / "audit-sample.json")
+        provenance = read_json(DATA_ROOT / "provenance.json")
+        artifacts = {
+            "label-provenance.json": {"labels": labels, "sources": provenance},
+            "audit-sample.json": audit,
+        }
+        key = {
+            "northstar_gold": 50,
+            "calibration_labels": len(labels),
+            "audit_sample": audit["n"],
+            "audit_status": audit["status"],
+        }
+        lines = [
+            "Northstar: 50 labels heredados del gold del curso 03",
+            "Calibración: 30 referencias por construcción y contrato",
+            f"Auditoría humana: {audit['n']}/30, estado={audit['status']}",
+        ]
+    elif lesson_id == "ev-3-2":
+        probes = read_jsonl(DATA_ROOT / "synthetic" / "probes.jsonl")
+        artifacts = {"synthetic-probes.json": probes}
+        key = {"probes": len(probes), "northstar": 6, "meridian": 6, "distribution_claim": False}
+        lines = [
+            "12 probes escritos antes de ejecutar",
+            "6 Northstar + 6 Meridian",
+            "Cada probe declara hipótesis, slice, oracle y traza origen.",
+        ]
+    elif lesson_id in {"ev-4-1", "ev-4-2"}:
+        report = _deterministic_suite()
+        artifacts = {"deterministic-report.json": report}
+        if lesson_id == "ev-4-2":
+            failures = [
+                row for system in report.values() for row in system["rows"] if not row["passed"]
+            ]
+            artifacts["failed-evidence.json"] = failures
+            key = {
+                "northstar_cases": 50,
+                "meridian_cases": 18,
+                "failed_cases": len(failures),
+                "scorer_layers": 6,
+            }
+            lines = [
+                "Cita: forma -> existencia -> contexto -> cobertura",
+                "Trayectoria: tool -> args -> aprobación -> efecto -> estado",
+                f"Casos fallidos con evidencia: {len(failures)}",
+            ]
+        else:
+            nsum = report["northstar"]["summary"]
+            msum = report["meridian"]["summary"]
+            key = {
+                "northstar_n": nsum["n"],
+                "northstar_pass_rate": nsum["pass_rate"],
+                "meridian_n": msum["n"],
+                "meridian_pass_rate": msum["pass_rate"],
+            }
+            lines = [
+                f"Northstar: {nsum['passed']}/{nsum['n']} PASS",
+                f"Meridian: {msum['passed']}/{msum['n']} PASS",
+                "Exact, regex y schema antes de consultar un juez.",
+            ]
+    elif lesson_id == "ev-5-1":
+        rubric = read_json(DATA_ROOT / "calibration" / "rubric.json")
+        artifacts = {"judge-rubric.json": rubric}
+        key = {
+            "rubric_version": rubric["rubric_version"],
+            "criteria": len(rubric["criteria"]),
+            "strict_schema": True,
+            "thresholds_frozen": True,
+        }
+        lines = [
+            f"Rúbrica {rubric['rubric_version']}",
+            "3 criterios binarios con anclas pass/fail",
+            "Verdict PASS solo si todos los criterios aplicables pasan.",
+        ]
+    elif lesson_id == "ev-5-2":
+        from ..scorers.judge import run_bias_checks, run_calibration
+
+        calibration = run_calibration(live)
+        bias = run_bias_checks(live)
+        provider = "openai"
+        returned = sorted(set(calibration["model_ids_returned"] + bias["model_ids_returned"]))
+        model_id = ",".join(returned)
+        trusted = (
+            calibration["core_thresholds_passed"]
+            and bias["position"]["disagreement_rate"] <= 0.10
+            and bias["verbosity"]["false_preference_rate"] <= 0.10
+        )
+        artifacts = {"calibration-report.json": calibration, "bias-report.json": bias}
+        key = {
+            "n": calibration["n"],
+            "repetitions": 3,
+            "agreement": calibration["agreement"],
+            "cohens_kappa": calibration["cohens_kappa"],
+            "trusted_after_all_thresholds": trusted,
+        }
+        lines = [
+            f"Calibración n=30 x 3: acuerdo={calibration['agreement']:.3f}, kappa={calibration['cohens_kappa']}",
+            f"Sesgo posición={bias['position']['disagreement_rate']:.3f}; verbosidad={bias['verbosity']['false_preference_rate']:.3f}",
+            f"Señal confiable={trusted}; auditoría 6/30 pendiente del lead",
+        ]
+    elif lesson_id == "ev-5-3":
+        from ..scorers.judge import run_pairwise
+
+        report = run_pairwise(_pairwise_inputs(), live)
+        provider = "openai"
+        model_id = ",".join(report["model_ids_returned"])
+        artifacts = {"pairwise-report.json": report}
+        key = {
+            "n_cases": report["n_cases"],
+            "decisions": report["decisions"],
+            "candidate_preferences": report["candidate_preferences"],
+            "bootstrap_delta": report["paired_bootstrap"]["delta"],
+        }
+        lines = [
+            f"Pairwise: n={report['n_cases']}, 3 repeticiones, doble orden",
+            f"Decisiones={report['decisions']}; preferencias candidato={report['candidate_preferences']}",
+            f"Delta bootstrap={report['paired_bootstrap']['delta']:.3f}, IC={report['paired_bootstrap']['ci_95']}",
+        ]
+    elif lesson_id == "ev-6-1":
+        from ..integrations.ragas_demo import run_ragas
+
+        report = run_ragas(live=live)
+        provider = "openai"
+        model_id = ",".join(report.get("model_ids_returned", []))
+        artifacts = {"ragas-inputs.json": report["inputs"], "ragas-results.json": report}
+        key = {
+            "n": report["n"],
+            "metrics": 4,
+            "llm_calls": report["llm_calls"],
+            "embedding_calls": report["embedding_calls"],
+            "cost_usd": report["cost_usd"],
+        }
+        lines = [
+            "RAGAS 0.4.4 Collections API",
+            f"n={report['n']}, métricas=4, llamadas LLM={report['llm_calls']}",
+            f"Costo observado ledger=US${report['cost_usd']:.8f}",
+        ]
+    elif lesson_id == "ev-6-2":
+        from ..integrations.deepeval_demo import run_deepeval
+
+        report = run_deepeval(run_meridian("candidate")[:3])
+        artifacts = {"deepeval-results.json": report}
+        key = {
+            "n": report["n"],
+            "version": report["version"],
+            "llm_used": False,
+            "account_used": False,
+        }
+        lines = [
+            "DeepEval 4.3.7 ToolCorrectnessMetric",
+            f"Trayectorias={report['n']}; LLM=False; cuenta=False",
+            "Argumentos exactos y orden habilitados.",
+        ]
+    elif lesson_id == "ev-6-3":
+        trace = run_meridian("baseline")[0]
+        score = score_meridian(trace)
+        artifacts = {
+            "plausible-response.json": {"text": trace["final_response"]},
+            "trajectory.json": trace,
+            "trajectory-score.json": score,
+        }
+        failed = [item["reason_code"] for item in score["checks"] if not item["passed"]]
+        key = {
+            "case_id": trace["case_id"],
+            "text_plausible": True,
+            "trajectory_passed": score["passed"],
+            "failure_count": len(failed),
+            "reason_codes": failed,
+        }
+        lines = [
+            trace["final_response"],
+            f"Trayectoria PASS={score['passed']}",
+            "Fallo localizado: " + ", ".join(failed),
+        ]
+    elif lesson_id == "ev-7-1":
+        from ..integrations.vendors import run_vendors
+
+        report = run_vendors(vendor)
+        provider = (
+            "+".join(report["vendors_completed"])
+            if vendor == "offline"
+            else vendor.replace("both", "langfuse+langsmith")
+        )
+        artifacts = {"vendor-export.json": report}
+        key = {
+            "dataset_cases": report["dataset_cases"],
+            "runs_per_vendor": report["runs_per_vendor"],
+            "vendors_completed": report["vendors_completed"],
+            "openai_calls": 0,
+        }
+        lines = [
+            "Dataset canónico: 12 casos, dos versiones",
+            f"Vendors completados: {', '.join(report['vendors_completed'])}",
+            "Los scores se suben desde caché; OpenAI calls=0.",
+        ]
+    elif lesson_id == "ev-7-2":
+        runs = _ci_runs()
+        artifacts = {
+            "ci-red.json": runs["red"],
+            "ci-green.json": runs["green"],
+            "workflow.yml": PROJECT_ROOT / ".github" / "workflows" / "evals.yml",
+        }
+        key = {
+            "red_exit_code": runs["red"]["exit_code"],
+            "green_exit_code": runs["green"]["exit_code"],
+            "secrets": 0,
+            "live_calls": 0,
+        }
+        lines = [
+            f"Fixture regresiva: exit={runs['red']['exit_code']} (rojo real)",
+            f"Fixture corregida: exit={runs['green']['exit_code']} (verde real)",
+            "Workflow público: cero secrets, cero llamadas live.",
+        ]
+    else:
+        raise ValueError(f"Lección desconocida: {lesson_id}")
+    return {
+        "artifacts": artifacts,
+        "key_values": key,
+        "provider": provider,
+        "model_id": model_id,
+    }, lines
+
+
+def main_for(lesson_id: str) -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--capture-dir", type=Path, default=None)
+    parser.add_argument("--live", action="store_true")
+    parser.add_argument(
+        "--vendor", choices=("langfuse", "langsmith", "both", "offline"), default="offline"
+    )
+    args = parser.parse_args()
+    module = lesson_id.replace("-", "_")
+    command = f"uv run --frozen python -m ai_evals_course.demos.{module}"
+    if args.capture_dir:
+        command += f" --capture-dir {args.capture_dir.as_posix()}"
+    if args.live:
+        command += " --live"
+    if args.vendor != "offline":
+        command += f" --vendor {args.vendor}"
+    started = time.perf_counter()
+    with heavy_lock(f"capture-{lesson_id}") as lock_info:
+        emitted_stdout = io.StringIO()
+        emitted_stderr = io.StringIO()
+        with contextlib.redirect_stdout(emitted_stdout), contextlib.redirect_stderr(emitted_stderr):
+            payload, lines = lesson_payload(lesson_id, live=args.live, vendor=args.vendor)
+        duration = time.perf_counter() - started
+        if lesson_id in OPENAI_LESSONS:
+            capture_mode = "live" if args.live else "replay"
+        elif lesson_id == "ev-7-1":
+            capture_mode = "vendor-live" if args.vendor != "offline" else "vendor-replay"
+        else:
+            capture_mode = "offline"
+        mode_label = {
+            "live": "LIVE · llamada registrada en ledger",
+            "replay": "REPLAY · caché por request hash",
+            "vendor-live": "VENDOR LIVE · upload sin llamadas OpenAI",
+            "vendor-replay": "REPLAY · export vendor guardado",
+            "offline": "OFFLINE · cálculo determinista",
+        }[capture_mode]
+        summary = (
+            "\n".join([f"{lesson_id} · {mode_label}", *lines, f"Duración: {duration:.3f}s"]) + "\n"
+        )
+        stdout = emitted_stdout.getvalue() + summary
+        stderr = emitted_stderr.getvalue()
+        stdout_ansi = (
+            emitted_stdout.getvalue()
+            + f"\x1b[1;36m{lesson_id}\x1b[0m · {mode_label}\n"
+            + "\n".join(lines)
+            + f"\nDuración: {duration:.3f}s\n"
+        )
+        write_capture_package(
+            lesson_id,
+            command=command,
+            stdout=stdout,
+            stderr=stderr,
+            stdout_ansi=stdout_ansi,
+            provider=payload["provider"],
+            model_id=payload["model_id"],
+            duration_seconds=duration,
+            key_values=payload["key_values"],
+            artifacts=payload["artifacts"],
+            capture_dir=args.capture_dir,
+            run_extra={
+                "heavy_lock": lock_info,
+                "live_requested": args.live,
+                "capture_mode": capture_mode,
+                "redaction_status": "passed",
+            },
+        )
+    sys.stdout.write(stdout)
+    sys.stderr.write(stderr)

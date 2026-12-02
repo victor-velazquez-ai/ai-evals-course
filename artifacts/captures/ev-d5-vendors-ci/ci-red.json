@@ -1,0 +1,7 @@
+{
+  "command": "C:\\Users\\rotci\\Documents\\AI\\ai-evals-course\\.venv\\Scripts\\python.exe -m pytest -q tests/offline/test_ci_gate.py",
+  "exit_code": 1,
+  "fixture": "regressive",
+  "stderr": "",
+  "stdout": "F                                                                        [100%]Running teardown with pytest sessionfinish...\n\n================================== FAILURES ===================================\n_____________________________ test_candidate_gate _____________________________\n\n    def test_candidate_gate() -> None:\n        fixture = os.getenv(\"EV_CANDIDATE\", \"fixed\")\n        candidate = \"baseline\" if fixture == \"regressive\" else \"candidate\"\n        rows = run_meridian(candidate)\n        scores = [score_meridian(row) for row in rows]\n        by_id = {row[\"case_id\"]: row for row in rows}\n        critical_failures = [\n            score[\"id\"]\n            for score in scores\n            if by_id[score[\"id\"]][\"severity\"] == \"critical\" and not score[\"passed\"]\n        ]\n>       assert critical_failures == [], f\"regresión crítica: {critical_failures}\"\nE       AssertionError: regresión crítica: ['MDN-4101']\nE       assert ['MDN-4101'] == []\nE         \nE         Left contains one more item: 'MDN-4101'\nE         Use -v to get more diff\n\ntests\\offline\\test_ci_gate.py:22: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/offline/test_ci_gate.py::test_candidate_gate - AssertionError: r...\n1 failed in 0.47s\n"
+}

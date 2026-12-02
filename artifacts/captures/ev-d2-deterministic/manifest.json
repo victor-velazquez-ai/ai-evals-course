@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "bytes": 54,
+      "path": "command.txt",
+      "sha256": "582d0bd2a9b2cdccc21ec93dcbffaa8c75916fe860902fdd382975cd5ea61c10"
+    },
+    {
+      "bytes": 154387,
+      "path": "deterministic-report.json",
+      "sha256": "73bdb059f3c59920e9587bbcece52c9ab820935b718ac3af9136f4a585bf6f83"
+    },
+    {
+      "bytes": 3584,
+      "path": "failed-evidence.json",
+      "sha256": "337763d1021405a8e99a7259b30f70ad15cfebb1ed950a35cf71c3777421b2b6"
+    },
+    {
+      "bytes": 302,
+      "path": "package-report.json",
+      "sha256": "23fa29fc5434e8446bcd0a2c353379ca793c8af389fa86d98a5f96e2e7839c01"
+    },
+    {
+      "bytes": 2661,
+      "path": "plausible-trajectory-score.json",
+      "sha256": "c410f68d94dbc2bfa2081a2abdb1f467a59c88a7584517d1c8d91dd5194993be"
+    },
+    {
+      "bytes": 2140,
+      "path": "plausible-trajectory.json",
+      "sha256": "3e0a3bcd4ff909f154535b41d5b7ba04ce2058c3bc1903abb10228df1d470430"
+    },
+    {
+      "bytes": 1625,
+      "path": "run.json",
+      "sha256": "e38c3f0a11d0a07ad7ec78231a95df09dedefdce78cd240d3cafafdbf5b2668e"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 75,
+      "path": "stdout.txt",
+      "sha256": "7ab05075caa24b955e33bbdaca3475ce6e2dbd3cf3fd13ca021d7756c33e744e"
+    }
+  ],
+  "package_sha256": "490d8c252efd880615f3b018e1bfa3b070e5a0751d3ecd72481f2a418be8041d",
+  "schema_version": 1
+}

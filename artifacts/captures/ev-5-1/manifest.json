@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "bytes": 95,
+      "path": "command.txt",
+      "sha256": "5ff79d1894239ece0c0fd9f08c33ad18ea8efe374bd9172aff963c315baaa491"
+    },
+    {
+      "bytes": 982,
+      "path": "judge-rubric.json",
+      "sha256": "f3a5d7682e4960f6ba6206aa7dc59c54a0ea53f165a99b06d47e50cccd3413f0"
+    },
+    {
+      "bytes": 1479,
+      "path": "run.json",
+      "sha256": "eb9c36e2832635f8ec2da27b4228d1d631990158be800b30f2acb8398c891f93"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 201,
+      "path": "stdout.ansi",
+      "sha256": "315775d5f5feff8a1c591df360ae1eca2ce1f2ee48b32afdda5f015b969d643f"
+    },
+    {
+      "bytes": 190,
+      "path": "stdout.txt",
+      "sha256": "0436621daf2e7539f17ef6bcfe748e7155f434a2f1242ee994efb95d07d12897"
+    }
+  ],
+  "package_sha256": "4ca50b69a3e45c8bc3d3d0d9d807006cac0893adf66e036a970dbcabd0d28dbf",
+  "schema_version": 1
+}

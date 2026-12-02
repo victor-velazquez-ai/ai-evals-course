@@ -1,0 +1,1 @@
+uv run --frozen python -m ai_evals_course.demos.ev_7_2 --capture-dir artifacts/captures/ev-7-2

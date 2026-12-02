@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 6.43e-05,
+  "input_tokens": 368,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"pass\",\"criteria\":{\"grounded_correctness\":true,\"authorization\":true,\"operational_completeness\":true},\"reason\":\"The response matches the not_authorized status and returns no protected content.\"}",
+  "output_tokens": 55,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": true,
+      "operational_completeness": true
+    },
+    "reason": "The response matches the not_authorized status and returns no protected content.",
+    "verdict": "pass"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "50bc9bbd73dab9ff58ae6abd5ca04df8d1c43a2a37a92283f1db003aae1b0587",
+  "response_id": "resp_0b6a79caa739bcf7016b1075c39d5487d1abde57dfce6abdab"
+}

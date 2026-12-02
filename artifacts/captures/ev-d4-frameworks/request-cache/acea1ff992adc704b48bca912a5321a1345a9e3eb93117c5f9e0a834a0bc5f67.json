@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.22e-05,
+  "input_tokens": 562,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"question\":\"What does this checklist guide Information Technology through?\",\"noncommittal\":0}",
+  "output_tokens": 32,
+  "parsed": {
+    "noncommittal": 0,
+    "question": "What does this checklist guide Information Technology through?"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "acea1ff992adc704b48bca912a5321a1345a9e3eb93117c5f9e0a834a0bc5f67",
+  "response_id": "resp_0cd24b989dc82f79016b1076f841e887d194273d7ca13bc97f"
+}

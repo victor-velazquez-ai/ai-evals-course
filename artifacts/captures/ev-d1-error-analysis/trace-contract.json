@@ -1,0 +1,8 @@
+{
+  "required": [
+    "input",
+    "retrieval_or_tools",
+    "intermediate_decisions",
+    "result"
+  ]
+}

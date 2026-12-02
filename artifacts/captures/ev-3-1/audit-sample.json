@@ -1,0 +1,14 @@
+{
+  "ids": [
+    "cal-ns-q01",
+    "cal-ns-q02",
+    "cal-ns-q44",
+    "cal-md-mdn-4101",
+    "cal-md-mdn-4102",
+    "cal-md-mdn-4108"
+  ],
+  "n": 6,
+  "population_n": 30,
+  "selected_before_judge": true,
+  "status": "pending_lead_audit"
+}

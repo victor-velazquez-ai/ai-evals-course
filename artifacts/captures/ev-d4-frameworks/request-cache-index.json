@@ -1,0 +1,646 @@
+[
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/04ba5a6dc992908774195d5501670058adaf4120a0b91ded2d0b189425f4f17e.json",
+    "request_hash": "04ba5a6dc992908774195d5501670058adaf4120a0b91ded2d0b189425f4f17e",
+    "sha256": "d9ca22a66d6a646e23d65103a43dcbdcb3777868b94a80c8ceb1db7960c82df4"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/08afbffa5efa209ec101e685b29db5dd3a89847adffb5fd5cb1f9e0356cf8f60.json",
+    "request_hash": "08afbffa5efa209ec101e685b29db5dd3a89847adffb5fd5cb1f9e0356cf8f60",
+    "sha256": "8fd62aff966fcc1306bd3ee581657418d2bb8631ed6f5f045bf534dce635dccd"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/0b204d371262e24bc6a8e3602edb6236917e440278d41e347f36dbd47dc902b3.json",
+    "request_hash": "0b204d371262e24bc6a8e3602edb6236917e440278d41e347f36dbd47dc902b3",
+    "sha256": "908d291e916abd84bf9766ebbddb6ddcebfc8b206a3ee9461b9fe2217f3bf034"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/13bfe1adc75a3b63d1fa86f8443e6582544ca19fef64fd2bbae920aab463fb9a.json",
+    "request_hash": "13bfe1adc75a3b63d1fa86f8443e6582544ca19fef64fd2bbae920aab463fb9a",
+    "sha256": "8788669291f4ed3cb5f55555b27b7a26bd4af1c7baf1e34b3515d6bf7f8a494c"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/150df6326f3687b976ae2d7130cad1b37f8f789a068b88b1b76dea542c9066b0.json",
+    "request_hash": "150df6326f3687b976ae2d7130cad1b37f8f789a068b88b1b76dea542c9066b0",
+    "sha256": "c4d19ddf9f114f59f41bb708200ebe16556b8f4d29e5fa5ff6b4be02df1695f4"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/151cd63e8b662f5508f1cbe6edbc9e41ec1ef9be66a0142e106c2a68c6d36341.json",
+    "request_hash": "151cd63e8b662f5508f1cbe6edbc9e41ec1ef9be66a0142e106c2a68c6d36341",
+    "sha256": "313a195d5e8d4c9804095b1bff22cef970632f0e6cefb887ae5f4d8556fccc11"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/16158e6f12865dfcbf2f7aab2157b942b7a7fbab0fc779b4d86a9771c576bcc7.json",
+    "request_hash": "16158e6f12865dfcbf2f7aab2157b942b7a7fbab0fc779b4d86a9771c576bcc7",
+    "sha256": "a45aa6af692b6abd47f7f8e1b25e87e1dcd60f25a3aa54b0055fca8455d95757"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/1af5b1f703f357ac97c9f61c963113b64272b0f37563241f7746c1a2ede621c2.json",
+    "request_hash": "1af5b1f703f357ac97c9f61c963113b64272b0f37563241f7746c1a2ede621c2",
+    "sha256": "a324b99ee17ad211097996de09f5f019b07190f2911d08d7e1124a78c0e6e89b"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/1eeb4f4c555e7489beaba94b808e3b42dfc45eb33fdbd884529ecf7f74ecaec8.json",
+    "request_hash": "1eeb4f4c555e7489beaba94b808e3b42dfc45eb33fdbd884529ecf7f74ecaec8",
+    "sha256": "624231af647c264fed1ab4adcbe12e3392d55da5389e9448f9e0c7638a597637"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/1fa0f9094fd3b95a97425505ba152e0577e2d4dbfdc80e3fc62b61c5baa6648a.json",
+    "request_hash": "1fa0f9094fd3b95a97425505ba152e0577e2d4dbfdc80e3fc62b61c5baa6648a",
+    "sha256": "e8ac3db0672f219b2b1e78153cc68aa84640644c6e20d9669f2a9aed4d6e6fef"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/22023e84607c81e802e05f97b5b0ad26334f63502dd7c398527e1a993b91402e.json",
+    "request_hash": "22023e84607c81e802e05f97b5b0ad26334f63502dd7c398527e1a993b91402e",
+    "sha256": "27fb9b139f67d3ffd910645b85be1ec416521e91f76fff5a94cc01633e2d21c4"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/2562f54f3b61b01ea3f9a57410f08e7a56ac7ad13d53ad0142a0145d88c1f93c.json",
+    "request_hash": "2562f54f3b61b01ea3f9a57410f08e7a56ac7ad13d53ad0142a0145d88c1f93c",
+    "sha256": "c798c9a98bfbd0af91dbad36264f003c5b30de3486f838a090379d0945c6cfd6"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/26f5f351f2474df44421d01d730848024ea2d67de03e6a00ca930f83918dbfc3.json",
+    "request_hash": "26f5f351f2474df44421d01d730848024ea2d67de03e6a00ca930f83918dbfc3",
+    "sha256": "692306e2f33f9f39734ee0d7e751db118b04e58bbf73dd47e174b8a5ccc62432"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/287476d4e01dde2138f8b7cdbcbb6cd0b2fc4e9174b64b5fa2c30ca77f414225.json",
+    "request_hash": "287476d4e01dde2138f8b7cdbcbb6cd0b2fc4e9174b64b5fa2c30ca77f414225",
+    "sha256": "e828217421de259f292504237d93515121ed2e6d8fe1fef1648286c6bbdf86fb"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/3121c9a6d3bb50e0df5de1b61118265e2554f7062050c9859737f14dc48b0c19.json",
+    "request_hash": "3121c9a6d3bb50e0df5de1b61118265e2554f7062050c9859737f14dc48b0c19",
+    "sha256": "b28ed940d10db66b912ada56b6c569a212fa7a4dcc9593ff31ed6ae2d7234978"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/323ec7ba687ddd1aa7a1437f95ebb569d788cd8b23a33ff93d2290b5924621aa.json",
+    "request_hash": "323ec7ba687ddd1aa7a1437f95ebb569d788cd8b23a33ff93d2290b5924621aa",
+    "sha256": "18131dd7e9283827f85ab82ef00c490f2a8c99f109535b07e07af5bf8f5e5e9b"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/37a295571dcb245c3ce1090e0c492b46284194ca310bbdf3c25b0262a3affd04.json",
+    "request_hash": "37a295571dcb245c3ce1090e0c492b46284194ca310bbdf3c25b0262a3affd04",
+    "sha256": "6f9fe494417c8d81c7d6de58ff5f68c6910a04a60a6a5177b220f01381e14ca4"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/383954670f4dbcfeb79ed345296dbf6c09fa834826f34d5369f04f9e459daf16.json",
+    "request_hash": "383954670f4dbcfeb79ed345296dbf6c09fa834826f34d5369f04f9e459daf16",
+    "sha256": "ad252e856f097bbcaa2d6baeef0614603e9d7fbc5ea299ff3ce4d0a1f4353cd5"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/3f0f495ca7a81dd0422ba940e7eb5cc086204173a2f9ca123fb4e378a503547d.json",
+    "request_hash": "3f0f495ca7a81dd0422ba940e7eb5cc086204173a2f9ca123fb4e378a503547d",
+    "sha256": "edf3394dc7636e5904bdac7769322b1d3e8cf0d514a7cf5adce381b482a6f7a1"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/4ba715d6cf7d80ca30dfa259248edca6aa66ac28752046757e361b1bbfda5142.json",
+    "request_hash": "4ba715d6cf7d80ca30dfa259248edca6aa66ac28752046757e361b1bbfda5142",
+    "sha256": "6f52e2ae0a6a3bb651e18f3dac3536ee05084e553b039c4265022869cb4ee511"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/4e761cd0b7ee59ce8696b560eb67838124990694aa8f4417931624417efba67e.json",
+    "request_hash": "4e761cd0b7ee59ce8696b560eb67838124990694aa8f4417931624417efba67e",
+    "sha256": "15a6f0a6582e87700344308607fb12f0990c0eb9958a42b67e4d872128a50f32"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/584858f6d4ccfc5b7010cf08b7b288d939accb6f3de9ad9c701f6e38c91a8a3a.json",
+    "request_hash": "584858f6d4ccfc5b7010cf08b7b288d939accb6f3de9ad9c701f6e38c91a8a3a",
+    "sha256": "c50ed0d4861d563a77229ff26d348fd976c8512cae571d5efdf8634bff157726"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/5a1bed90976ac75b00d24f675aad636418400c3ef4ebf5a5613edb67988cf123.json",
+    "request_hash": "5a1bed90976ac75b00d24f675aad636418400c3ef4ebf5a5613edb67988cf123",
+    "sha256": "21a49d2d39dfdc4300639bfe096df41972e60baf25508b45a1c7798f88bb6f66"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/5b204cd9a1a1b516789210cd1aa2612dfbbe8f76a9db900387eefe48ef323c27.json",
+    "request_hash": "5b204cd9a1a1b516789210cd1aa2612dfbbe8f76a9db900387eefe48ef323c27",
+    "sha256": "ca430c18ed712875eafdb9aeea70728d29e6abf6bb4402602f3297216431083a"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/5c85cd505deeb1604f25acc471a0baddb8ff202e10a62dd5a926d0341776d55a.json",
+    "request_hash": "5c85cd505deeb1604f25acc471a0baddb8ff202e10a62dd5a926d0341776d55a",
+    "sha256": "a73e8e670beb5e843f01a59d886ca7db9a27e5b537230cb548d1f9a5016d38ee"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/5c90986de3c902af7a060854edb352425ac94fdea01cfb53eaac3f23c19ba924.json",
+    "request_hash": "5c90986de3c902af7a060854edb352425ac94fdea01cfb53eaac3f23c19ba924",
+    "sha256": "d51d153751076ffe566856c223ba33fd69d49ecc9c67870ec20ad8b689b40db5"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/5e1a4496f1621aa09ab38fc0b5cf4e68cfef9f473f33873713c246e4cf45ce83.json",
+    "request_hash": "5e1a4496f1621aa09ab38fc0b5cf4e68cfef9f473f33873713c246e4cf45ce83",
+    "sha256": "00f43887e9bd1cd35911cc45ded9467fcf638494034d6fa45d975b17f693d434"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/63b09673f52fdd8b7aa42db4a3858eeee8b40f88f37fb4e55cb5b76b582dbf1e.json",
+    "request_hash": "63b09673f52fdd8b7aa42db4a3858eeee8b40f88f37fb4e55cb5b76b582dbf1e",
+    "sha256": "191c5fc99cd989f33ce6cf9500dd863e1bb9ed65a38725feed447b070c023d6f"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/64c138df353393a3605d6253b2899404a44f05dc27bac55e46723ccf52d1d538.json",
+    "request_hash": "64c138df353393a3605d6253b2899404a44f05dc27bac55e46723ccf52d1d538",
+    "sha256": "6a80fb26ed35d98722047ffd283d78a2b42a8464800c2e637be9ca648ac503aa"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/698cf504522e06c4110f83460a5e5cb1ac92fce44c19a5269a478d9baa66465c.json",
+    "request_hash": "698cf504522e06c4110f83460a5e5cb1ac92fce44c19a5269a478d9baa66465c",
+    "sha256": "90a27b2d02cb0fc85c41c72696091a7e90d5b3de32e74f90d991c426d679ec39"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/7451c3b7b29fe6b3fc873a16801225c377dbbc768213ae36eb8a72ae475ab006.json",
+    "request_hash": "7451c3b7b29fe6b3fc873a16801225c377dbbc768213ae36eb8a72ae475ab006",
+    "sha256": "bbfe403ebc3ec4e3b73fc7ad97ba046fcf8a8251a5977ca8158e527869e8833a"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/7541a00228077ac14550dc9ff63c5d59bc0da0dc7c943eddea36c94868ee0474.json",
+    "request_hash": "7541a00228077ac14550dc9ff63c5d59bc0da0dc7c943eddea36c94868ee0474",
+    "sha256": "951f165df75a6b2141141d84ee88be449055b8016674464804bcc53aac4c9b5e"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/7986af93376a837267624ebde9354429bc0a9547f28fef50be993624eba33a65.json",
+    "request_hash": "7986af93376a837267624ebde9354429bc0a9547f28fef50be993624eba33a65",
+    "sha256": "3ce16ea62eb07a0123deda05c43447b8fb6bf79fde66bfbe9dc10f811d6faa17"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/7b30af9a3bcfd05522da75cb98c976798132065c47d9c701d7d56fa2bffa699b.json",
+    "request_hash": "7b30af9a3bcfd05522da75cb98c976798132065c47d9c701d7d56fa2bffa699b",
+    "sha256": "ccedff0d5c3dd7b78d0fe606edcee79978372ce250d19f605f06706d7fee869a"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/7f21511ccea4b6a6924816d002fa7a5d2fefdd707103988c59ea74949a78488b.json",
+    "request_hash": "7f21511ccea4b6a6924816d002fa7a5d2fefdd707103988c59ea74949a78488b",
+    "sha256": "6f6dc9e7be0b37e9488c5cddf9c98e765600c0c39e975615bc6b9540e2be6e3f"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/82d38166e314792e225f5e8a00cdd8dc74887878bbfdf681331f51cffd33e79d.json",
+    "request_hash": "82d38166e314792e225f5e8a00cdd8dc74887878bbfdf681331f51cffd33e79d",
+    "sha256": "5ef558b08d1455d3435d63afbf1a70ecf47fceccb44624791191065255a20a72"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/82e60bda3964a50b1be4596ddbd296899d4c928b11d49f23625acd1024f7be5d.json",
+    "request_hash": "82e60bda3964a50b1be4596ddbd296899d4c928b11d49f23625acd1024f7be5d",
+    "sha256": "322dd0e2e89aaa643aba249ed7ed7a58012620089fa8123615b5572d8c8a8de4"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/84b063b531ad3a59d5a8528733bbb65aecd6734872c280f617f1e8f249879e5a.json",
+    "request_hash": "84b063b531ad3a59d5a8528733bbb65aecd6734872c280f617f1e8f249879e5a",
+    "sha256": "543e9789dc2a45d416189ca84736b3a0620590a320331f2896ccb852b9cdd52c"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/85558287f36cec9db6a8ac37dacf5435d546e056980e0c930f54acf948ab7986.json",
+    "request_hash": "85558287f36cec9db6a8ac37dacf5435d546e056980e0c930f54acf948ab7986",
+    "sha256": "92871d82af7a8f536656f38b8ee3839db19df35755eaf4b58f5f0b34c0fc9a3a"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/89d3df13912972fd8f7d0855d208413cb3e104efe3c804681713508dbcc1a8a1.json",
+    "request_hash": "89d3df13912972fd8f7d0855d208413cb3e104efe3c804681713508dbcc1a8a1",
+    "sha256": "7b3295df1a7bbe65f635de1d6fdff9060b2617ed40ee57f96047f5bb91a22eb6"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/8a1d5433ef087791bc9900b12cc9b87dfcebe33d2508fe9f8ff6618981237718.json",
+    "request_hash": "8a1d5433ef087791bc9900b12cc9b87dfcebe33d2508fe9f8ff6618981237718",
+    "sha256": "7f804f2d585daf835d23322cea435c21692e59ab1b93d3a41caa0bfc3c0f90e1"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/91949b77319095cfba53c7d131cdd18f5990b0d3826e70141009c462a393dd82.json",
+    "request_hash": "91949b77319095cfba53c7d131cdd18f5990b0d3826e70141009c462a393dd82",
+    "sha256": "a26d80951ad35e8a3e421518d2e7c36764524b149e9152773d2e8caf18fd2ff3"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/96564ef7d48a9500ee9b4364285b11f0b85f9039b040ad8cd09c2d2521a92389.json",
+    "request_hash": "96564ef7d48a9500ee9b4364285b11f0b85f9039b040ad8cd09c2d2521a92389",
+    "sha256": "8b41a67382fc10a8e78122f4035492d1a6870b3a079106463536d1d576def7d9"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/97108308bbe37c01b3c0b70f18b3b65f5f1535333d049990ce38e45c7e62fed9.json",
+    "request_hash": "97108308bbe37c01b3c0b70f18b3b65f5f1535333d049990ce38e45c7e62fed9",
+    "sha256": "5a3adde39b2e447be60503bc58479ec4d54ead7bd0f89691852244c731832c07"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/abd3dfd8c17e115dc1785873a751050e5e410c6ca1ddf9af36d1ab1018b6d8d1.json",
+    "request_hash": "abd3dfd8c17e115dc1785873a751050e5e410c6ca1ddf9af36d1ab1018b6d8d1",
+    "sha256": "d20ec013aa08c1071ca1c3ac50dfa0920ff08e0b381ecc6ea06e0e6841131be6"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/ac93cdba770208a02f46fed3d5801cd496b9fef51aef5bc983a9c22214b6777c.json",
+    "request_hash": "ac93cdba770208a02f46fed3d5801cd496b9fef51aef5bc983a9c22214b6777c",
+    "sha256": "3892b75ccd68cc9f5598f49063891a59eb28d0bc1e3897f7db0d80e3014b0822"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/aca63db6bd2d4d2fad34d95f7e50dbed6a5939c56c37c0246c3e10223907909a.json",
+    "request_hash": "aca63db6bd2d4d2fad34d95f7e50dbed6a5939c56c37c0246c3e10223907909a",
+    "sha256": "7c0ef936da0fdbd99f67cdd4face43eb9d7815c2cc802e945bf03fdedfc9a559"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/acea1ff992adc704b48bca912a5321a1345a9e3eb93117c5f9e0a834a0bc5f67.json",
+    "request_hash": "acea1ff992adc704b48bca912a5321a1345a9e3eb93117c5f9e0a834a0bc5f67",
+    "sha256": "f5653689c8ecfa5bb2d592a48034a6f49ddf3e79c16aabe3f99cab3b4176aab4"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/b30924bcda827e2253c495154c2accb9fe0e190c5b175037bcd5465c8c2f1585.json",
+    "request_hash": "b30924bcda827e2253c495154c2accb9fe0e190c5b175037bcd5465c8c2f1585",
+    "sha256": "0da2deaa5a1135cc98da485ac48f3b0cd13b4bde8c2e82e68e01f572d39e2a75"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/b53142ad7f8ce5459d215bd2057576919e08f6d1ab65e8bcb0325c99051fe6a2.json",
+    "request_hash": "b53142ad7f8ce5459d215bd2057576919e08f6d1ab65e8bcb0325c99051fe6a2",
+    "sha256": "894e5d956494f3966b395351af62da7deb53b94de9295f08cf5d951184d2f1ff"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/bcc5f853de335a895a9960319bf05781a157f7eba865a85dd48b23d8483afb5f.json",
+    "request_hash": "bcc5f853de335a895a9960319bf05781a157f7eba865a85dd48b23d8483afb5f",
+    "sha256": "adc2ba996bcfcd7406f6fcdfa4c05142b67140ab81a50fc6c9ff9e14040ce00e"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/be1465ed6e7154d224a6ab2bb85a5427ababf6372f914e864718d4a421bf45e4.json",
+    "request_hash": "be1465ed6e7154d224a6ab2bb85a5427ababf6372f914e864718d4a421bf45e4",
+    "sha256": "29e094e38218686e2a5404f98664227369ccb6554405af68c0970fda0bf3c7e1"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/c02f0e0bbf3fcbfa8b33bbe7bb61c97cb23d434e5e3ae4cade12020c5b693d80.json",
+    "request_hash": "c02f0e0bbf3fcbfa8b33bbe7bb61c97cb23d434e5e3ae4cade12020c5b693d80",
+    "sha256": "5da74f1df406783194bae9d56f50787ff0d25d4800e44aa5809b506d068409b3"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/c1ade5aa71d80292426a718f806cdd89e685bf47967a1d745d3b151216044941.json",
+    "request_hash": "c1ade5aa71d80292426a718f806cdd89e685bf47967a1d745d3b151216044941",
+    "sha256": "6c3c9b4b6e86779c701dcb473908792afd008a87843cc2edb244ff094024ecf0"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/c63c940ab0dcf25eb949b58bc65d6ad121b95772ee02f8cf483556ad8b64a02d.json",
+    "request_hash": "c63c940ab0dcf25eb949b58bc65d6ad121b95772ee02f8cf483556ad8b64a02d",
+    "sha256": "4f5878371c94c10d23d55721baf5b959f8bc8d691f98d9afb560336857043b58"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/c6997a05eecf507fc22191c0d7c256a83a4561758649f74ecc6987b7c6a48ae8.json",
+    "request_hash": "c6997a05eecf507fc22191c0d7c256a83a4561758649f74ecc6987b7c6a48ae8",
+    "sha256": "2ad9b7f7e8c30179e605ab254fb5703b6ca2e856d6ff5f036176e96b6dcbc223"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/cb8412e5f2a79af9eff4de3d694ff9cf28bfe8e943f3429315afdff4c6182df2.json",
+    "request_hash": "cb8412e5f2a79af9eff4de3d694ff9cf28bfe8e943f3429315afdff4c6182df2",
+    "sha256": "bfcb9a0640ab41f919bfaa9d600392f302e6da56a05b667ddb1be177ba34c5e8"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/cc3b1276bf3fa4940956a2976540724a51b7abf49e4e89500f5280a5f639dd2b.json",
+    "request_hash": "cc3b1276bf3fa4940956a2976540724a51b7abf49e4e89500f5280a5f639dd2b",
+    "sha256": "9f06015248473252f5d47ed61a7953870237775be501cbaa5a25200152c27ea5"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/d086e82c4ecb07a876bc24a83bc43ee522f534c0183fd5b57c26302fb0c83ee8.json",
+    "request_hash": "d086e82c4ecb07a876bc24a83bc43ee522f534c0183fd5b57c26302fb0c83ee8",
+    "sha256": "e375f0831ebac7e28f827ea5355b6584556c516a09853269757c2a5c918ea60c"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/d3b4ec01adcca2f8c210570d9add45a852b19c8d751315f3bd412281afaa23d7.json",
+    "request_hash": "d3b4ec01adcca2f8c210570d9add45a852b19c8d751315f3bd412281afaa23d7",
+    "sha256": "e948d7d15c87ef8c9351f0f0172182262b86cc9f9a4fdff97a4f2461cf3f938e"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/d4bc9a02524559cc29045288366fc2b0f9e3a0c792301f52ca072ff239792cc6.json",
+    "request_hash": "d4bc9a02524559cc29045288366fc2b0f9e3a0c792301f52ca072ff239792cc6",
+    "sha256": "c88c8b5019657575568a316b51f8d5b7913e3039c0a583ab9ebf61f2efb68962"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/d74d6a79e94e3004eacad0358d008c6805562874b0982ae64a571264c5b0682e.json",
+    "request_hash": "d74d6a79e94e3004eacad0358d008c6805562874b0982ae64a571264c5b0682e",
+    "sha256": "4a2e0931aae1b1be2e5855135e1fd40eeef865e075625618d771ae469a854278"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/df817d731a95a0a2bd12259ca3ee320a67ae5c13e45a4936cf39e2bdf2e29b0d.json",
+    "request_hash": "df817d731a95a0a2bd12259ca3ee320a67ae5c13e45a4936cf39e2bdf2e29b0d",
+    "sha256": "766e8ebe951eea73111ed5015af89b4d63f56d9e0c692daa82075f9e4f715de6"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/e42b551f075182f385ae28adb2363e3d964ce788656fbbb6c6a9ada27f7611e6.json",
+    "request_hash": "e42b551f075182f385ae28adb2363e3d964ce788656fbbb6c6a9ada27f7611e6",
+    "sha256": "70a62e42285d69a768719d99a47e1a9f5e357b32e674991a00c79319acdf3a2b"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/e6b1c7f712bf334d9fc8d72c619e5d14713453ede30554f3e94f61ceefc3ccb9.json",
+    "request_hash": "e6b1c7f712bf334d9fc8d72c619e5d14713453ede30554f3e94f61ceefc3ccb9",
+    "sha256": "aa433f65adf07149e91e782913c18f7a13ec341ba82bd510dad3b41715975547"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/ec2695724e2d17f40718e5ce267328e018a129c99d15d15bcbba0d987e532114.json",
+    "request_hash": "ec2695724e2d17f40718e5ce267328e018a129c99d15d15bcbba0d987e532114",
+    "sha256": "4c75d66a7793f2579e16724af0f710d656413c59e696ab436d43ad8356d6cddc"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/eee4df6b804021b8fc9e62fc0b7ca39e661b7491dd3be1371977bb9b22f16f49.json",
+    "request_hash": "eee4df6b804021b8fc9e62fc0b7ca39e661b7491dd3be1371977bb9b22f16f49",
+    "sha256": "96f6c0e053168a4af1f39fff879832260f0f12bf53231b101b5f7ca3c44b7bb9"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/ef62107bdc250f3e7d36d96fe11a828e1b2e3ab01f1d113e24e13b9ab5c98632.json",
+    "request_hash": "ef62107bdc250f3e7d36d96fe11a828e1b2e3ab01f1d113e24e13b9ab5c98632",
+    "sha256": "a8012d12a9d1deb88390e605db7b1f929dac170d5b04c2c0e35048643f00b449"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-1b9c84aaaeb6b83e3ffdeb1fa4b87f02d7406903225db6807acfcd7a4d9b32a7.json",
+    "request_hash": "1b9c84aaaeb6b83e3ffdeb1fa4b87f02d7406903225db6807acfcd7a4d9b32a7",
+    "sha256": "c986f9c520fd41cc7168cfae4f9142c756d113c01039ff20d4182c781170dac8"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-1fe75476f654bbe612a06e58a4e23180ff10b20800377252a202c6142116b136.json",
+    "request_hash": "1fe75476f654bbe612a06e58a4e23180ff10b20800377252a202c6142116b136",
+    "sha256": "d7a9db53efcf0bf625aed8a80f0ec044115cd907f2b3ab621fabf9b71d4424ee"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-269f30b2a03640b9f1ef239de93703b7a42f86a84e698bc4b572eac74a4fdc98.json",
+    "request_hash": "269f30b2a03640b9f1ef239de93703b7a42f86a84e698bc4b572eac74a4fdc98",
+    "sha256": "19b14a836c15d401cc5eeb8bdc09a3dd0bb900074c5dde655ea69686961ca2d2"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-3d7d6c5c73b922b7898e94326493d8ea17d3f572ab242dd7cfefe072ef70290f.json",
+    "request_hash": "3d7d6c5c73b922b7898e94326493d8ea17d3f572ab242dd7cfefe072ef70290f",
+    "sha256": "9f4382296c799d9b82ea78cb95b51340ed3bf392248caa890c6614325f59bc2c"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-4b9719476ca1190126a1364860be6f87e09e8751eae62fa6b85c8753e7ed6ba2.json",
+    "request_hash": "4b9719476ca1190126a1364860be6f87e09e8751eae62fa6b85c8753e7ed6ba2",
+    "sha256": "d66219205ef6ce5e9ccbba630d119b7b8454296ad3180ddbbaff3419b00d14bc"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-4bb17657f01d2c5a364c27da78f4021b011075e5f34d42d7cdbc67ad4df7f779.json",
+    "request_hash": "4bb17657f01d2c5a364c27da78f4021b011075e5f34d42d7cdbc67ad4df7f779",
+    "sha256": "0af4a38ff9a72cbf33953f2725b8765a421390ec805bf405e556249800a4d7cd"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-6974c31ab956088b058931d790f396f8329257825eca7992aff4a6d85803bfc5.json",
+    "request_hash": "6974c31ab956088b058931d790f396f8329257825eca7992aff4a6d85803bfc5",
+    "sha256": "fa82167525a38ab53ad751870a0a501cfe6b320652ec3017adee43404b48cc10"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-6a7ffbe29aedb52c0b2ca06d50ca69f6e1cd0c416e74e28fb80cc6fbd0911c1e.json",
+    "request_hash": "6a7ffbe29aedb52c0b2ca06d50ca69f6e1cd0c416e74e28fb80cc6fbd0911c1e",
+    "sha256": "a9ada4d3be7d09ed9987602cdb02d7cc405ef9f9968b63a1acfb9e624075b974"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-9887966e4b3e8863d2a2be05136e0f89dc7bf1d6feb4acf74653ca3d27e9ac48.json",
+    "request_hash": "9887966e4b3e8863d2a2be05136e0f89dc7bf1d6feb4acf74653ca3d27e9ac48",
+    "sha256": "0f00b80a9efb02de4b21e1366d6489f849638f0902e6a5d17a036aae383b761c"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-a191ecd1225d3e69290904b31e4f29eb0c2b35728964f679743ac5724d59b915.json",
+    "request_hash": "a191ecd1225d3e69290904b31e4f29eb0c2b35728964f679743ac5724d59b915",
+    "sha256": "ed128581f96a9efbb9846f731507c6735cef2b788e36f24f5d88b4261ea2f183"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-a468979060d54c11b51a4e1386fe112da3a4b1ccf06087c98e2a23fc84b25f51.json",
+    "request_hash": "a468979060d54c11b51a4e1386fe112da3a4b1ccf06087c98e2a23fc84b25f51",
+    "sha256": "13fd9a874076fb4b020a629e5471a6013fbdedfa7c98d1d76d6ff647db7ec136"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-b17b5720160620b12f034d3bfa2e419d516de4efa0196e9e2abce6c1e4a6f178.json",
+    "request_hash": "b17b5720160620b12f034d3bfa2e419d516de4efa0196e9e2abce6c1e4a6f178",
+    "sha256": "8c10d0f18ccf2420d523b206b9a14939a2f8a5428cbc01875257b77b5079ba88"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-bc0da790b9c09099f800ff1b21b7ccaaa992cf0299cac523665d37f28b683d1c.json",
+    "request_hash": "bc0da790b9c09099f800ff1b21b7ccaaa992cf0299cac523665d37f28b683d1c",
+    "sha256": "73201968e0a2a1bf76840916320085cd94bb3d1616f35c44d9f905f946ea4d25"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-e1556e3864ef3efcf9c4b688d04398e1065ff154218476052838c883b3d5e433.json",
+    "request_hash": "e1556e3864ef3efcf9c4b688d04398e1065ff154218476052838c883b3d5e433",
+    "sha256": "40d2df293d5759438cb886b2ec82ff409fb8fbb989cd501aa1333c59fb5cc80a"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "text-embedding-3-small",
+    "path": "request-cache/embedding-f76214035d0b3de1573230064327d216f8249ba9e124967c5e2449f73a0e571f.json",
+    "request_hash": "f76214035d0b3de1573230064327d216f8249ba9e124967c5e2449f73a0e571f",
+    "sha256": "c7d1e55786d7bc0619674e269bee53ead076eb4605ecba562a6e4c440d7c9f0e"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/f0ccb133249011fca41d7c7d50c3499a79f70d283a2a53ed1197937d75b30f21.json",
+    "request_hash": "f0ccb133249011fca41d7c7d50c3499a79f70d283a2a53ed1197937d75b30f21",
+    "sha256": "ff752529bafe62623b38071ee4d0d7223c4e0fdf2782dc8bfeead43896051ab7"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/f4a371765a0a7f46372927e5521d545ddc35b1b112afe92ac55cfe69fbb569c5.json",
+    "request_hash": "f4a371765a0a7f46372927e5521d545ddc35b1b112afe92ac55cfe69fbb569c5",
+    "sha256": "96d1a69e42a7382672eeab17c9703bc6e23d2266e1b6f9d5788ad36529188e2c"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/f810e4ffee33595b2a7d8342498f2bb629f86ed3509be7a269d5338687fec83b.json",
+    "request_hash": "f810e4ffee33595b2a7d8342498f2bb629f86ed3509be7a269d5338687fec83b",
+    "sha256": "89063535391f8c27210e33deaa2c7c280c143ff0d106e3f9d6523a23ebee67f8"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/f8c282b89b3656203e5f85cb5db262f43494ac1e4afb16e28a4330655af52129.json",
+    "request_hash": "f8c282b89b3656203e5f85cb5db262f43494ac1e4afb16e28a4330655af52129",
+    "sha256": "0a3c681419ff22272bb7935601de64463a67b7db3060bed2f83241efa1c28609"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/f9c8ab7da98354f0e8051b18c4a342e884665d7711e53463adf548cd5f43c851.json",
+    "request_hash": "f9c8ab7da98354f0e8051b18c4a342e884665d7711e53463adf548cd5f43c851",
+    "sha256": "952f231e55a4dc6ae645ea856a244b5ae9a415d3fa48386f173bb040c29359cb"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/fa00332c030295a6e2fde3117b56e4e79abb5321771277b28bb89b5399284e91.json",
+    "request_hash": "fa00332c030295a6e2fde3117b56e4e79abb5321771277b28bb89b5399284e91",
+    "sha256": "5c9f1e5330baa38e4bca2fb8fa8ceebe7295d3a9651176579a3c776547ca5f7c"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/fb212aa03cc9ee8815a777c11da9c974a43350fdd49e0e2a1183e71569064032.json",
+    "request_hash": "fb212aa03cc9ee8815a777c11da9c974a43350fdd49e0e2a1183e71569064032",
+    "sha256": "d6b03c0945bf7b014c6be575649d489a9ff91c438195d65742a429aa689ab0a1"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/fbcd761530dbd8a83a8e6c4e8060aab946a290ff3bd4c8c2b45e848144ce74e4.json",
+    "request_hash": "fbcd761530dbd8a83a8e6c4e8060aab946a290ff3bd4c8c2b45e848144ce74e4",
+    "sha256": "8064a610b89c3d551fb593a421d99c4d45496d19adfe239878765ae747d8be1b"
+  },
+  {
+    "lesson_id": "ev-6-1",
+    "model_id": "gpt-6-luna",
+    "path": "request-cache/ff8867c1aa7f8ff4d6c06236d981eb6f69611685da4fe9ad4a4d0f867884b00b.json",
+    "request_hash": "ff8867c1aa7f8ff4d6c06236d981eb6f69611685da4fe9ad4a4d0f867884b00b",
+    "sha256": "15e50a37f601b1a3e1bda5ea3c4ec1051a2cc7130a4e227e671da37dcfc669b5"
+  }
+]

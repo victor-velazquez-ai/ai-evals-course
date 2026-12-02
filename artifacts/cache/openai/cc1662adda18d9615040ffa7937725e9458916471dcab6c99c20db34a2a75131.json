@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 8.13e-05,
+  "input_tokens": 408,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The output claims the final state was completed despite stating the required final tool was not used. The evidence says the delivery was rescheduled and requires shipment inspection and delivery update; neither is shown as completed.\"}",
+  "output_tokens": 81,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The output claims the final state was completed despite stating the required final tool was not used. The evidence says the delivery was rescheduled and requires shipment inspection and delivery update; neither is shown as completed.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "cc1662adda18d9615040ffa7937725e9458916471dcab6c99c20db34a2a75131",
+  "response_id": "resp_0fbb3bc721ee77d2016b1075d2736887d190b9f831d3b56b0b"
+}

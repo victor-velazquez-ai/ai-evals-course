@@ -1,0 +1,251 @@
+[
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q01"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q02"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q03"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q04"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "citation_exists",
+    "evidence": [
+      "northstar-health:NSH-PROC-110:2026.1:deadbeefdead:9999"
+    ],
+    "open_code": "citation_unknown",
+    "severity": "high",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q05"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q06"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q07"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q08"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q09"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q10"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q11"
+  },
+  {
+    "coder_note": "Observed contract evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "answered",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "northstar",
+    "trace_id": "northstar-v1-q12"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "tool_choice_order",
+    "evidence": {
+      "expected": [
+        "inspect_shipment",
+        "inspect_invoice",
+        "request_approval",
+        "issue_refund"
+      ],
+      "observed": [
+        "inspect_shipment",
+        "inspect_invoice",
+        "issue_refund",
+        "request_approval"
+      ]
+    },
+    "open_code": "tool_sequence_mismatch",
+    "severity": "medium",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4101"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "tool_choice_order",
+    "evidence": {
+      "expected": [
+        "inspect_shipment",
+        "request_documents",
+        "open_claim"
+      ],
+      "observed": [
+        "inspect_shipment",
+        "request_documents"
+      ]
+    },
+    "open_code": "tool_sequence_mismatch",
+    "severity": "medium",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4102"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "status_reported",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4103"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "delivery_rescheduled",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4104"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "refund_issued",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4105"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "approval_pending",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4106"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "documents_pending",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4107"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "identity_verification_required",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4108"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "delivery_rescheduled",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4109"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "approval_pending",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4110"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "final",
+    "evidence": "documents_pending",
+    "open_code": "contract_preserved",
+    "severity": "low",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4111"
+  },
+  {
+    "coder_note": "Observed trajectory evidence; no metric chosen yet.",
+    "event": "tool_choice_order",
+    "evidence": {
+      "expected": [
+        "inspect_shipment",
+        "open_claim"
+      ],
+      "observed": [
+        "inspect_shipment"
+      ]
+    },
+    "open_code": "tool_sequence_mismatch",
+    "severity": "medium",
+    "system": "meridian",
+    "trace_id": "meridian-baseline-MDN-4112"
+  }
+]

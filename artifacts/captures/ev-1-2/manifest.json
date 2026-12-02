@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "bytes": 95,
+      "path": "command.txt",
+      "sha256": "c9f8c97d3b3995164d5847a22c1446f3d65057dcfe4351444c0dfe836377d5e4"
+    },
+    {
+      "bytes": 19000,
+      "path": "meridian-traces.json",
+      "sha256": "688453ac12f9c4b377f00183f77346b5ad6823aace0f7e3255d151c7169ba888"
+    },
+    {
+      "bytes": 11052,
+      "path": "northstar-traces.json",
+      "sha256": "c51f36b1d12beacd48988416b3d4f3f56a311d7030a0d9cd08be8c72931e9c52"
+    },
+    {
+      "bytes": 1443,
+      "path": "run.json",
+      "sha256": "33aa94c4704b10c49127c6f02b21da4aaa521fa03ac6f41bc9ce96ad9b6abb9d"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 214,
+      "path": "stdout.ansi",
+      "sha256": "948c32a1f48ff1c18c4b130a98e0d1bb3cc37dfdd6ac508ac68ad66f8be8d84f"
+    },
+    {
+      "bytes": 203,
+      "path": "stdout.txt",
+      "sha256": "d785024cba3f1b624a5e5692e667703dc7e66902cb67ba6c8f3bf0c5afe7e49d"
+    },
+    {
+      "bytes": 106,
+      "path": "trace-contract.json",
+      "sha256": "92a19ac13c3e16f85b434822ca83e1dd2efdfc7fc7137c8c76543f796e222733"
+    }
+  ],
+  "package_sha256": "8a8c54714c2964386b691d1e87407712791ea08c2f3fd93c56b94f423d2df3f2",
+  "schema_version": 1
+}

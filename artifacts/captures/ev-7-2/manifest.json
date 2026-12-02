@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "bytes": 358,
+      "path": "ci-green.json",
+      "sha256": "bcce248c40e4c65710bcbfa62a2a601d3375f05860c5dea01c4173f5a879882c"
+    },
+    {
+      "bytes": 1551,
+      "path": "ci-red.json",
+      "sha256": "2e91185a173eab9ad4261ef51d421e67d66efb725c4dd09204fb89d9f25d5926"
+    },
+    {
+      "bytes": 95,
+      "path": "command.txt",
+      "sha256": "e1a67d584fd139e00f192dad6d13ae105f34d099febc74e1e10e21acffbb3ae9"
+    },
+    {
+      "bytes": 1448,
+      "path": "run.json",
+      "sha256": "790963684c162e5456b693dba86c893e45667bbad5163f2451d0505857a22622"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 202,
+      "path": "stdout.ansi",
+      "sha256": "3c14931afd0356e1b5030b7a65c07a3a1db81943b9ea258ae10df97d935fb263"
+    },
+    {
+      "bytes": 191,
+      "path": "stdout.txt",
+      "sha256": "034e962d63b093f493989840b293a4f73d61f5120ee534ba701d578628311919"
+    },
+    {
+      "bytes": 707,
+      "path": "workflow.yml",
+      "sha256": "6788881ce18afff601ea4a6a726e2e874b30e9efce6cd256ec55a9358e9bb57a"
+    }
+  ],
+  "package_sha256": "8b18f2afe9244ce05072092dfdb9f78b12e7b85f14c2ca35a66f07d2150214fb",
+  "schema_version": 1
+}

@@ -1,0 +1,49 @@
+{
+  "capture_mode": "replay",
+  "command": "uv run --frozen python scripts/build_demo_packages.py",
+  "data_hashes": {
+    "calibration_labels": "a3fb506f6eb496364675e46f0275f46c638ec98634255ce034f90bc999d1b0cf",
+    "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
+    "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
+    "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
+  },
+  "duration_seconds": 0,
+  "exit_code": 0,
+  "git_commit": "uncommitted",
+  "git_dirty": true,
+  "key_values": {
+    "deepeval_cases": 3,
+    "observed_cost_usd": 0.02411579,
+    "ragas_cases": 8,
+    "ragas_metrics": 4
+  },
+  "ledger_call_count": 140,
+  "ledger_calls": 94,
+  "ledger_spend_usd": 0.029691215,
+  "lesson_id": "ev-d4-frameworks",
+  "model_id": "gpt-6-luna",
+  "observed_cost_usd": 0.02411579,
+  "package_versions": {
+    "ai-evals-course": "not-installed",
+    "deepeval": "not-installed",
+    "grpcio": "not-installed",
+    "langfuse": "not-installed",
+    "langgraph": "not-installed",
+    "langsmith": "not-installed",
+    "openai": "not-installed",
+    "pydantic": "not-installed",
+    "pytest": "not-installed",
+    "ragas": "not-installed",
+    "ruff": "not-installed"
+  },
+  "provider": "openai",
+  "redaction_status": "passed",
+  "schema_version": 1,
+  "source_capture_hashes": {
+    "ev-6-1": "914389d4fa07d6d30536979f15981ed92199304f255065b7fe2dfea32bd785ef",
+    "ev-6-2": "1bcf3a44e6dbd46562fd1e75d6d5345e51fa768c92bf47069e726da662f5f468"
+  },
+  "timestamp_utc": "2026-12-02T20:15:00.392591+00:00",
+  "unique_cached_responses": 92,
+  "unreconciled_truncated_call": 1
+}

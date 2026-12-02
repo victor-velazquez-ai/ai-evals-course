@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1263,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000321975,
+  "input_tokens": 1266,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context says the 2026 replacement supersedes the historical 15-day figure, but it does not state the replacement PTO allowance or support the answer's claim that full-time employees receive 18 days. Thus, it does not provide the information needed to arrive at the answer.\",\"verdict\":0}",
+  "output_tokens": 75,
+  "parsed": {
+    "reason": "The context says the 2026 replacement supersedes the historical 15-day figure, but it does not state the replacement PTO allowance or support the answer's claim that full-time employees receive 18 days. Thus, it does not provide the information needed to arrive at the answer.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "1af5b1f703f357ac97c9f61c963113b64272b0f37563241f7746c1a2ede621c2",
+  "response_id": "resp_0e0200f3377132ec016b1076caa16487d18861f7b80e4835dd"
+}

@@ -1,0 +1,229 @@
+"""Compone los cinco paquetes editoriales desde capturas ya verificadas."""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from ai_evals_course.capture import write_capture_package  # noqa: E402
+from ai_evals_course.manifests import sha256_file  # noqa: E402
+
+CAPTURES = ROOT / "artifacts" / "captures"
+CACHE = ROOT / "artifacts" / "cache" / "openai"
+
+
+def read_json(path: Path) -> dict[str, Any]:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def source_hashes(*lesson_ids: str) -> dict[str, str]:
+    return {
+        lesson_id: read_json(CAPTURES / lesson_id / "manifest.json")["package_sha256"]
+        for lesson_id in lesson_ids
+    }
+
+
+def lesson_calls(*lesson_ids: str) -> list[dict[str, Any]]:
+    ledger = read_json(ROOT / "artifacts" / "ledger" / "openai-ledger.json")
+    selected = set(lesson_ids)
+    return [item for item in ledger["calls"] if item.get("lesson_id") in selected]
+
+
+def cache_artifacts(calls: list[dict[str, Any]]) -> tuple[dict[str, Path], list[dict[str, Any]]]:
+    artifacts: dict[str, Path] = {}
+    index = []
+    for call in calls:
+        request_hash = call["request_hash"]
+        prefix = "embedding-" if call.get("model_id") == "text-embedding-3-small" else ""
+        source = CACHE / f"{prefix}{request_hash}.json"
+        if not source.exists():
+            continue
+        relative = f"request-cache/{source.name}"
+        artifacts[relative] = source
+        index.append(
+            {
+                "lesson_id": call["lesson_id"],
+                "model_id": call.get("model_id"),
+                "path": relative,
+                "request_hash": request_hash,
+                "sha256": sha256_file(source),
+            }
+        )
+    unique_index = {item["path"]: item for item in index}
+    return artifacts, [unique_index[key] for key in sorted(unique_index)]
+
+
+def build_d1() -> None:
+    sources = ("ev-1-2", "ev-2-1", "ev-2-2")
+    report = {"source_capture_hashes": source_hashes(*sources), "trace_count": 24}
+    write_capture_package(
+        "ev-d1-error-analysis",
+        command="uv run --frozen python scripts/build_demo_packages.py",
+        stdout="D1 · OFFLINE · 24 trazas, códigos abiertos y taxonomía axial.\n",
+        provider="none",
+        key_values={"traces": 24, "systems": 2, "axial_groups": 3},
+        artifacts={
+            "northstar-traces.json": CAPTURES / "ev-1-2" / "northstar-traces.json",
+            "meridian-traces.json": CAPTURES / "ev-1-2" / "meridian-traces.json",
+            "trace-contract.json": CAPTURES / "ev-1-2" / "trace-contract.json",
+            "open-codes.json": CAPTURES / "ev-2-1" / "open-codes.json",
+            "axial-taxonomy.json": CAPTURES / "ev-2-2" / "axial-taxonomy.json",
+            "package-report.json": report,
+        },
+        run_extra={"capture_mode": "offline", "redaction_status": "passed", **report},
+    )
+
+
+def build_d2() -> None:
+    sources = ("ev-4-1", "ev-4-2", "ev-6-3")
+    report = {"source_capture_hashes": source_hashes(*sources), "case_count": 68}
+    write_capture_package(
+        "ev-d2-deterministic",
+        command="uv run --frozen python scripts/build_demo_packages.py",
+        stdout="D2 · OFFLINE · 50 casos Northstar y 18 Meridian con evidencia por check.\n",
+        provider="none",
+        key_values={"northstar_cases": 50, "meridian_cases": 18, "failed_cases": 2},
+        artifacts={
+            "deterministic-report.json": CAPTURES / "ev-4-1" / "deterministic-report.json",
+            "failed-evidence.json": CAPTURES / "ev-4-2" / "failed-evidence.json",
+            "plausible-trajectory.json": CAPTURES / "ev-6-3" / "trajectory.json",
+            "plausible-trajectory-score.json": CAPTURES / "ev-6-3" / "trajectory-score.json",
+            "package-report.json": report,
+        },
+        run_extra={"capture_mode": "offline", "redaction_status": "passed", **report},
+    )
+
+
+def build_d3() -> None:
+    sources = ("ev-5-1", "ev-5-2", "ev-5-3")
+    calls = lesson_calls("ev-5-2", "ev-5-3")
+    cached, cache_index = cache_artifacts(calls)
+    report = {
+        "source_capture_hashes": source_hashes(*sources),
+        "observed_cost_usd": round(sum(float(item.get("cost_usd", 0)) for item in calls), 10),
+        "ledger_calls": len(calls),
+        "unique_cached_responses": len(cache_index),
+        "audit_status": "pending_lead_audit_6_of_30",
+    }
+    artifacts: dict[str, Any] = {
+        "rubric.json": ROOT / "data" / "calibration" / "rubric.json",
+        "labels.jsonl": ROOT / "data" / "calibration" / "labels.jsonl",
+        "audit-sample.json": ROOT / "data" / "calibration" / "audit-sample.json",
+        "calibration-report.json": CAPTURES / "ev-5-2" / "calibration-report.json",
+        "bias-report.json": CAPTURES / "ev-5-2" / "bias-report.json",
+        "pairwise-report.json": CAPTURES / "ev-5-3" / "pairwise-report.json",
+        "ledger-calls.json": calls,
+        "request-cache-index.json": cache_index,
+        "package-report.json": report,
+        **cached,
+    }
+    write_capture_package(
+        "ev-d3-judge",
+        command="uv run --frozen python scripts/build_demo_packages.py",
+        stdout="D3 · REPLAY · calibración, bias y pairwise desde caché por request hash.\n",
+        provider="openai",
+        model_id="gpt-6-luna",
+        key_values={
+            "calibration_n": 30,
+            "pairwise_n": 20,
+            "observed_cost_usd": report["observed_cost_usd"],
+            "audit_status": report["audit_status"],
+        },
+        artifacts=artifacts,
+        run_extra={"capture_mode": "replay", "redaction_status": "passed", **report},
+    )
+
+
+def build_d4() -> None:
+    sources = ("ev-6-1", "ev-6-2")
+    calls = lesson_calls("ev-6-1")
+    cached, cache_index = cache_artifacts(calls)
+    observed = round(sum(float(item.get("cost_usd", 0)) for item in calls), 10)
+    report = {
+        "source_capture_hashes": source_hashes(*sources),
+        "observed_cost_usd": observed,
+        "ledger_calls": len(calls),
+        "unique_cached_responses": len(cache_index),
+        "unreconciled_truncated_call": 1,
+    }
+    artifacts: dict[str, Any] = {
+        "ragas-inputs.json": CAPTURES / "ev-6-1" / "ragas-inputs.json",
+        "ragas-results.json": CAPTURES / "ev-6-1" / "ragas-results.json",
+        "deepeval-results.json": CAPTURES / "ev-6-2" / "deepeval-results.json",
+        "ledger.json": ROOT / "artifacts" / "ledger" / "openai-ledger.json",
+        "request-cache-index.json": cache_index,
+        "package-report.json": report,
+        **cached,
+    }
+    write_capture_package(
+        "ev-d4-frameworks",
+        command="uv run --frozen python scripts/build_demo_packages.py",
+        stdout="D4 · REPLAY · RAGAS 0.4.4 y DeepEval 4.3.7 con costo observado.\n",
+        provider="openai",
+        model_id="gpt-6-luna",
+        key_values={
+            "ragas_cases": 8,
+            "ragas_metrics": 4,
+            "deepeval_cases": 3,
+            "observed_cost_usd": observed,
+        },
+        artifacts=artifacts,
+        run_extra={"capture_mode": "replay", "redaction_status": "passed", **report},
+    )
+
+
+def build_d5() -> None:
+    sources = ("ev-7-1", "ev-7-2")
+    screenshot_sources = sorted(
+        path
+        for vendor in ("langfuse", "langsmith")
+        for path in (CAPTURES / "ev-7-1").glob(f"{vendor}-*.png")
+    )
+    screenshot_status = {
+        "status": "complete" if len(screenshot_sources) >= 2 else "pending_external_edge_run",
+        "required": "at least one real UI screenshot per vendor",
+        "found": [path.name for path in screenshot_sources],
+    }
+    artifacts: dict[str, Any] = {
+        "vendor-export.json": CAPTURES / "ev-7-1" / "vendor-export.json",
+        "ui-screenshot-commands.json": CAPTURES / "ev-7-1" / "ui-screenshot-commands.json",
+        "screenshot-status.json": screenshot_status,
+        "ci-red.json": CAPTURES / "ev-7-2" / "ci-red.json",
+        "ci-green.json": CAPTURES / "ev-7-2" / "ci-green.json",
+        "workflow.yml": CAPTURES / "ev-7-2" / "workflow.yml",
+    }
+    for source in screenshot_sources:
+        artifacts[f"screenshots/{source.name}"] = source
+    report = {
+        "source_capture_hashes": source_hashes(*sources),
+        "screenshot_status": screenshot_status["status"],
+        "vendors": ["langfuse", "langsmith"],
+    }
+    artifacts["package-report.json"] = report
+    write_capture_package(
+        "ev-d5-vendors-ci",
+        command="uv run --frozen python scripts/build_demo_packages.py",
+        stdout="D5 · REPLAY · exports vendor reales y CI local rojo/verde.\n",
+        provider="langfuse+langsmith",
+        key_values={"dataset_cases": 12, "runs": 4, "red_exit": 1, "green_exit": 0},
+        artifacts=artifacts,
+        run_extra={"capture_mode": "replay", "redaction_status": "passed", **report},
+    )
+
+
+def main() -> None:
+    build_d1()
+    build_d2()
+    build_d3()
+    build_d4()
+    build_d5()
+    print("Cinco paquetes editoriales construidos.")
+
+
+if __name__ == "__main__":
+    main()

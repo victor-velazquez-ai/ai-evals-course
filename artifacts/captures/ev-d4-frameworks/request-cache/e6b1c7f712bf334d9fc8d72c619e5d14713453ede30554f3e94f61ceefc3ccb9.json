@@ -1,0 +1,27 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1629,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000414325,
+  "input_tokens": 1632,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[{\"statement\":\"The policy version is 2026.1.\",\"reason\":\"The context identifies the replacement handbook as version 2026.1.\",\"verdict\":1},{\"statement\":\"The effective date is January 1, 2026.\",\"reason\":\"The context states that version 2026.1 has an effective date of 2026-01-01.\",\"verdict\":1}]}",
+  "output_tokens": 95,
+  "parsed": {
+    "statements": [
+      {
+        "reason": "The context identifies the replacement handbook as version 2026.1.",
+        "statement": "The policy version is 2026.1.",
+        "verdict": 1
+      },
+      {
+        "reason": "The context states that version 2026.1 has an effective date of 2026-01-01.",
+        "statement": "The effective date is January 1, 2026.",
+        "verdict": 1
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "e6b1c7f712bf334d9fc8d72c619e5d14713453ede30554f3e94f61ceefc3ccb9",
+  "response_id": "resp_05a32ab21738069d016b1076d10a3887d190428ae87ffd4691"
+}

@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1237,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000317625,
+  "input_tokens": 1240,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context only states that the procedure defines FAC-RED closure and FAC-URGENT intake, and identifies Facilities as the procedure owner. It does not provide the specific closure, notification, intake, or reentry instructions in the answer, so it is not sufficient to support the answer's details.\",\"verdict\":0}",
+  "output_tokens": 78,
+  "parsed": {
+    "reason": "The context only states that the procedure defines FAC-RED closure and FAC-URGENT intake, and identifies Facilities as the procedure owner. It does not provide the specific closure, notification, intake, or reentry instructions in the answer, so it is not sufficient to support the answer's details.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "c1ade5aa71d80292426a718f806cdd89e685bf47967a1d745d3b151216044941",
+  "response_id": "resp_00ac77d5587bff02016b10767c34e887d1bf31d55a8a8321e7"
+}

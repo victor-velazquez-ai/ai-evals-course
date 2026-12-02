@@ -1,0 +1,5 @@
+ev-3-1 · OFFLINE · cálculo determinista
+Northstar: 50 labels heredados del gold del curso 03
+Calibración: 30 referencias por construcción y contrato
+Auditoría humana: 6/30, estado=pending_lead_audit
+Duración: 0.002s

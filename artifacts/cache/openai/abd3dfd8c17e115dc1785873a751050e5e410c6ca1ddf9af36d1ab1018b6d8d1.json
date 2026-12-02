@@ -1,0 +1,32 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1863,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000515975,
+  "input_tokens": 1866,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[{\"statement\":\"After 8 minutes of confirmed EHR unavailability, the site lead opens downtime kit DT-12.\",\"reason\":\"The context says to open DT-12 after 8 minutes, but does not specify that the Site Lead opens it; authorized roles open the kit.\",\"verdict\":0},{\"statement\":\"After 8 minutes of confirmed EHR unavailability, the site lead starts OPS-DT-LOG.\",\"reason\":\"The context says to start OPS-DT-LOG after 8 minutes, but does not identify the Site Lead as the person who starts it.\",\"verdict\":0},{\"statement\":\"After 8 minutes of confirmed EHR unavailability, the site lead posts status every 15 minutes.\",\"reason\":\"The context requires status posts every 15 minutes after the threshold, but does not say the Site Lead is responsible for posting them.\",\"verdict\":0}]}",
+  "output_tokens": 193,
+  "parsed": {
+    "statements": [
+      {
+        "reason": "The context says to open DT-12 after 8 minutes, but does not specify that the Site Lead opens it; authorized roles open the kit.",
+        "statement": "After 8 minutes of confirmed EHR unavailability, the site lead opens downtime kit DT-12.",
+        "verdict": 0
+      },
+      {
+        "reason": "The context says to start OPS-DT-LOG after 8 minutes, but does not identify the Site Lead as the person who starts it.",
+        "statement": "After 8 minutes of confirmed EHR unavailability, the site lead starts OPS-DT-LOG.",
+        "verdict": 0
+      },
+      {
+        "reason": "The context requires status posts every 15 minutes after the threshold, but does not say the Site Lead is responsible for posting them.",
+        "statement": "After 8 minutes of confirmed EHR unavailability, the site lead posts status every 15 minutes.",
+        "verdict": 0
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "abd3dfd8c17e115dc1785873a751050e5e410c6ca1ddf9af36d1ab1018b6d8d1",
+  "response_id": "resp_0ba141fd904c03e1016b1076e76ccc87d1aeac9773a004f9a5"
+}

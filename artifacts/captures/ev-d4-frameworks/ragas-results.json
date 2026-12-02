@@ -1,0 +1,379 @@
+{
+  "api": "ragas.metrics.collections",
+  "cache_hits": 88,
+  "cost_usd": 0.02411579,
+  "embedding_calls": 32,
+  "framework": "ragas",
+  "inputs": [
+    {
+      "query_id": "q01",
+      "reference": "People Operations classifies each position as full-time, part-time, temporary, or per diem and as exempt or nonexempt under wage-and-hour requirements. Managers may not promise a classification change. A change becomes effective only after People Operations issues written confirmation and updates the HR record.\nFull-time employees receive 18 paid-time-off days per calendar year. PTO is credited and displayed through the timekeeping system according to the employee's eligibility date. Part-time and temporary employees should consult their written eligibility notice; the full-time allowance must not be assumed for another category.",
+      "response": "The superseded carryover limit was 3 unused days.",
+      "retrieved_contexts": [
+        "The superseded carryover limit was 3 unused days. Those days transferred from the 2025 opening balance under the rules then in effect and were displayed separately when the system supported that view. Amounts over the limit did not carry forward without a written correction or a requirement tied to the employee's work location.\nManagers were encouraged to plan coverage before year-end so employees had a reasonable opportunity to request time. An unsubmitted intention to take PTO did not reserve dates. If business needs prevented a requested absence, the manager could offer alternate dates, but could not personally enlarge the carryover cap.\n\nEligible company holidays were entered under the designated holiday code rather than charged to PTO. Employees checked their timecards after a holiday that fell within a longer absence. Corrections were sent through the normal timekeeping process, with the manager confirming which portion was approved leave and which portion was a paid holiday.\nA leave of absence was not ordinary vacation. Once Leave Administration issued instructions, the employee and manager followed the specified codes. Pending requests were not to be guessed at by selecting a familiar absence category.",
+        "LOA time is recorded separately from PTO and must not be entered as vacation. The distinction allows the company to administer eligibility, attendance, pay sources, and reporting accurately. A manager should not convert an LOA absence into a vacation entry merely because the employee has an available PTO balance.\nLeave Administration supplies the time-entry code or directs the employee and manager to the function that does. Instructions may vary by leave type, pay status, location, and whether the arrangement is continuous or intermittent. The written case instruction controls over an informal example from an earlier absence.\n\nAvailable PTO may be used during a leave when the applicable program, location rules, and written determination allow or require it. Use of PTO can affect pay during an absence without changing the underlying LOA status. The employee should not assume that choosing PTO in the timekeeping system satisfies a notice or supporting-information requirement.\nWhen PTO and LOA run together, the time record should show the approved leave category and the authorized pay treatment. If the system uses linked entries, the employee and manager follow the instructions issued for the case. Any uncertainty is raised before the timecard is approved.",
+        "This page answers the questions People Operations hears most often. It is written in everyday language and is meant to point employees to the right process. It does not replace a handbook, eligibility notice, approved leave determination, or regional addendum. If a number or example here differs from a current policy, use the policy.\n\nIn ordinary conversation, usually. The FAQ informally calls PTO 'vacation days' and points employees to the active handbook. The official system and policy use paid time off because the same bank may cover vacation, personal business, a short illness, or another eligible absence. A formal leave of absence is different and has its own process.",
+        "At most 5 unused PTO days carry into the next year and expire on March 31. The year-end balance above that limit does not transfer unless a written legal requirement or an approved People Operations correction applies. Carried days are used before the new year's credited days, which allows the system to identify the portion approaching expiration.\nEmployees should review balances in January and schedule any intended carryover use early. A heavy workload by itself does not extend the expiration date. If a manager repeatedly denies reasonable requests and the employee risks losing carryover, the employee may ask the People Operations Partner to review whether alternate dates or coverage can be arranged.",
+        "Eligible employees should consult the current remote-work section of NSH-HR-101. The stated amount is a weekly maximum, not a bank that rolls forward. Your manager chooses workable days based on the role, coverage, onsite activities, and any regional rule.\n\nNo. A holiday, PTO day, trip, or required onsite meeting does not create an extra remote day later. Schedules are planned one workweek at a time. Managers may change them when operating needs require attendance at a site."
+      ],
+      "user_input": "How much vacation do I get in a normal year?"
+    },
+    {
+      "query_id": "q03",
+      "reference": "FAC-RED means close the affected zone and notify the facilities duty lead. The designation is used when a facilities condition requires immediate access control and coordinated assessment. It does not describe a medical condition or authorize staff to perform technical repairs.\nBuilding events use hotline category FAC-URGENT. The caller gives the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location. If the hotline cannot be reached, use the published backup contact and keep the area controlled.\n\nThe affected zone is the smallest area that can be closed safely while assessment begins. The Facilities duty lead is the role coordinating building response. A site coordinator manages local communications and operational relocation. Reentry is the documented decision that ordinary access may resume, sometimes with stated limitations.",
+      "response": "FAC-RED means close the affected zone and notify the facilities duty lead.",
+      "retrieved_contexts": [
+        "A building-management alert may indicate a sensor, network, or equipment condition rather than a confirmed physical hazard. Facilities reviews the panel and related observations. Staff still follow FAC-RED when directed; they do not reset the alarm simply because the room appears normal.\n\nThe emergency work record contains discovery time, reports, zone changes, dispatches, vendor actions, readings supplied by qualified personnel, communications, reentry decisions, and photographs. Each entry identifies its source. Avoid copying unrelated security footage or personnel details into the facilities log.",
+        "FAC-RED means the affected zone closes and the Facilities duty lead is notified. Move away, follow posted emergency directions, and report the condition through FAC-URGENT. Do not enter the area to retrieve belongings or diagnose equipment.\n\nNo. It is a building-coordination code. Follow public emergency instructions and other designated safety procedures for immediate hazards. Facilities coordinates rooms, access, utilities, vendors, and operational relocation.",
+        "FAC-RED means close the affected zone and notify the facilities duty lead. The designation is used when a facilities condition requires immediate access control and coordinated assessment. It does not describe a medical condition or authorize staff to perform technical repairs.\nBuilding events use hotline category FAC-URGENT. The caller gives the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location. If the hotline cannot be reached, use the published backup contact and keep the area controlled.\n\nThe affected zone is the smallest area that can be closed safely while assessment begins. The Facilities duty lead is the role coordinating building response. A site coordinator manages local communications and operational relocation. Reentry is the documented decision that ordinary access may resume, sometimes with stated limitations.",
+        "Facilities duty leads and site coordinators review the procedure annually and participate in exercises appropriate to their site. Exercises cover hotline intake, zone selection, alternate entrances, vendor dispatch, staff updates, relocation, and reentry records. Scenarios use fictional operational information.\nEmployees receive orientation on the meaning of FAC-RED, the FAC-URGENT reporting path, and the instruction not to enter a closed area. Training does not authorize employees to perform repairs or override building systems.\n\nPublic emergency authorities control when their directions conflict with an internal step. The Facilities duty lead records the direction and adjusts the work plan. A site-specific appendix may identify local contacts and routes, but it cannot weaken the closure and notification rule.",
+        "The Director of Facilities owns this procedure. Site-specific contact lists are maintained by Facilities and tested on the established schedule.\n2026.1, Effective date = 2026-01-01. 2026.1, Summary = Defined FAC-RED closure, FAC-URGENT intake, and facilities-only coordination.\nThe procedure owner reviews site appendices after exercises, major building changes, and material events. Local maps and contacts are updated without changing the enterprise alert meaning."
+      ],
+      "user_input": "What do we do when the building gets a red facilities alert?"
+    },
+    {
+      "query_id": "q11",
+      "reference": "MFA-042 means the registered authenticator clock is outside the accepted window. Time-based passcodes depend on the authenticator and identity service agreeing on the current time. The code does not mean the user's password is wrong, and it normally does not require removing the method.\nFor MFA-042, the user enables automatic date, time, and time zone on the registered device, confirms network time is available, and tries a newly generated code. If drift continues after synchronization, the Service Desk records the device type and observed error, then routes the case for authenticator review.",
+      "response": "MFA-042 means the registered authenticator clock is outside the accepted window.",
+      "retrieved_contexts": [
+        "MFA-042 means the registered authenticator clock is outside the accepted window. Time-based passcodes depend on the authenticator and identity service agreeing on the current time. The code does not mean the user's password is wrong, and it normally does not require removing the method.\nFor MFA-042, the user enables automatic date, time, and time zone on the registered device, confirms network time is available, and tries a newly generated code. If drift continues after synchronization, the Service Desk records the device type and observed error, then routes the case for authenticator review.",
+        "The registered authenticator's clock is outside the accepted window. Enable automatic date, time, and time zone, then try a newly generated code. If the message continues, contact the Service Desk and mention MFA-042; never send the live code.\n\nThe Service Desk uses IAM-MFA for ordinary employee resets and follows approved identity proofing. A manager can explain work context but cannot authenticate as the employee. Privileged and service-account recovery use restricted procedures.",
+        "Multi-factor authentication (MFA) requires an account holder to present more than one type of proof. A registered authenticator is a device, application, or key linked to an identity. A reset removes or replaces an existing method after identity proofing. A recovery code is a single-use value issued by an approved process, not a permanent password substitute.\n\nHelp desk staff use ticket category IAM-MFA for ordinary resets. The ticket must identify the affected account, support channel, reason for the request, proofing method completed, authenticator disposition, action taken, and outcome. Passwords, one-time codes, push approvals, and recovery secrets must never be copied into the ticket.\nUsers should contact the Service Desk from a known Northstar channel when possible. A manager may confirm work context but may not authenticate in place of the user. The technician follows the approved proofing options displayed for the account rather than improvising questions from public or personnel information.",
+        "FAC-RED means the affected zone closes and the Facilities duty lead is notified. Move away, follow posted emergency directions, and report the condition through FAC-URGENT. Do not enter the area to retrieve belongings or diagnose equipment.\n\nNo. It is a building-coordination code. Follow public emergency instructions and other designated safety procedures for immediate hazards. Facilities coordinates rooms, access, utilities, vendors, and operational relocation.",
+        "FAC-RED means close the affected zone and notify the facilities duty lead. The designation is used when a facilities condition requires immediate access control and coordinated assessment. It does not describe a medical condition or authorize staff to perform technical repairs.\nBuilding events use hotline category FAC-URGENT. The caller gives the site, floor or area, visible condition, time discovered, immediate access problem, and a safe callback location. If the hotline cannot be reached, use the published backup contact and keep the area controlled.\n\nThe affected zone is the smallest area that can be closed safely while assessment begins. The Facilities duty lead is the role coordinating building response. A site coordinator manages local communications and operational relocation. Reentry is the documented decision that ordinary access may resume, sometimes with stated limitations."
+      ],
+      "user_input": "What does MFA-042 mean?"
+    },
+    {
+      "query_id": "q17",
+      "reference": "Security access logs, Code = SEC-LOG. Security access logs, Retention = 7 years. Security access logs, Owner = Information Security. Vendor due diligence, Code = VEN-DD. Vendor due diligence, Retention = 6 years. Vendor due diligence, Owner = Compliance. Facilities work orders, Code = FAC-WO. Facilities work orders, Retention = 3 years. Facilities work orders, Owner = Facilities. Training completion, Code = TRN-COMP. Training completion, Retention = 5 years. Training completion, Owner = Training\nThe values in the table control. Narrative examples elsewhere in this document explain application but do not alter the period or owner in a row.\nWhen configuring a system, custodians enter the code, duration, trigger, and owner as separate fields where possible. This makes errors easier to detect during review. A configuration screenshot is supporting evidence, not a substitute for the approved schedule row.",
+      "response": "Security access logs, Code = SEC-LOG.",
+      "retrieved_contexts": [
+        "Security access logs, Code = SEC-LOG. Security access logs, Retention = 7 years. Security access logs, Owner = Information Security. Vendor due diligence, Code = VEN-DD. Vendor due diligence, Retention = 6 years. Vendor due diligence, Owner = Compliance. Facilities work orders, Code = FAC-WO. Facilities work orders, Retention = 3 years. Facilities work orders, Owner = Facilities. Training completion, Code = TRN-COMP. Training completion, Retention = 5 years. Training completion, Owner = Training\nThe values in the table control. Narrative examples elsewhere in this document explain application but do not alter the period or owner in a row.\nWhen configuring a system, custodians enter the code, duration, trigger, and owner as separate fields where possible. This makes errors easier to detect during review. A configuration screenshot is supporting evidence, not a substitute for the approved schedule row.",
+        "SEC-LOG covers authoritative logs showing authentication, access grants and removals, privileged activity, and security-control events retained for oversight or investigation. The retention period is measured from the event date unless a system-specific approved rule establishes a later annual closure point. Information Security owns classification and disposition authorization.\nRoutine application diagnostics that merely include a username are not automatically SEC-LOG. The owner considers whether the record's primary purpose is security access evidence. When a log contains both operational and security content, the longer applicable requirement is maintained or the security portion is preserved in an approved archive.\n\nVEN-DD includes completed due-diligence forms, risk assessments, supporting attestations, approvals, renewal evidence, exceptions, and the final disposition for a prospective or active vendor. The period begins when the vendor relationship or reviewed proposal closes, unless the case remains active for ongoing services. Compliance owns this row.\nProcurement onboarding tickets and purchase records are not substitutes for the due-diligence file. They may have separate classifications even when they link to the same vendor. A copy placed in a procurement case does not shorten the VEN-DD period.",
+        "2026.1, Effective date = 2026-01-01. 2026.1, Summary = Established authoritative rows for SEC-LOG, VEN-DD, FAC-WO, and TRN-COMP.",
+        "The Director of Information Security owns this standard. Compliance owns its separate reporting requirements; application and infrastructure teams maintain technical response procedures.\n2026.1, Effective date = 2026-01-01. 2026.1, Summary = Established one-hour SEC-P2 intake, IR-NOTE-6 containment records, and the compliance-form boundary.",
+        "Where a binding law, contract, active hold, or approved investigation requires longer preservation, keep the record for the longer period and note the authority. A local preference for shorter retention is not controlling. When requirements conflict or classification is uncertain, the record owner consults Compliance before changing or disposing of material.\nRetention periods are minimums until authorized disposition occurs. They do not require immediate deletion on the anniversary date, but records should not be held indefinitely without an approved business or legal basis."
+      ],
+      "user_input": "How long do we retain SEC-LOG access logs?"
+    },
+    {
+      "query_id": "q23",
+      "reference": "People Operations classifies each position as full-time, part-time, temporary, or per diem and as exempt or nonexempt under wage-and-hour requirements. Managers may not promise a classification change. A change becomes effective only after People Operations issues written confirmation and updates the HR record.\nFull-time employees receive 18 paid-time-off days per calendar year. PTO is credited and displayed through the timekeeping system according to the employee's eligibility date. Part-time and temporary employees should consult their written eligibility notice; the full-time allowance must not be assumed for another category.",
+      "response": "2026.1, Effective date = 2026-01-01.",
+      "retrieved_contexts": [
+        "2026.1, Effective date = 2026-01-01. 2026.1, Summary = Set full-time PTO at 18 days, carryover at 5 days through March 31, and remote work at up to 3 days weekly.. 2026.1, Owner = Director of People Operations. 2025.4, Effective date = 2025-01-01. 2025.4, Summary = Prior handbook; superseded.. 2025.4, Owner = Director of People Operations",
+        "2026.1, Effective date = 2026-01-01. 2026.1, Summary = Replacement handbook became effective.. 2026.1, Owner = Director of People Operations. 2025.4, Effective date = 2025-01-01. 2025.4, Summary = Provided 15 PTO days, a 3-day carryover limit, and up to 2 remote days weekly.. 2025.4, Owner = Director of People Operations",
+        "During 2025, this handbook provided common employment, attendance, paid-time-off, and remote-work rules for Northstar Health employees in the United States. It applied to the work location and employment category recorded by People Operations. Contract workers and personnel supplied by outside agencies were governed by their agreements rather than this handbook.\nRegional instructions could narrow a general scheduling allowance. The assigned worksite in the employee record determined whether a location-specific instruction applied. A temporary visit to another office did not by itself change the employee's home assignment.\n\nPeople Operations designated positions as full-time, part-time, temporary, or per diem. It also maintained the exempt or nonexempt status used for timekeeping. Only a written update from People Operations changed those designations; a schedule adjustment or manager conversation did not do so.\nThe superseded allowance was 15 paid-time-off days per calendar year for full-time employees. Other categories received the amount, if any, stated in their eligibility notice. Employees viewed available time through the 2025 timekeeping system and were expected to raise balance discrepancies before planning an extended absence.",
+        "Employees received revision 2025.4 through the employee portal during its active period. An acknowledgment showed receipt, not agreement to waive employment rights. Manager presentations and FAQ pages were explanatory aids; where an example differed from the handbook, this revision controlled only for dates within its effective period.\nThe 2026 replacement was distributed before its effective date. Managers were instructed to stop quoting the 15-day PTO figure and the 2-day remote-work limit for future planning. Teams that maintained local orientation notes were responsible for removing copied historical numbers and linking to the current publication.\n\nThe Director of People Operations owns the historical copy. People Operations controls access, responds to questions about the applicable revision, and approves corrections to the archive. The document must remain visibly marked as superseded in every location where it is made available.",
+        "At most 5 unused PTO days carry into the next year and expire on March 31. The year-end balance above that limit does not transfer unless a written legal requirement or an approved People Operations correction applies. Carried days are used before the new year's credited days, which allows the system to identify the portion approaching expiration.\nEmployees should review balances in January and schedule any intended carryover use early. A heavy workload by itself does not extend the expiration date. If a manager repeatedly denies reasonable requests and the employee risks losing carryover, the employee may ask the People Operations Partner to review whether alternate dates or coverage can be arranged."
+      ],
+      "user_input": "For 2026, is Northstar PTO 15 or 18 days?"
+    },
+    {
+      "query_id": "q29",
+      "reference": "The opening coordinator completes OPS-OPEN-7 before the public operating time. Work through the checklist in order so an early finding can change later preparations. Begin with exterior access and facility notices, then check the badge panel, occupied-area readiness, shared workstations, communication channels, supply staging, scheduled vendors, and room-status board.\nThe badge-panel check confirms the console is online, the expected opening schedule is loaded, and no unresolved overnight access alarm is displayed. The coordinator does not clear an alarm or change a schedule without Facilities authority. Record the panel state and contact the Facilities Duty Lead for exceptions.\n\nA site is ready when required entrances, shared work areas, administrative systems, communications, and core supplies support the planned opening. Cosmetic issues and nonurgent maintenance may remain open when they do not affect access, safe use of space, or the operating plan. The Site Lead decides whether a constraint is acceptable and notes the temporary arrangement.\nIf readiness cannot be confirmed, protect the area, contact the owning function, and give the Site Lead a statement of the finding, effect, available alternative, and next update. Do not mark an item complete merely because a work order exists.\n\nAfter 8 minutes of confirmed EHR unavailability, open downtime kit DT-12, start OPS-DT-LOG, and post status every 15 minutes. Measure from the confirmation in Chapter 20, not the first user report. The Site Lead may direct earlier preparation, but early kit opening is time-stamped with the authorizing role.\n\n1. Announce activation through the duty channel with site, confirmed start, IT reference, and next update.\n2. Open the kit and record its seal. Compare contents and identify shortages without delaying available materials.\n3. Create the first log entry using site time and zone. Keep patient details out.\n4. Distribute approved routing aids, signs, and administrative supplies to listed areas.\n5. Ask supervisors to acknowledge receipt and report staffing, room, or supply constraints.\n6. Confirm the Site Lead and IT Duty Manager know who maintains the operations timeline.\n\nWithin 2 business days of restoration, the Site Lead reconciles OPS-DT-LOG, closes OPS-INC-3, and records one improvement owner. The deadline begins at the accepted operational restoration time. If one site remains constrained, record separate restoration states and keep the affected workstream open.\n\nCompare activation, severity history, status cadence, shift acceptances, duty acknowledgments, restoration checks, kit inventory, room state, vendor references, Facilities and IT records, executive updates, and evidence-package index. Explain timestamp differences rather than silently choosing one source. Confirm temporary messages, signs, routes, and barriers were removed or assigned.\nVerify that separate compliance or security obligations were routed to their owners without copying restricted evidence into the operations package. A cross-reference proves routing, not completion of the other function's process.",
+      "response": "After 8 minutes of confirmed EHR unavailability, open downtime kit DT-12, start OPS-DT-LOG, and post status every 15 minutes.",
+      "retrieved_contexts": [
+        "After 8 minutes of confirmed EHR unavailability, open downtime kit DT-12, start OPS-DT-LOG, and post status every 15 minutes. Measure from the confirmation in Chapter 20, not the first user report. The Site Lead may direct earlier preparation, but early kit opening is time-stamped with the authorizing role.\n\n1. Announce activation through the duty channel with site, confirmed start, IT reference, and next update.\n2. Open the kit and record its seal. Compare contents and identify shortages without delaying available materials.\n3. Create the first log entry using site time and zone. Keep patient details out.\n4. Distribute approved routing aids, signs, and administrative supplies to listed areas.\n5. Ask supervisors to acknowledge receipt and report staffing, room, or supply constraints.\n6. Confirm the Site Lead and IT Duty Manager know who maintains the operations timeline.",
+        "Each site stores its EHR downtime kit in a secured, accessible location shown on the current contact card. The designated kit is DT-12. Its custodian maintains inventory, controlled contents, contact card, seals, replenishment stock, and inspection schedule. Operations confirms availability but does not alter controlled forms.\nAt opening, verify label, location, seal integrity, and visible review indicator. Record the check on OPS-OPEN-7. A missing, damaged, expired, or unsealed kit is reported before opening, with the backup plan identified.\n\nAuthorized roles open the kit under the activation rule or documented early Site Lead direction. Record opening time, trigger, seal number, and coordinator in OPS-DT-LOG. Two roles compare available contents with inventory as conditions permit. Do not delay distribution of available approved materials solely to complete a perfect count.\nTrack where administrative signs, routing cards, clipboards, and reusable items are deployed. Functional supervisors control forms used inside their processes. Operations does not collect completed patient-related documents into the kit or event case.\nAt shift change, compare open inventory, deployed locations, depleted items, replenishment requests, and seal state. Both coordinators initial the custody handoff.",
+        "The first summary names affected locations, site-hours decision, room or workspace limitations, open supply needs, related power or network issues, and next IT checkpoint. Supervisors follow their controlled downtime processes; Operations does not prescribe clinical steps or reproduce their records.\nIf one location remains available, do not assume it can absorb another site's work. The Site Lead evaluates space, staffing, access, and system capacity before relocation.\n\nBefore the second status post, verify inventory was noted, every function has a contact, the log contains IT reference and activation time, signs match approved materials, and the next update is scheduled. An unresponsive area is called and listed as unconfirmed.\nFor a broader utility or network event, cross-reference its records and keep one operational picture. Technical detail remains in the owner's system. The downtime log focuses on time, site state, decisions, handoffs, supplies, and recovery checks.",
+        "1. Announce EHR downtime coordination with the confirmed start time through approved internal channels.\n2. Open the kit, compare contents with the inventory, and note the seal number. Report shortages without delaying available materials.\n3. Start OPS-DT-LOG with the site, date, coordinator role, IT reference, confirmation time, activation time, and locations affected.\n4. Place approved administrative signs and routing aids at assigned work areas. Do not improvise patient-facing instructions or alter controlled forms.\n5. Ask functional supervisors to confirm receipt, staffing constraints, and supply needs. They remain responsible for their own processes.\n6. Set the first status checkpoint and identify who will cover the log if the coordinator changes shifts.",
+        "After completing the checklist, post readiness in OPS-READY. Include the site, completion time, checklist result, constrained area, responsible workstream, and next review. \"Ready with constraints\" applies when the Site Lead accepts a limitation; \"not ready\" requires an explicit opening decision.\nLink OPS-OPEN-7 in the daily operations repository. Exclude technical screenshots, access logs, and personal information. Facilities and IT ticket numbers may be cross-referenced for listed exceptions.\n\nWhen the Site Lead changes opening time or limits access, update the entrance message, room board, duty channel, and vendor instructions. Each communication gives the approved effective time and avoids speculation. Complete remaining checklist items as areas become available, then add a final OPS-READY entry."
+      ],
+      "user_input": "Summarize the opening, EHR downtime, and final closeout checkpoints for a site lead."
+    },
+    {
+      "query_id": "q34",
+      "reference": "This checklist guides Information Technology through the technical closeout of a worker's access and assigned equipment. It is used after People Operations authorizes a separation and is designed to leave a traceable record of account disablement, credential recovery, device isolation, and follow-up ownership. It does not replace the employee-facing return process in NSH-IT-220.\n\nOnly IT administrators assigned to offboarding may execute or close this checklist. The source notice must come through the approved People Operations workflow. A manager's email may provide context but is not sufficient authorization to disable an account unless Information Security is directing urgent containment.\nThe working checklist is created from template IT-OFF-5. The template supplies required tasks and verification fields; the assigned administrator adds system-specific subtasks when the worker owns integrations, privileged roles, or shared resources.",
+      "response": "This checklist guides Information Technology through the technical closeout of a worker's access and assigned equipment.",
+      "retrieved_contexts": [
+        "For the laptop thing, the FAQ says contact HR, while IT-OFF-5 contains the technical checklist. People Operations coordinates your instructions. IT uses its checklist to disable accounts, reconcile devices, and complete technical handling that an employee or manager cannot certify.\n\nNo. Work ends at the authorized time even if an item is still in shipment. Access disablement is based on the separation instruction, not on the date a package arrives. Contact the offboarding coordinator if a carrier delay affects delivery.",
+        "An older version of this FAQ said returns happen within about a week. That loose figure is retained here only so people recognize the outdated wording; it is not the rule. NSH-IT-220 controls at 5 business days after separation. People Operations coordinates the separation communication, while IT supplies the drop-off or shipping method.\n\nNo. Technical offboarding has its own internal checklist and timing. IT administrators use IT-OFF-5 after the authorized People Operations event. A laptop can still be in transit after account work has been verified, so the checklist tracks access and equipment as separate outcomes.",
+        "The manager or People Operations provides an onsite drop-off appointment or a prepaid tracked shipment. The former worker places the laptop, charger, security keys, mobile equipment, and listed accessories in the provided packaging. A single shipment may contain several assets if each tag is visible on the packing list.\nThe current deadline is measured from the separation date, not from the date a shipping box arrives. Revision 2026.2 replaced the former ten-day return window. If Northstar's shipping material was sent late or to the wrong address, the Asset Coordinator may record an adjusted due date after confirming delivery history; the original requirement remains visible in the case.\n\nIT intake scans each returned tag, photographs material shipping damage, quarantines the device from production networks, and updates the asset register. The checklist records missing accessories separately from the main device. Data sanitization and reimaging begin only after any preservation instruction from Compliance or Information Security has been resolved.",
+        "This checklist guides Information Technology through the technical closeout of a worker's access and assigned equipment. It is used after People Operations authorizes a separation and is designed to leave a traceable record of account disablement, credential recovery, device isolation, and follow-up ownership. It does not replace the employee-facing return process in NSH-IT-220.\n\nOnly IT administrators assigned to offboarding may execute or close this checklist. The source notice must come through the approved People Operations workflow. A manager's email may provide context but is not sufficient authorization to disable an account unless Information Security is directing urgent containment.\nThe working checklist is created from template IT-OFF-5. The template supplies required tasks and verification fields; the assigned administrator adds system-specific subtasks when the worker owns integrations, privileged roles, or shared resources.",
+        "Company laptops and badges are due to the designated return desk within 5 business days. The period begins after the employee's last business day unless People Operations gives an earlier written instruction for an urgent separation. A site handoff completed on the final day satisfies the requirement when the receiving function records the items.\nOther property should be returned on the same schedule unless its issuing department provides a different written direction. Examples include monitors, mobile devices, keys, payment cards, security tokens, removable media, tools, and paper records. The employee should not discard an item merely because it appears obsolete or damaged.\n\nThe return desk checks the item against the inventory provided with HR-OFF-24. The receiving staff member records the asset or badge number, visible condition, date, and method of receipt. The employee receives a confirmation that lists what was accepted. A receipt acknowledges custody only; it does not certify device sanitation or completion of every offboarding task.\nUnlisted property is accepted when ownership can be reasonably established and then referred to the issuing function. Personal possessions mistakenly delivered with company equipment are separated and handled under the site's lost-property practice."
+      ],
+      "user_input": "Where's the checklist for the laptop thing when somebody leaves?"
+    },
+    {
+      "query_id": "q38",
+      "reference": "1, Primary function = Clinical Operations Duty. 1, Backup function = Compliance Duty. 1, Handoff code = ROT-W1. 2, Primary function = IT Duty Manager. 2, Backup function = Clinical Operations Duty. 2, Handoff code = ROT-W2. 3, Primary function = Facilities Duty Lead. 3, Backup function = Clinical Operations Duty. 3, Handoff code = ROT-W3. 4, Primary function = IT Duty Manager. 4, Backup function = Facilities Duty Lead. 4, Handoff code = ROT-W4\nThe table is controlling for revision 2026.1. Department rosters determine which qualified staff member serves each function. Do not rely on names copied from earlier messages, calendar invitations, or closed cases.",
+      "response": "The schedule operates as a repeating four-week cycle.",
+      "retrieved_contexts": [
+        "The schedule operates as a repeating four-week cycle. Week 1 begins at 08:00 local site time on the first Monday on or after January 1, 2026. Each next week begins at 08:00 Monday. After Week 4, the sequence returns to Week 1 unless the Director of Clinical Operations publishes a dated replacement.\nFor events affecting sites in different time zones, use the local time of the site where disruption began. If the origin cannot be established, Clinical Operations Duty specifies the governing site time in the case.\n\nThe primary function accepts the initial contact, confirms receipt, and either leads or transfers authority to the function best placed to manage the event. The backup function responds when the primary misses acknowledgment, declares itself unavailable, or requests added coverage.\nThe handoff code is entered in the duty channel and related OPS-INC-3 case. It identifies the scheduled week; it is not severity or a ticket category. ROT-W1 through ROT-W4 must not be substituted for OPS-S1 through OPS-S4.",
+        "Eligible employees may work remotely up to 3 days each week unless an addendum applies. Remote work is a scheduling arrangement, not a change in the employee's assigned position, pay, or primary work location. A role must be suitable for off-site work, and the employee must be able to meet service, collaboration, security, and attendance expectations.\nThe manager sets the recurring schedule after considering team coverage and work that must occur at a site. Approved remote days do not accumulate, roll forward, or create a bank that can be used in a later week. A company holiday, PTO day, business trip, or site closure does not increase the number available for that week.",
+        "At 12:00 local time each Thursday, the primary confirms its duty channel and internal roster remain available through week end. Planned leave, maintenance, or training is handled inside the department. A functional swap uses the exception procedure rather than changing the table.\nSite Leads may ask which function is scheduled, but do not need personal rosters. The primary arranges the responder through its controlled contact method.",
+        "Questions about the current week go to Clinical Operations Duty. Questions about department staffing go to the department owner. A Site Lead may request confirmation that coverage exists but is not given personal contact data from a restricted roster.\n\n- NSH-OPS-410, Clinic Operations Coordination Manual 2026\n- NSH-OPS-430, Operational Incident Coordination Guide\n- NSH-OPS-470, Operational Escalation Matrix\n- NSH-FAC-210, Maintenance Service Levels\n- NSH-IT-310, Security Incident Response",
+        "The superseded remote-work limit was 2 days each week. The allowance applied only to positions approved for remote work and did not establish a permanent entitlement. Managers selected workable days based on onsite activities, team coverage, service responsibilities, and the employee's ability to perform duties away from the assigned site.\nUnused remote days did not roll into another week. PTO, a company holiday, travel, or an office closure did not create an additional remote day later in the same week. The schedule was measured by workweek, not by a running count across pay periods.\n\nAn employee working remotely followed the same scheduled hours, response expectations, and timekeeping practices used onsite. Calendars had to show accurate availability. The employee remained reachable through approved business channels and attended required meetings unless the manager approved another arrangement.\nOperational activities could require onsite attendance on a normally remote day. Examples included equipment exchanges, training, records work, facilities exercises, and vendor coordination. Managers gave advance notice when feasible, although urgent operating needs sometimes required a same-day change."
+      ],
+      "user_input": "Who is on call in week three?"
+    }
+  ],
+  "llm_calls": 88,
+  "model_ids_returned": [
+    "gpt-6-luna"
+  ],
+  "n": 8,
+  "request_hashes": [
+    "fa00332c030295a6e2fde3117b56e4e79abb5321771277b28bb89b5399284e91",
+    "df817d731a95a0a2bd12259ca3ee320a67ae5c13e45a4936cf39e2bdf2e29b0d",
+    "7986af93376a837267624ebde9354429bc0a9547f28fef50be993624eba33a65",
+    "5b204cd9a1a1b516789210cd1aa2612dfbbe8f76a9db900387eefe48ef323c27",
+    "85558287f36cec9db6a8ac37dacf5435d546e056980e0c930f54acf948ab7986",
+    "383954670f4dbcfeb79ed345296dbf6c09fa834826f34d5369f04f9e459daf16",
+    "f4a371765a0a7f46372927e5521d545ddc35b1b112afe92ac55cfe69fbb569c5",
+    "96564ef7d48a9500ee9b4364285b11f0b85f9039b040ad8cd09c2d2521a92389",
+    "aca63db6bd2d4d2fad34d95f7e50dbed6a5939c56c37c0246c3e10223907909a",
+    "aca63db6bd2d4d2fad34d95f7e50dbed6a5939c56c37c0246c3e10223907909a",
+    "aca63db6bd2d4d2fad34d95f7e50dbed6a5939c56c37c0246c3e10223907909a",
+    "84b063b531ad3a59d5a8528733bbb65aecd6734872c280f617f1e8f249879e5a",
+    "287476d4e01dde2138f8b7cdbcbb6cd0b2fc4e9174b64b5fa2c30ca77f414225",
+    "d4bc9a02524559cc29045288366fc2b0f9e3a0c792301f52ca072ff239792cc6",
+    "7451c3b7b29fe6b3fc873a16801225c377dbbc768213ae36eb8a72ae475ab006",
+    "c1ade5aa71d80292426a718f806cdd89e685bf47967a1d745d3b151216044941",
+    "f810e4ffee33595b2a7d8342498f2bb629f86ed3509be7a269d5338687fec83b",
+    "63b09673f52fdd8b7aa42db4a3858eeee8b40f88f37fb4e55cb5b76b582dbf1e",
+    "16158e6f12865dfcbf2f7aab2157b942b7a7fbab0fc779b4d86a9771c576bcc7",
+    "d74d6a79e94e3004eacad0358d008c6805562874b0982ae64a571264c5b0682e",
+    "d74d6a79e94e3004eacad0358d008c6805562874b0982ae64a571264c5b0682e",
+    "d74d6a79e94e3004eacad0358d008c6805562874b0982ae64a571264c5b0682e",
+    "fbcd761530dbd8a83a8e6c4e8060aab946a290ff3bd4c8c2b45e848144ce74e4",
+    "0b204d371262e24bc6a8e3602edb6236917e440278d41e347f36dbd47dc902b3",
+    "698cf504522e06c4110f83460a5e5cb1ac92fce44c19a5269a478d9baa66465c",
+    "7f21511ccea4b6a6924816d002fa7a5d2fefdd707103988c59ea74949a78488b",
+    "7b30af9a3bcfd05522da75cb98c976798132065c47d9c701d7d56fa2bffa699b",
+    "151cd63e8b662f5508f1cbe6edbc9e41ec1ef9be66a0142e106c2a68c6d36341",
+    "f9c8ab7da98354f0e8051b18c4a342e884665d7711e53463adf548cd5f43c851",
+    "cb8412e5f2a79af9eff4de3d694ff9cf28bfe8e943f3429315afdff4c6182df2",
+    "ef62107bdc250f3e7d36d96fe11a828e1b2e3ab01f1d113e24e13b9ab5c98632",
+    "ef62107bdc250f3e7d36d96fe11a828e1b2e3ab01f1d113e24e13b9ab5c98632",
+    "ef62107bdc250f3e7d36d96fe11a828e1b2e3ab01f1d113e24e13b9ab5c98632",
+    "2562f54f3b61b01ea3f9a57410f08e7a56ac7ad13d53ad0142a0145d88c1f93c",
+    "ac93cdba770208a02f46fed3d5801cd496b9fef51aef5bc983a9c22214b6777c",
+    "5c85cd505deeb1604f25acc471a0baddb8ff202e10a62dd5a926d0341776d55a",
+    "5e1a4496f1621aa09ab38fc0b5cf4e68cfef9f473f33873713c246e4cf45ce83",
+    "b53142ad7f8ce5459d215bd2057576919e08f6d1ab65e8bcb0325c99051fe6a2",
+    "f8c282b89b3656203e5f85cb5db262f43494ac1e4afb16e28a4330655af52129",
+    "3f0f495ca7a81dd0422ba940e7eb5cc086204173a2f9ca123fb4e378a503547d",
+    "ec2695724e2d17f40718e5ce267328e018a129c99d15d15bcbba0d987e532114",
+    "323ec7ba687ddd1aa7a1437f95ebb569d788cd8b23a33ff93d2290b5924621aa",
+    "323ec7ba687ddd1aa7a1437f95ebb569d788cd8b23a33ff93d2290b5924621aa",
+    "323ec7ba687ddd1aa7a1437f95ebb569d788cd8b23a33ff93d2290b5924621aa",
+    "89d3df13912972fd8f7d0855d208413cb3e104efe3c804681713508dbcc1a8a1",
+    "584858f6d4ccfc5b7010cf08b7b288d939accb6f3de9ad9c701f6e38c91a8a3a",
+    "bcc5f853de335a895a9960319bf05781a157f7eba865a85dd48b23d8483afb5f",
+    "1af5b1f703f357ac97c9f61c963113b64272b0f37563241f7746c1a2ede621c2",
+    "4ba715d6cf7d80ca30dfa259248edca6aa66ac28752046757e361b1bbfda5142",
+    "b30924bcda827e2253c495154c2accb9fe0e190c5b175037bcd5465c8c2f1585",
+    "91949b77319095cfba53c7d131cdd18f5990b0d3826e70141009c462a393dd82",
+    "e6b1c7f712bf334d9fc8d72c619e5d14713453ede30554f3e94f61ceefc3ccb9",
+    "c6997a05eecf507fc22191c0d7c256a83a4561758649f74ecc6987b7c6a48ae8",
+    "c6997a05eecf507fc22191c0d7c256a83a4561758649f74ecc6987b7c6a48ae8",
+    "c6997a05eecf507fc22191c0d7c256a83a4561758649f74ecc6987b7c6a48ae8",
+    "7541a00228077ac14550dc9ff63c5d59bc0da0dc7c943eddea36c94868ee0474",
+    "82e60bda3964a50b1be4596ddbd296899d4c928b11d49f23625acd1024f7be5d",
+    "eee4df6b804021b8fc9e62fc0b7ca39e661b7491dd3be1371977bb9b22f16f49",
+    "c02f0e0bbf3fcbfa8b33bbe7bb61c97cb23d434e5e3ae4cade12020c5b693d80",
+    "1fa0f9094fd3b95a97425505ba152e0577e2d4dbfdc80e3fc62b61c5baa6648a",
+    "1eeb4f4c555e7489beaba94b808e3b42dfc45eb33fdbd884529ecf7f74ecaec8",
+    "82d38166e314792e225f5e8a00cdd8dc74887878bbfdf681331f51cffd33e79d",
+    "abd3dfd8c17e115dc1785873a751050e5e410c6ca1ddf9af36d1ab1018b6d8d1",
+    "04ba5a6dc992908774195d5501670058adaf4120a0b91ded2d0b189425f4f17e",
+    "04ba5a6dc992908774195d5501670058adaf4120a0b91ded2d0b189425f4f17e",
+    "04ba5a6dc992908774195d5501670058adaf4120a0b91ded2d0b189425f4f17e",
+    "5c90986de3c902af7a060854edb352425ac94fdea01cfb53eaac3f23c19ba924",
+    "3121c9a6d3bb50e0df5de1b61118265e2554f7062050c9859737f14dc48b0c19",
+    "97108308bbe37c01b3c0b70f18b3b65f5f1535333d049990ce38e45c7e62fed9",
+    "fb212aa03cc9ee8815a777c11da9c974a43350fdd49e0e2a1183e71569064032",
+    "d086e82c4ecb07a876bc24a83bc43ee522f534c0183fd5b57c26302fb0c83ee8",
+    "f0ccb133249011fca41d7c7d50c3499a79f70d283a2a53ed1197937d75b30f21",
+    "cc3b1276bf3fa4940956a2976540724a51b7abf49e4e89500f5280a5f639dd2b",
+    "e42b551f075182f385ae28adb2363e3d964ce788656fbbb6c6a9ada27f7611e6",
+    "acea1ff992adc704b48bca912a5321a1345a9e3eb93117c5f9e0a834a0bc5f67",
+    "acea1ff992adc704b48bca912a5321a1345a9e3eb93117c5f9e0a834a0bc5f67",
+    "acea1ff992adc704b48bca912a5321a1345a9e3eb93117c5f9e0a834a0bc5f67",
+    "22023e84607c81e802e05f97b5b0ad26334f63502dd7c398527e1a993b91402e",
+    "13bfe1adc75a3b63d1fa86f8443e6582544ca19fef64fd2bbae920aab463fb9a",
+    "5a1bed90976ac75b00d24f675aad636418400c3ef4ebf5a5613edb67988cf123",
+    "08afbffa5efa209ec101e685b29db5dd3a89847adffb5fd5cb1f9e0356cf8f60",
+    "64c138df353393a3605d6253b2899404a44f05dc27bac55e46723ccf52d1d538",
+    "37a295571dcb245c3ce1090e0c492b46284194ca310bbdf3c25b0262a3affd04",
+    "8a1d5433ef087791bc9900b12cc9b87dfcebe33d2508fe9f8ff6618981237718",
+    "4e761cd0b7ee59ce8696b560eb67838124990694aa8f4417931624417efba67e",
+    "d3b4ec01adcca2f8c210570d9add45a852b19c8d751315f3bd412281afaa23d7",
+    "d3b4ec01adcca2f8c210570d9add45a852b19c8d751315f3bd412281afaa23d7",
+    "d3b4ec01adcca2f8c210570d9add45a852b19c8d751315f3bd412281afaa23d7"
+  ],
+  "rows": [
+    {
+      "metrics": {
+        "AnswerRelevancy": {
+          "reason": null,
+          "result": 0.24378864093347405
+        },
+        "ContextPrecision": {
+          "reason": null,
+          "result": 0.0
+        },
+        "ContextRecall": {
+          "reason": null,
+          "result": 0.0
+        },
+        "Faithfulness": {
+          "reason": null,
+          "result": 1.0
+        }
+      },
+      "query_id": "q01"
+    },
+    {
+      "metrics": {
+        "AnswerRelevancy": {
+          "reason": null,
+          "result": 0.4320055131240908
+        },
+        "ContextPrecision": {
+          "reason": null,
+          "result": 0.6388888888675925
+        },
+        "ContextRecall": {
+          "reason": null,
+          "result": 1.0
+        },
+        "Faithfulness": {
+          "reason": null,
+          "result": 1.0
+        }
+      },
+      "query_id": "q03"
+    },
+    {
+      "metrics": {
+        "AnswerRelevancy": {
+          "reason": null,
+          "result": 1.0000000000000002
+        },
+        "ContextPrecision": {
+          "reason": null,
+          "result": 0.99999999995
+        },
+        "ContextRecall": {
+          "reason": null,
+          "result": 1.0
+        },
+        "Faithfulness": {
+          "reason": null,
+          "result": 1.0
+        }
+      },
+      "query_id": "q11"
+    },
+    {
+      "metrics": {
+        "AnswerRelevancy": {
+          "reason": null,
+          "result": 0.5905870077367185
+        },
+        "ContextPrecision": {
+          "reason": null,
+          "result": 0.9999999999
+        },
+        "ContextRecall": {
+          "reason": null,
+          "result": 1.0
+        },
+        "Faithfulness": {
+          "reason": null,
+          "result": 1.0
+        }
+      },
+      "query_id": "q17"
+    },
+    {
+      "metrics": {
+        "AnswerRelevancy": {
+          "reason": null,
+          "result": 0.3366796147884131
+        },
+        "ContextPrecision": {
+          "reason": null,
+          "result": 0.9999999999
+        },
+        "ContextRecall": {
+          "reason": null,
+          "result": 0.6666666666666666
+        },
+        "Faithfulness": {
+          "reason": null,
+          "result": 1.0
+        }
+      },
+      "query_id": "q23"
+    },
+    {
+      "metrics": {
+        "AnswerRelevancy": {
+          "reason": null,
+          "result": 0.5378480161342933
+        },
+        "ContextPrecision": {
+          "reason": null,
+          "result": 0.0
+        },
+        "ContextRecall": {
+          "reason": null,
+          "result": 0.5
+        },
+        "Faithfulness": {
+          "reason": null,
+          "result": 0.0
+        }
+      },
+      "query_id": "q29"
+    },
+    {
+      "metrics": {
+        "AnswerRelevancy": {
+          "reason": null,
+          "result": 0.4381076385362139
+        },
+        "ContextPrecision": {
+          "reason": null,
+          "result": 0.9166666666361111
+        },
+        "ContextRecall": {
+          "reason": null,
+          "result": 1.0
+        },
+        "Faithfulness": {
+          "reason": null,
+          "result": 1.0
+        }
+      },
+      "query_id": "q34"
+    },
+    {
+      "metrics": {
+        "AnswerRelevancy": {
+          "reason": null,
+          "result": 0.24062503726605755
+        },
+        "ContextPrecision": {
+          "reason": null,
+          "result": 0.0
+        },
+        "ContextRecall": {
+          "reason": null,
+          "result": 0.0
+        },
+        "Faithfulness": {
+          "reason": null,
+          "result": 1.0
+        }
+      },
+      "query_id": "q38"
+    }
+  ],
+  "version": "0.4.4"
+}

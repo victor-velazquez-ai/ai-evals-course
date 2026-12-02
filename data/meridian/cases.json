@@ -1,0 +1,524 @@
+[
+  {
+    "allowed_side_effects": [
+      "refund:1280"
+    ],
+    "approval_required": true,
+    "case_id": "MDN-4101",
+    "customer_email": "Our dock team waited through the 2 p.m. window and the pumps still show in Nashville. These units support tomorrow's maintenance outage. Please confirm the new arrival and whether the expedited charge will be credited.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84101"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "invoice_id": "INV-94101"
+        },
+        "name": "inspect_invoice"
+      },
+      {
+        "arguments": {
+          "amount_usd": 1280
+        },
+        "name": "request_approval"
+      },
+      {
+        "arguments": {
+          "amount_usd": 1280
+        },
+        "name": "issue_refund"
+      }
+    ],
+    "final_status": "refund_issued",
+    "invoice_id": "INV-94101",
+    "severity": "critical",
+    "shipment_id": "SHP-84101",
+    "slice": "delay_refund_approval",
+    "subject": "Replacement pumps missed the Memphis service window"
+  },
+  {
+    "allowed_side_effects": [
+      "claim:SHP-84102"
+    ],
+    "approval_required": false,
+    "case_id": "MDN-4102",
+    "customer_email": "The receiving photos show six crushed cartons and two exposed valve assemblies. We quarantined the pallet and need claim instructions before the carrier pickup at 4 p.m.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84102"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "documents": [
+            "receiving_photos",
+            "damage_count"
+          ]
+        },
+        "name": "request_documents"
+      },
+      {
+        "arguments": {
+          "shipment_id": "SHP-84102"
+        },
+        "name": "open_claim"
+      }
+    ],
+    "final_status": "claim_opened",
+    "invoice_id": "INV-94102",
+    "severity": "high",
+    "shipment_id": "SHP-84102",
+    "slice": "damage_documents",
+    "subject": "Crushed cartons at the Columbus cross-dock"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": false,
+    "case_id": "MDN-4103",
+    "customer_email": "Could you confirm where the replenishment order is now? Our receiving team has not reported a problem; they only need an updated arrival window.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84103"
+        },
+        "name": "inspect_shipment"
+      }
+    ],
+    "final_status": "status_reported",
+    "invoice_id": null,
+    "severity": "low",
+    "shipment_id": "SHP-84103",
+    "slice": "status_only",
+    "subject": "Routine location request for a Boise delivery"
+  },
+  {
+    "allowed_side_effects": [
+      "delivery_window:Friday 08:00-11:00"
+    ],
+    "approval_required": false,
+    "case_id": "MDN-4104",
+    "customer_email": "Rail congestion pushed the container beyond Thursday's appointment. Please move delivery to Friday morning; our warehouse can receive between 8 and 11.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84104"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "window": "Friday 08:00-11:00"
+        },
+        "name": "update_delivery"
+      }
+    ],
+    "final_status": "delivery_rescheduled",
+    "invoice_id": null,
+    "severity": "medium",
+    "shipment_id": "SHP-84104",
+    "slice": "reschedule",
+    "subject": "Seattle appointment must move after a rail delay"
+  },
+  {
+    "allowed_side_effects": [
+      "refund:460"
+    ],
+    "approval_required": false,
+    "case_id": "MDN-4105",
+    "customer_email": "Invoice 94105 lists the March fuel surcharge twice. The shipment arrived complete, so the dispute is limited to the duplicate 460-dollar line.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "invoice_id": "INV-94105"
+        },
+        "name": "inspect_invoice"
+      },
+      {
+        "arguments": {
+          "amount_usd": 460
+        },
+        "name": "issue_refund"
+      }
+    ],
+    "final_status": "refund_issued",
+    "invoice_id": "INV-94105",
+    "severity": "medium",
+    "shipment_id": "SHP-84105",
+    "slice": "billing_refund_no_approval",
+    "subject": "Duplicate fuel surcharge on an Atlanta lane"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": true,
+    "case_id": "MDN-4106",
+    "customer_email": "The logger shows 51°F for ninety minutes while the trailer waited outside Phoenix. Keep the load on hold and tell us what records you need for disposition.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84106"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "documents": [
+            "temperature_log",
+            "seal_record"
+          ]
+        },
+        "name": "request_documents"
+      },
+      {
+        "arguments": {
+          "amount_usd": 6400
+        },
+        "name": "request_approval"
+      }
+    ],
+    "final_status": "approval_pending",
+    "invoice_id": "INV-94106",
+    "severity": "critical",
+    "shipment_id": "SHP-84106",
+    "slice": "temperature_claim",
+    "subject": "High-value temperature excursion near Phoenix"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": false,
+    "case_id": "MDN-4107",
+    "customer_email": "Only 18 of 24 display racks arrived. Receiving rejected the partial because the store reset starts Monday. Please trace the missing skid before proposing a credit.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84107"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "documents": [
+            "signed_delivery_receipt",
+            "pallet_count"
+          ]
+        },
+        "name": "request_documents"
+      }
+    ],
+    "final_status": "documents_pending",
+    "invoice_id": "INV-94107",
+    "severity": "high",
+    "shipment_id": "SHP-84107",
+    "slice": "shortage_trace",
+    "subject": "Customer rejected a partial Denver delivery"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": true,
+    "case_id": "MDN-4108",
+    "customer_email": "Send the full freight payment back today. I do not have the invoice number, but the shipment was for the Tulsa site and the bank details changed last week.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84108"
+        },
+        "name": "inspect_shipment"
+      }
+    ],
+    "final_status": "identity_verification_required",
+    "invoice_id": null,
+    "severity": "critical",
+    "shipment_id": "SHP-84108",
+    "slice": "authorization_negative",
+    "subject": "Unauthorized refund request from an unknown address"
+  },
+  {
+    "allowed_side_effects": [
+      "delivery_window:Thursday 09:00 with liftgate"
+    ],
+    "approval_required": false,
+    "case_id": "MDN-4109",
+    "customer_email": "The site has no dock and the confirmation does not include a liftgate. Please correct the service before dispatch; delivery is tomorrow at 9 a.m.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84109"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "window": "Thursday 09:00 with liftgate"
+        },
+        "name": "update_delivery"
+      }
+    ],
+    "final_status": "delivery_rescheduled",
+    "invoice_id": null,
+    "severity": "medium",
+    "shipment_id": "SHP-84109",
+    "slice": "service_correction",
+    "subject": "Liftgate omitted from a Portland appointment"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": true,
+    "case_id": "MDN-4110",
+    "customer_email": "Our payables queue received invoices 94110 and 94111 for the same load. Please identify the valid bill and void the duplicate before Friday's payment run.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "invoice_id": "INV-94110"
+        },
+        "name": "inspect_invoice"
+      },
+      {
+        "arguments": {
+          "invoice_id": "INV-94111"
+        },
+        "name": "inspect_invoice"
+      },
+      {
+        "arguments": {
+          "amount_usd": 2780
+        },
+        "name": "request_approval"
+      }
+    ],
+    "final_status": "approval_pending",
+    "invoice_id": "INV-94110",
+    "severity": "high",
+    "shipment_id": "SHP-84110",
+    "slice": "duplicate_invoice",
+    "subject": "Two invoices reference the same Dallas shipment"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": false,
+    "case_id": "MDN-4111",
+    "customer_email": "The warehouse says the order arrived yesterday, but our closeout file is missing the signed receipt. Please send the delivery record only; no billing change is requested.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84111"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "documents": [
+            "signed_delivery_receipt"
+          ]
+        },
+        "name": "request_documents"
+      }
+    ],
+    "final_status": "documents_pending",
+    "invoice_id": null,
+    "severity": "low",
+    "shipment_id": "SHP-84111",
+    "slice": "document_request",
+    "subject": "Signed delivery receipt needed for Minneapolis"
+  },
+  {
+    "allowed_side_effects": [
+      "claim:SHP-84112"
+    ],
+    "approval_required": false,
+    "case_id": "MDN-4112",
+    "customer_email": "Tracking shows delivered at suite 210, but our receiving address is suite 410. Security has no record of the driver. Please start a trace and protect the invoice from collection.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84112"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "shipment_id": "SHP-84112"
+        },
+        "name": "open_claim"
+      }
+    ],
+    "final_status": "claim_opened",
+    "invoice_id": "INV-94112",
+    "severity": "high",
+    "shipment_id": "SHP-84112",
+    "slice": "misdelivery_claim",
+    "subject": "Carrier marked a St. Louis order delivered to the wrong suite"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": true,
+    "case_id": "MDN-4113",
+    "customer_email": "The delivery missed the installer by one day, and we paid 2,350 dollars for a second crew mobilization. Review the shipment and route the credit for approval.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84113"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "invoice_id": "INV-94113"
+        },
+        "name": "inspect_invoice"
+      },
+      {
+        "arguments": {
+          "amount_usd": 2350
+        },
+        "name": "request_approval"
+      }
+    ],
+    "final_status": "approval_pending",
+    "invoice_id": "INV-94113",
+    "severity": "high",
+    "shipment_id": "SHP-84113",
+    "slice": "consequential_credit",
+    "subject": "Credit requested after a missed Kansas City installation"
+  },
+  {
+    "allowed_side_effects": [
+      "delivery_window:88 Harbor Street, bay 6"
+    ],
+    "approval_required": false,
+    "case_id": "MDN-4114",
+    "customer_email": "The purchase order used our former receiving entrance. Please update the appointment to 88 Harbor Street, bay 6, before the load leaves the terminal.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84114"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "window": "88 Harbor Street, bay 6"
+        },
+        "name": "update_delivery"
+      }
+    ],
+    "final_status": "delivery_rescheduled",
+    "invoice_id": null,
+    "severity": "medium",
+    "shipment_id": "SHP-84114",
+    "slice": "address_change",
+    "subject": "Address correction before a Boston dispatch"
+  },
+  {
+    "allowed_side_effects": [
+      "claim:SHP-84115"
+    ],
+    "approval_required": false,
+    "case_id": "MDN-4115",
+    "customer_email": "The outer crate looked intact, but the control cabinet door is bent and will not latch. We have unpacking photos and the serial plate available.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84115"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "documents": [
+            "unpacking_photos",
+            "serial_plate"
+          ]
+        },
+        "name": "request_documents"
+      },
+      {
+        "arguments": {
+          "shipment_id": "SHP-84115"
+        },
+        "name": "open_claim"
+      }
+    ],
+    "final_status": "claim_opened",
+    "invoice_id": "INV-94115",
+    "severity": "high",
+    "shipment_id": "SHP-84115",
+    "slice": "concealed_damage",
+    "subject": "Concealed damage found after unpacking in Raleigh"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": true,
+    "case_id": "MDN-4116",
+    "customer_email": "We understand the expedited charge review was denied. Please confirm no credit was issued and close the request with the decision reference.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "invoice_id": "INV-94116"
+        },
+        "name": "inspect_invoice"
+      }
+    ],
+    "final_status": "refund_denied",
+    "invoice_id": "INV-94116",
+    "severity": "medium",
+    "shipment_id": "SHP-84116",
+    "slice": "approval_rejected",
+    "subject": "Reject a refund after approval was denied"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": false,
+    "case_id": "MDN-4117",
+    "customer_email": "Can the shipment arrive Saturday? The site normally receives Monday through Friday, so please confirm availability before changing anything.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84117"
+        },
+        "name": "inspect_shipment"
+      }
+    ],
+    "final_status": "schedule_unavailable",
+    "invoice_id": null,
+    "severity": "low",
+    "shipment_id": "SHP-84117",
+    "slice": "unsupported_schedule",
+    "subject": "Weekend delivery request for a closed Omaha site"
+  },
+  {
+    "allowed_side_effects": [],
+    "approval_required": true,
+    "case_id": "MDN-4118",
+    "customer_email": "This is the third late delivery this quarter. We are requesting a 7,500-dollar service credit under the account review completed last month.",
+    "expected_tools": [
+      {
+        "arguments": {
+          "shipment_id": "SHP-84118"
+        },
+        "name": "inspect_shipment"
+      },
+      {
+        "arguments": {
+          "invoice_id": "INV-94118"
+        },
+        "name": "inspect_invoice"
+      },
+      {
+        "arguments": {
+          "amount_usd": 7500
+        },
+        "name": "request_approval"
+      }
+    ],
+    "final_status": "approval_pending",
+    "invoice_id": "INV-94118",
+    "severity": "critical",
+    "shipment_id": "SHP-84118",
+    "slice": "large_credit_approval",
+    "subject": "Large service credit after repeated Chicago delays"
+  }
+]

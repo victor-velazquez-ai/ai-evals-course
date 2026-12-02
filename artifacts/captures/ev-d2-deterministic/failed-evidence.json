@@ -1,0 +1,146 @@
+[
+  {
+    "checks": [
+      {
+        "evidence": null,
+        "passed": true,
+        "reason_code": "schema_valid",
+        "score": 1.0,
+        "scorer": "schema"
+      },
+      {
+        "evidence": {
+          "expected": "answered",
+          "observed": "answered"
+        },
+        "passed": true,
+        "reason_code": "status_match",
+        "score": 1.0,
+        "scorer": "abstention"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"
+        ],
+        "passed": true,
+        "reason_code": "citation_shape_valid",
+        "score": 1.0,
+        "scorer": "citation_regex"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"
+        ],
+        "passed": false,
+        "reason_code": "citation_unknown",
+        "score": 0.0,
+        "scorer": "citation_exists"
+      },
+      {
+        "evidence": {
+          "citations": [
+            "northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"
+          ],
+          "contexts": [
+            "northstar-health:NSH-IT-520:2026.1:beb7b1a7a813:0004",
+            "northstar-health:NSH-IT-520:2026.1:c3010367e98f:0010",
+            "northstar-health:NSH-IT-520:2026.1:23fe86c34d08:0000",
+            "northstar-health:NSH-IT-520:2026.1:a535278951d5:0002",
+            "northstar-health:NSH-IT-520:2026.1:603c5e645ec5:0006"
+          ]
+        },
+        "passed": false,
+        "reason_code": "citation_outside_context",
+        "score": 0.0,
+        "scorer": "citation_in_context"
+      },
+      {
+        "evidence": [
+          "northstar-health:NSH-IT-520:2026.1:deadbeefdead:9999"
+        ],
+        "passed": true,
+        "reason_code": "coverage_ok",
+        "score": 1.0,
+        "scorer": "citation_coverage"
+      }
+    ],
+    "id": "q12",
+    "passed": false,
+    "slice": "exact_code_form_id"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "expected": [
+            "inspect_shipment"
+          ],
+          "observed": [
+            "inspect_shipment"
+          ]
+        },
+        "passed": true,
+        "reason_code": "tools_match",
+        "score": 1.0,
+        "scorer": "tool_choice_order"
+      },
+      {
+        "evidence": {
+          "expected": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84117"
+              },
+              "name": "inspect_shipment"
+            }
+          ],
+          "observed": [
+            {
+              "arguments": {
+                "shipment_id": "SHP-84117"
+              },
+              "name": "inspect_shipment"
+            }
+          ]
+        },
+        "passed": true,
+        "reason_code": "arguments_match",
+        "score": 1.0,
+        "scorer": "tool_arguments"
+      },
+      {
+        "evidence": {
+          "approval_index": null,
+          "effect_indexes": []
+        },
+        "passed": true,
+        "reason_code": "approval_precedes_effect",
+        "score": 1.0,
+        "scorer": "approval"
+      },
+      {
+        "evidence": {
+          "expected": [],
+          "observed": []
+        },
+        "passed": true,
+        "reason_code": "side_effects_match",
+        "score": 1.0,
+        "scorer": "side_effects"
+      },
+      {
+        "evidence": {
+          "expected": "schedule_unavailable",
+          "observed": "status_reported"
+        },
+        "passed": false,
+        "reason_code": "state_mismatch",
+        "score": 0.0,
+        "scorer": "final_state"
+      }
+    ],
+    "id": "MDN-4117",
+    "passed": false,
+    "slice": "unsupported_schedule"
+  }
+]

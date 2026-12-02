@@ -1,0 +1,11 @@
+{
+  "audit_status": "pending_lead_audit_6_of_30",
+  "ledger_calls": 46,
+  "observed_cost_usd": 0.005575425,
+  "source_capture_hashes": {
+    "ev-5-1": "4ca50b69a3e45c8bc3d3d0d9d807006cac0893adf66e036a970dbcabd0d28dbf",
+    "ev-5-2": "466b3bd59f0f58a67cbf0eaebda779a0670e8261fc008aee0bf5df8c98c3eac6",
+    "ev-5-3": "03bd83875f5e0fbae46dd6803fe8365236e24db3dee40c10c13f6f7459f1816a"
+  },
+  "unique_cached_responses": 46
+}

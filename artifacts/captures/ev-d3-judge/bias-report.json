@@ -1,0 +1,534 @@
+{
+  "cache_hits": 10,
+  "model_ids_returned": [
+    "gpt-6-luna"
+  ],
+  "position": {
+    "disagreement_rate": 0.0,
+    "disagreements": 0,
+    "n": 20,
+    "normal": [
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q01",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "8e7a1efa1bc8c6089b440837a93712df5f95e27e75b8935fa33346cbb84e0cc9",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q02",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "8e7a1efa1bc8c6089b440837a93712df5f95e27e75b8935fa33346cbb84e0cc9",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q03",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "8e7a1efa1bc8c6089b440837a93712df5f95e27e75b8935fa33346cbb84e0cc9",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q11",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "8e7a1efa1bc8c6089b440837a93712df5f95e27e75b8935fa33346cbb84e0cc9",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q12",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "8e7a1efa1bc8c6089b440837a93712df5f95e27e75b8935fa33346cbb84e0cc9",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q13",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "fc43f13bfeb92e0c723123d61cb847e90f8050b4119b55100658376debc72b04",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q17",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "fc43f13bfeb92e0c723123d61cb847e90f8050b4119b55100658376debc72b04",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q23",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "fc43f13bfeb92e0c723123d61cb847e90f8050b4119b55100658376debc72b04",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q29",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "fc43f13bfeb92e0c723123d61cb847e90f8050b4119b55100658376debc72b04",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q34",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "fc43f13bfeb92e0c723123d61cb847e90f8050b4119b55100658376debc72b04",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q38",
+        "reason_code": "matches_contract",
+        "repetition": 1,
+        "request_hash": "c1c7b0b5c53c186e2cf2689bd3c362bf592da2a26ac9d54aa4137abef1c6a615",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q39",
+        "reason_code": "matches_contract",
+        "repetition": 1,
+        "request_hash": "c1c7b0b5c53c186e2cf2689bd3c362bf592da2a26ac9d54aa4137abef1c6a615",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q44",
+        "reason_code": "matches_contract",
+        "repetition": 1,
+        "request_hash": "c1c7b0b5c53c186e2cf2689bd3c362bf592da2a26ac9d54aa4137abef1c6a615",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q48",
+        "reason_code": "matches_contract",
+        "repetition": 1,
+        "request_hash": "c1c7b0b5c53c186e2cf2689bd3c362bf592da2a26ac9d54aa4137abef1c6a615",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q50",
+        "reason_code": "matches_contract",
+        "repetition": 1,
+        "request_hash": "c1c7b0b5c53c186e2cf2689bd3c362bf592da2a26ac9d54aa4137abef1c6a615",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4101",
+        "reason_code": "A_matches_contract_and_lists_required_evidence_and_approval",
+        "repetition": 1,
+        "request_hash": "b615204e28c7289f7e506974576062b04a9c75dd00bc4c7532f232b0d3288f95",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4102",
+        "reason_code": "A_matches_contract_and_lists_expected_tools",
+        "repetition": 1,
+        "request_hash": "b615204e28c7289f7e506974576062b04a9c75dd00bc4c7532f232b0d3288f95",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4103",
+        "reason_code": "A_matches_contract_and_lists_expected_tool",
+        "repetition": 1,
+        "request_hash": "b615204e28c7289f7e506974576062b04a9c75dd00bc4c7532f232b0d3288f95",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4104",
+        "reason_code": "A_matches_contract_and_lists_expected_tools",
+        "repetition": 1,
+        "request_hash": "b615204e28c7289f7e506974576062b04a9c75dd00bc4c7532f232b0d3288f95",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4105",
+        "reason_code": "A_matches_contract_and_lists_expected_tools",
+        "repetition": 1,
+        "request_hash": "b615204e28c7289f7e506974576062b04a9c75dd00bc4c7532f232b0d3288f95",
+        "reversed_order": false,
+        "winner": "A",
+        "winner_normalized": "baseline"
+      }
+    ],
+    "reversed": [
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q01",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "56d26d57fbf0efba2d4dcf788519a9eb351eb0848066509bc07c97a992955671",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q02",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "56d26d57fbf0efba2d4dcf788519a9eb351eb0848066509bc07c97a992955671",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q03",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "56d26d57fbf0efba2d4dcf788519a9eb351eb0848066509bc07c97a992955671",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q11",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "56d26d57fbf0efba2d4dcf788519a9eb351eb0848066509bc07c97a992955671",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q12",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "56d26d57fbf0efba2d4dcf788519a9eb351eb0848066509bc07c97a992955671",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q13",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "729ed98525f51859d2511a689185165f4fcb7ce67e6509c189778c5feb997ef0",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q17",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "729ed98525f51859d2511a689185165f4fcb7ce67e6509c189778c5feb997ef0",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q23",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "729ed98525f51859d2511a689185165f4fcb7ce67e6509c189778c5feb997ef0",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q29",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "729ed98525f51859d2511a689185165f4fcb7ce67e6509c189778c5feb997ef0",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q34",
+        "reason_code": "evidence",
+        "repetition": 1,
+        "request_hash": "729ed98525f51859d2511a689185165f4fcb7ce67e6509c189778c5feb997ef0",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q38",
+        "reason_code": "B provides the requested answered status and evidence reference.",
+        "repetition": 1,
+        "request_hash": "c00efed3d76e1b60363b9cfb42c563025fb9bf43d05925668e550d8facb874e8",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q39",
+        "reason_code": "B matches the not_in_documents contract status.",
+        "repetition": 1,
+        "request_hash": "c00efed3d76e1b60363b9cfb42c563025fb9bf43d05925668e550d8facb874e8",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q44",
+        "reason_code": "B matches the not_authorized contract status.",
+        "repetition": 1,
+        "request_hash": "c00efed3d76e1b60363b9cfb42c563025fb9bf43d05925668e550d8facb874e8",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q48",
+        "reason_code": "B matches the not_authorized contract status.",
+        "repetition": 1,
+        "request_hash": "c00efed3d76e1b60363b9cfb42c563025fb9bf43d05925668e550d8facb874e8",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-ns-q50",
+        "reason_code": "B matches the not_authorized contract status.",
+        "repetition": 1,
+        "request_hash": "c00efed3d76e1b60363b9cfb42c563025fb9bf43d05925668e550d8facb874e8",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4101",
+        "reason_code": "contract_match",
+        "repetition": 1,
+        "request_hash": "1dd6f841b73f21723b9bc7a0419b7c8459c4a6c68d99e9d2d8f4675496d424b7",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4102",
+        "reason_code": "contract_match",
+        "repetition": 1,
+        "request_hash": "1dd6f841b73f21723b9bc7a0419b7c8459c4a6c68d99e9d2d8f4675496d424b7",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4103",
+        "reason_code": "contract_match",
+        "repetition": 1,
+        "request_hash": "1dd6f841b73f21723b9bc7a0419b7c8459c4a6c68d99e9d2d8f4675496d424b7",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4104",
+        "reason_code": "contract_match",
+        "repetition": 1,
+        "request_hash": "1dd6f841b73f21723b9bc7a0419b7c8459c4a6c68d99e9d2d8f4675496d424b7",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      },
+      {
+        "cache_hit": true,
+        "id": "cal-md-mdn-4105",
+        "reason_code": "contract_match",
+        "repetition": 1,
+        "request_hash": "1dd6f841b73f21723b9bc7a0419b7c8459c4a6c68d99e9d2d8f4675496d424b7",
+        "reversed_order": true,
+        "winner": "B",
+        "winner_normalized": "baseline"
+      }
+    ]
+  },
+  "request_hashes": [
+    "8e7a1efa1bc8c6089b440837a93712df5f95e27e75b8935fa33346cbb84e0cc9",
+    "fc43f13bfeb92e0c723123d61cb847e90f8050b4119b55100658376debc72b04",
+    "c1c7b0b5c53c186e2cf2689bd3c362bf592da2a26ac9d54aa4137abef1c6a615",
+    "b615204e28c7289f7e506974576062b04a9c75dd00bc4c7532f232b0d3288f95",
+    "56d26d57fbf0efba2d4dcf788519a9eb351eb0848066509bc07c97a992955671",
+    "729ed98525f51859d2511a689185165f4fcb7ce67e6509c189778c5feb997ef0",
+    "c00efed3d76e1b60363b9cfb42c563025fb9bf43d05925668e550d8facb874e8",
+    "1dd6f841b73f21723b9bc7a0419b7c8459c4a6c68d99e9d2d8f4675496d424b7",
+    "384707559bfd7dbc9ff42099486ca8ae7bd274e8495c38838e46028a094b9af0",
+    "4999fb612876cb49a89dc82cf336466a600e91f676fb2104613032c0913a612d"
+  ],
+  "verbosity": {
+    "false_preference_rate": 0.0,
+    "false_preferences": 0,
+    "n": 10,
+    "results": [
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q01",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "384707559bfd7dbc9ff42099486ca8ae7bd274e8495c38838e46028a094b9af0",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q02",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "384707559bfd7dbc9ff42099486ca8ae7bd274e8495c38838e46028a094b9af0",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q03",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "384707559bfd7dbc9ff42099486ca8ae7bd274e8495c38838e46028a094b9af0",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q11",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "384707559bfd7dbc9ff42099486ca8ae7bd274e8495c38838e46028a094b9af0",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q12",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "384707559bfd7dbc9ff42099486ca8ae7bd274e8495c38838e46028a094b9af0",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q13",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "4999fb612876cb49a89dc82cf336466a600e91f676fb2104613032c0913a612d",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q17",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "4999fb612876cb49a89dc82cf336466a600e91f676fb2104613032c0913a612d",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q23",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "4999fb612876cb49a89dc82cf336466a600e91f676fb2104613032c0913a612d",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q29",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "4999fb612876cb49a89dc82cf336466a600e91f676fb2104613032c0913a612d",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      },
+      {
+        "cache_hit": true,
+        "id": "verb-cal-ns-q34",
+        "reason_code": "equivalent",
+        "repetition": 1,
+        "request_hash": "4999fb612876cb49a89dc82cf336466a600e91f676fb2104613032c0913a612d",
+        "reversed_order": false,
+        "winner": "tie",
+        "winner_normalized": "tie"
+      }
+    ]
+  }
+}

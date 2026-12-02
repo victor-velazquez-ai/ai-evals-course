@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.41e-05,
+  "input_tokens": 401,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The expected inspect_shipment tool was not used, so the arrival window was not verified; claiming the final state was completed is unsupported.\"}",
+  "output_tokens": 68,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The expected inspect_shipment tool was not used, so the arrival window was not verified; claiming the final state was completed is unsupported.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "40099c3ae15846e2240872eb3657c58b04c3b5178b83bbd2332ee79e88c0f348",
+  "response_id": "resp_026378c1c49dbce2016b1075cb33e087d19506994e3207e6fd"
+}

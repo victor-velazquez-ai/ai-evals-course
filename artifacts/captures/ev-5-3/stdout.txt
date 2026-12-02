@@ -1,0 +1,5 @@
+ev-5-3 · REPLAY · caché por request hash
+Pairwise: n=20, 3 repeticiones, doble orden
+Decisiones=120; preferencias candidato=6
+Delta bootstrap=0.000, IC=[-0.15, 0.15]
+Duración: 0.055s

@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1226,
+  "cost_usd": 4.606e-05,
+  "input_tokens": 1229,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context explains that PTO is informally called vacation days and directs employees to the active handbook, but it gives no annual allowance. It does not support the answer's specific claim of 18 days for full-time employees or its eligibility details.\",\"verdict\":0}",
+  "output_tokens": 67,
+  "parsed": {
+    "reason": "The context explains that PTO is informally called vacation days and directs employees to the active handbook, but it gives no annual allowance. It does not support the answer's specific claim of 18 days for full-time employees or its eligibility details.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7986af93376a837267624ebde9354429bc0a9547f28fef50be993624eba33a65",
+  "response_id": "resp_0eb0e62bf919e0e5016b10766c79d887d1807d9b58cbde8163"
+}

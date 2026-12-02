@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 1195,
+  "cost_usd": 3.875e-05,
+  "input_tokens": 1198,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context discusses remote-work scheduling and weekly remote-day limits, but it provides no information about annual vacation or PTO. The answer's PTO details are unsupported by the context.\",\"verdict\":0}",
+  "output_tokens": 53,
+  "parsed": {
+    "reason": "The context discusses remote-work scheduling and weekly remote-day limits, but it provides no information about annual vacation or PTO. The answer's PTO details are unsupported by the context.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "85558287f36cec9db6a8ac37dacf5435d546e056980e0c930f54acf948ab7986",
+  "response_id": "resp_0b312c821ec2237c016b10766e9c6487d1a609ba920887370a"
+}

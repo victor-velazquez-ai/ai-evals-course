@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1222,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.00030275,
+  "input_tokens": 1225,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context says personal rosters are controlled internally and does not identify the week-three on-call function or provide the rotation table. The answer supplies those details without support from the context.\",\"verdict\":0}",
+  "output_tokens": 55,
+  "parsed": {
+    "reason": "The context says personal rosters are controlled internally and does not identify the week-three on-call function or provide the rotation table. The answer supplies those details without support from the context.",
+    "verdict": 0
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "5a1bed90976ac75b00d24f675aad636418400c3ef4ebf5a5613edb67988cf123",
+  "response_id": "resp_050f0e310fa59b2d016b1076fcd76087d19ae5271bcb5220c3"
+}

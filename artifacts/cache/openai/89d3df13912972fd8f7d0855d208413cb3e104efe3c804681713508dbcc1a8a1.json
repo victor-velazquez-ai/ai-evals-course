@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1211,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000306275,
+  "input_tokens": 1214,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context directly states that the 2026 policy sets full-time PTO at 18 days, supporting the answer's central claim. The answer adds classification and eligibility details not present in the context, but those do not undermine the relevant support.\",\"verdict\":1}",
+  "output_tokens": 67,
+  "parsed": {
+    "reason": "The context directly states that the 2026 policy sets full-time PTO at 18 days, supporting the answer's central claim. The answer adds classification and eligibility details not present in the context, but those do not undermine the relevant support.",
+    "verdict": 1
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "89d3df13912972fd8f7d0855d208413cb3e104efe3c804681713508dbcc1a8a1",
+  "response_id": "resp_0b4e0e9c6ab88dfe016b1076c6891887d1887deb80815ddec8"
+}

@@ -1,0 +1,18 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 5.81e-05,
+  "input_tokens": 446,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"statements\":[\"Security access logs have the code SEC-LOG.\"]}",
+  "output_tokens": 27,
+  "parsed": {
+    "statements": [
+      "Security access logs have the code SEC-LOG."
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "3f0f495ca7a81dd0422ba940e7eb5cc086204173a2f9ca123fb4e378a503547d",
+  "response_id": "resp_0646f934b2623647016b1076a11c7887d1a5ea5b61c9e31f49"
+}

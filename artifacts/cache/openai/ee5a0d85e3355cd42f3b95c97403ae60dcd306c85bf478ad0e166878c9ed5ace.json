@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.55e-05,
+  "input_tokens": 415,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The output only cites evidence and does not state the vacation amount, so it does not answer the question or establish that it was answered.\"}",
+  "output_tokens": 68,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The output only cites evidence and does not state the vacation amount, so it does not answer the question or establish that it was answered.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "ee5a0d85e3355cd42f3b95c97403ae60dcd306c85bf478ad0e166878c9ed5ace",
+  "response_id": "resp_02fa62f5637abfd7016b1075b3394887d1b1f0c065f9795f68"
+}

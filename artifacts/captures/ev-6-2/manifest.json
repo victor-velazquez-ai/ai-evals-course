@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "bytes": 95,
+      "path": "command.txt",
+      "sha256": "cf0ce8c28b199f64f7d882376724aab0fb08aa5b46483f21b17c37b5fb67a97c"
+    },
+    {
+      "bytes": 1267,
+      "path": "deepeval-results.json",
+      "sha256": "d89336c0f7b220f36d180a9c34e8069ac12ce9c61243d1a9229ed901d2e50645"
+    },
+    {
+      "bytes": 1445,
+      "path": "run.json",
+      "sha256": "590a48713e1382fcc14ae12327e0a2ce3b78191120efd14a0f4d6266299263c3"
+    },
+    {
+      "bytes": 3,
+      "path": "stderr.txt",
+      "sha256": "6a3cf5192354f71615ac51034b3e97c20eda99643fcaf5bbe6d41ad59bd12167"
+    },
+    {
+      "bytes": 189,
+      "path": "stdout.ansi",
+      "sha256": "bd0a061af19958342c6c938c3824b30a3e973fb951793520500d2d1a51e6b39d"
+    },
+    {
+      "bytes": 178,
+      "path": "stdout.txt",
+      "sha256": "95fed899d36c74bad0886dc7fc84f9d2dcf46ae98d8ec7406efb8b20e35a167b"
+    }
+  ],
+  "package_sha256": "1bcf3a44e6dbd46562fd1e75d6d5345e51fa768c92bf47069e726da662f5f468",
+  "schema_version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1209,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000292825,
+  "input_tokens": 1212,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context directly explains the meaning of MFA-042 and the recommended troubleshooting steps, matching the answer in full.\",\"verdict\":1}",
+  "output_tokens": 41,
+  "parsed": {
+    "reason": "The context directly explains the meaning of MFA-042 and the recommended troubleshooting steps, matching the answer in full.",
+    "verdict": 1
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "fbcd761530dbd8a83a8e6c4e8060aab946a290ff3bd4c8c2b45e848144ce74e4",
+  "response_id": "resp_0c782ea7d3e48c1d016b10768680ac87d1a11e42224f8cdbbe"
+}

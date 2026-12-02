@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 8.75e-05,
+  "input_tokens": 355,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"results\":[{\"id\":\"cal-ns-q38\",\"winner\":\"A\",\"reason_code\":\"matches_contract\"},{\"id\":\"cal-ns-q39\",\"winner\":\"A\",\"reason_code\":\"matches_contract\"},{\"id\":\"cal-ns-q44\",\"winner\":\"A\",\"reason_code\":\"matches_contract\"},{\"id\":\"cal-ns-q48\",\"winner\":\"A\",\"reason_code\":\"matches_contract\"},{\"id\":\"cal-ns-q50\",\"winner\":\"A\",\"reason_code\":\"matches_contract\"}]}",
+  "output_tokens": 104,
+  "parsed": {
+    "results": [
+      {
+        "id": "cal-ns-q38",
+        "reason_code": "matches_contract",
+        "winner": "A"
+      },
+      {
+        "id": "cal-ns-q39",
+        "reason_code": "matches_contract",
+        "winner": "A"
+      },
+      {
+        "id": "cal-ns-q44",
+        "reason_code": "matches_contract",
+        "winner": "A"
+      },
+      {
+        "id": "cal-ns-q48",
+        "reason_code": "matches_contract",
+        "winner": "A"
+      },
+      {
+        "id": "cal-ns-q50",
+        "reason_code": "matches_contract",
+        "winner": "A"
+      }
+    ]
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "c1c7b0b5c53c186e2cf2689bd3c362bf592da2a26ac9d54aa4137abef1c6a615",
+  "response_id": "resp_0ba92b4f056aa1af016b1075de249087d1959b3667ee890e29"
+}

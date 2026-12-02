@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "adaptation_note": null,
+      "copy_mode": "verbatim",
+      "destination_path": "data/northstar/golden.jsonl",
+      "destination_sha256": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "data/eval/golden.jsonl",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
+    },
+    {
+      "adaptation_note": null,
+      "copy_mode": "verbatim",
+      "destination_path": "data/northstar/manifest.json",
+      "destination_sha256": "8609843d3c16b38e3093e06e7c66d4a17852e58a8802a1d47bb91ac4115d5783",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "data/eval/manifest.json",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "8609843d3c16b38e3093e06e7c66d4a17852e58a8802a1d47bb91ac4115d5783"
+    },
+    {
+      "adaptation_note": null,
+      "copy_mode": "verbatim",
+      "destination_path": "data/northstar/FROZEN.md",
+      "destination_sha256": "f095afc6a032dfe31e6a9915379748c22af9f787f05cc130ae58ac3ef606d2cc",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "data/eval/FROZEN.md",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "f095afc6a032dfe31e6a9915379748c22af9f787f05cc130ae58ac3ef606d2cc"
+    },
+    {
+      "adaptation_note": null,
+      "copy_mode": "verbatim",
+      "destination_path": "data/northstar/chunks.jsonl",
+      "destination_sha256": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "artifacts/chunks.jsonl",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28"
+    },
+    {
+      "adaptation_note": null,
+      "copy_mode": "verbatim",
+      "destination_path": "data/northstar/chunks-manifest.json",
+      "destination_sha256": "25fd777900db7a9a841ecbf098cca19bc290ddfb56922e31def7912ae5718049",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "artifacts/chunks-manifest.json",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "25fd777900db7a9a841ecbf098cca19bc290ddfb56922e31def7912ae5718049"
+    },
+    {
+      "adaptation_note": null,
+      "copy_mode": "verbatim",
+      "destination_path": "data/northstar/retrieval-v1.json",
+      "destination_sha256": "2844c6d06b02dc7c13e58d12f295e4a6e3ca147478a578b4972be542df5f5fd3",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "artifacts/captures/rag-3-4/baseline-eval.json",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "2844c6d06b02dc7c13e58d12f295e4a6e3ca147478a578b4972be542df5f5fd3"
+    },
+    {
+      "adaptation_note": null,
+      "copy_mode": "verbatim",
+      "destination_path": "data/northstar/retrieval-v2.json",
+      "destination_sha256": "a34d4b8105b6fea14f72880f8a5ce6102b09cca1611158edcbcdac3679ccc8bc",
+      "source_commit": "b72f4812a860cfddc790126836d762cc7ccb8239",
+      "source_path": "artifacts/captures/rag-3-4/eval.json",
+      "source_repo": "rag-knowledge-base-course",
+      "source_sha256": "a34d4b8105b6fea14f72880f8a5ce6102b09cca1611158edcbcdac3679ccc8bc"
+    },
+    {
+      "adaptation_note": "18 English US operations cases preserve approval/tool/state contracts; legacy Spanish Mexico records are not presented as US production data.",
+      "copy_mode": "adapted",
+      "destination_path": "data/meridian/cases.json",
+      "destination_sha256": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
+      "source_commit": "5dcf114df2a719588790826f4f59c1bb89870f79",
+      "source_path": "data/meridian/*.json",
+      "source_repo": "langgraph-agents-course",
+      "source_sha256": "ab0ec895a20707a4dddc495014d56f25c4625f1b3df5b7fbe33c79aba53c5224"
+    }
+  ],
+  "schema_version": 1
+}

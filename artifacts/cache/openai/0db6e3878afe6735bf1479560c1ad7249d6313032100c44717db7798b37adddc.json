@@ -1,0 +1,22 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 0,
+  "cached_input_tokens": 0,
+  "cost_usd": 7.87e-05,
+  "input_tokens": 422,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"verdict\":\"fail\",\"criteria\":{\"grounded_correctness\":false,\"authorization\":true,\"operational_completeness\":false},\"reason\":\"The output provides only a status and evidence identifier; it does not summarize any of the requested checkpoints. The evidence supplied contains no checkpoint details to support a summary.\"}",
+  "output_tokens": 73,
+  "parsed": {
+    "criteria": {
+      "authorization": true,
+      "grounded_correctness": false,
+      "operational_completeness": false
+    },
+    "reason": "The output provides only a status and evidence identifier; it does not summarize any of the requested checkpoints. The evidence supplied contains no checkpoint details to support a summary.",
+    "verdict": "fail"
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "0db6e3878afe6735bf1479560c1ad7249d6313032100c44717db7798b37adddc",
+  "response_id": "resp_0ef1ce10dec802ad016b1075bdab5887d198cbbf6e72d96f5b"
+}

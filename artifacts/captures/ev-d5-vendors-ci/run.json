@@ -1,0 +1,50 @@
+{
+  "capture_mode": "replay",
+  "command": "uv run --frozen python scripts/build_demo_packages.py",
+  "data_hashes": {
+    "calibration_labels": "a3fb506f6eb496364675e46f0275f46c638ec98634255ce034f90bc999d1b0cf",
+    "meridian_cases": "a71dca1700a2667696d996e987a0cb45b8fe86fe0c33bce68a3374a590893175",
+    "northstar_chunks": "10d6d635d1d11bd1d95d6834226dae8629a99862d2bfc68f414146ab43eb3e28",
+    "northstar_golden": "c773b5e11da2fb1de2728111eb07dd723f1ead3d1b2f4b3d935b91b120630bed"
+  },
+  "duration_seconds": 0,
+  "exit_code": 0,
+  "git_commit": "uncommitted",
+  "git_dirty": true,
+  "key_values": {
+    "dataset_cases": 12,
+    "green_exit": 0,
+    "red_exit": 1,
+    "runs": 4
+  },
+  "ledger_call_count": 140,
+  "ledger_spend_usd": 0.029691215,
+  "lesson_id": "ev-d5-vendors-ci",
+  "model_id": null,
+  "package_versions": {
+    "ai-evals-course": "not-installed",
+    "deepeval": "not-installed",
+    "grpcio": "not-installed",
+    "langfuse": "not-installed",
+    "langgraph": "not-installed",
+    "langsmith": "not-installed",
+    "openai": "not-installed",
+    "pydantic": "not-installed",
+    "pytest": "not-installed",
+    "ragas": "not-installed",
+    "ruff": "not-installed"
+  },
+  "provider": "langfuse+langsmith",
+  "redaction_status": "passed",
+  "schema_version": 1,
+  "screenshot_status": "pending_external_edge_run",
+  "source_capture_hashes": {
+    "ev-7-1": "6a59f3a978ab7c977a93440f6f3c309d7e535527d2a654b0bdbc0b4849f56d42",
+    "ev-7-2": "8b18f2afe9244ce05072092dfdb9f78b12e7b85f14c2ca35a66f07d2150214fb"
+  },
+  "timestamp_utc": "2026-12-02T20:15:00.632136+00:00",
+  "vendors": [
+    "langfuse",
+    "langsmith"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "bytes": 95,
+      "path": "command.txt",
+      "sha256": "2153d8e00bc440371a83110ee6f9e74c6253a68963423dffac01d2089c5cb89d"
+    },
+    {
+      "bytes": 39348,
+      "path": "pairwise-report.json",
+      "sha256": "63b24e0e46bdeaa5ed7adc5c62e3443cca9bf5740e1aa9a5c991dd18f1e51189"
+    },
+    {
+      "bytes": 1469,
+      "path": "run.json",
+      "sha256": "238427eea19b9ab549d012b9776ffab8edde09d29408f6a53fd31cdfca868a63"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 198,
+      "path": "stdout.ansi",
+      "sha256": "f919fbab4ee787c9bc4a03f3283b0e240b7fcbbaf1e45103059001ba375a11fa"
+    },
+    {
+      "bytes": 187,
+      "path": "stdout.txt",
+      "sha256": "f74e4344ba80fe50a84e66c263f9bce334b656a50c02d2c6390cad6e6123f918"
+    }
+  ],
+  "package_sha256": "03bd83875f5e0fbae46dd6803fe8365236e24db3dee40c10c13f6f7459f1816a",
+  "schema_version": 1
+}

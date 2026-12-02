@@ -1,0 +1,17 @@
+{
+  "cache_hit": false,
+  "cache_write_tokens": 1283,
+  "cached_input_tokens": 0,
+  "cost_usd": 0.000336975,
+  "input_tokens": 1286,
+  "model_id": "gpt-6-luna",
+  "output_text": "{\"reason\":\"The context provides related training and response details, including FAC-URGENT reporting, keeping people out of closed areas, and the facilities duty lead's role. However, it does not state that FAC-RED means closing the affected zone, nor does it support most of the answer's specific hotline instructions, zone definition, or reentry description. It is only partially useful for the answer.\",\"verdict\":1}",
+  "output_tokens": 96,
+  "parsed": {
+    "reason": "The context provides related training and response details, including FAC-URGENT reporting, keeping people out of closed areas, and the facilities duty lead's role. However, it does not state that FAC-RED means closing the affected zone, nor does it support most of the answer's specific hotline instructions, zone definition, or reentry description. It is only partially useful for the answer.",
+    "verdict": 1
+  },
+  "reasoning_tokens": 0,
+  "request_hash": "7451c3b7b29fe6b3fc873a16801225c377dbbc768213ae36eb8a72ae475ab006",
+  "response_id": "resp_0ca9a42bbc442bb0016b10767ae34487d19b433210805a2faf"
+}
