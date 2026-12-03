@@ -569,8 +569,11 @@ def main() -> None:
         )
         (DATA / folder / "FROZEN.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
-    rag_root = Path(r"C:\Users\rotci\Documents\AI\rag-knowledge-base-course")
-    graph_root = Path(r"C:\Users\rotci\Documents\AI\langgraph-agents-course")
+    # Repos fuente (cursos 03 y 05): por defecto, carpetas hermanas de este clon.
+    import os
+
+    rag_root = Path(os.getenv("COURSE_RAG_REPO") or ROOT.parent / "rag-knowledge-base-course")
+    graph_root = Path(os.getenv("COURSE_LANGGRAPH_REPO") or ROOT.parent / "langgraph-agents-course")
     copied = [
         ("data/eval/golden.jsonl", "data/northstar/golden.jsonl"),
         ("data/eval/manifest.json", "data/northstar/manifest.json"),

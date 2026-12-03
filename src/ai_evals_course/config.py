@@ -57,3 +57,13 @@ def package_versions() -> dict[str, str]:
         except PackageNotFoundError:
             result[name] = "not-installed"
     return result
+
+
+# Rutas opcionales del autor. Van al final para no mover las líneas que muestran
+# los videos; estas definiciones reemplazan a las de arriba. Sin estas variables el
+# repo no escribe fuera de su carpeta: el lock vive en `.coord/` y no hay espejo.
+#   COURSE_HEAVY_LOCK     lock compartido de máquina (activa además la puerta de RAM)
+#   COURSE_STUDIO_ASSETS  carpeta del estudio de video que recibe el espejo editorial
+MACHINE_HEAVY_LOCK = Path(os.getenv("COURSE_HEAVY_LOCK", "").strip() or COORD_ROOT / "heavy.lock")
+_studio_assets = os.getenv("COURSE_STUDIO_ASSETS", "").strip()
+VIDEO_ASSETS_ROOT: Path | None = Path(_studio_assets).expanduser() if _studio_assets else None

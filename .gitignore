@@ -1,10 +1,12 @@
 .venv/
 .env
+.env.*
+!.env.example
 .cache/
 .coord/
+.deepeval/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .ruff_cache/
 artifacts/**/*.lock
-

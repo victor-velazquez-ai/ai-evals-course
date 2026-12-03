@@ -1,14 +1,20 @@
-"""Genera el índice narrable desde run.json y el ledger, nunca desde cifras manuales."""
+"""Genera el índice narrable desde run.json y el ledger, nunca desde cifras manuales.
+
+El índice es material del estudio de video: se escribe en COURSE_STUDIO_ASSETS/INDEX.md
+y, si esa variable no existe, el script termina sin escribir nada.
+"""
 
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 CAPTURES = ROOT / "artifacts" / "captures"
-OUTPUT = ROOT.parent / "AI-academy-n-coach" / "video-studio" / "assets" / "ev-es" / "INDEX.md"
+STUDIO_ASSETS = os.getenv("COURSE_STUDIO_ASSETS", "").strip()
+OUTPUT = Path(STUDIO_ASSETS).expanduser() / "INDEX.md" if STUDIO_ASSETS else None
 
 LESSONS = tuple(
     f"ev-{section}-{lesson}"
@@ -40,6 +46,8 @@ def read_json(path: Path) -> dict[str, Any]:
 
 
 def main() -> None:
+    if OUTPUT is None:
+        return  # sin COURSE_STUDIO_ASSETS no hay estudio que indexar
     ledger = read_json(ROOT / "artifacts" / "ledger" / "openai-ledger.json")
     cost_by_lesson: dict[str, float] = {}
     for call in ledger["calls"]:

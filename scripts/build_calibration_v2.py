@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
@@ -28,7 +29,8 @@ CAL = DATA / "calibration"
 SELECTION = CAL / "v2-selection.json"
 OUTPUTS = CAL / "v2-outputs.jsonl"
 REFERENCE = CAL / "v2-reference-labels.json"
-COURSE03 = ROOT.parent / "rag-knowledge-base-course"
+# Repo del curso 03 (solo `rankings`): carpeta hermana o COURSE_RAG_REPO.
+COURSE03 = Path(os.getenv("COURSE_RAG_REPO") or ROOT.parent / "rag-knowledge-base-course")
 COURSE03_COMMIT = "b72f4812a860cfddc790126836d762cc7ccb8239"
 
 NORTHSTAR_STRATA = (

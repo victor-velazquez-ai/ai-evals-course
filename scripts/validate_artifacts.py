@@ -43,11 +43,9 @@ def main() -> None:
             errors.append(f"{lesson}: exit_code != 0")
         if len(run.get("key_values", {})) < 3:
             errors.append(f"{lesson}: menos de tres key_values")
-        mirror = ROOT.parent / "AI-academy-n-coach/video-studio/assets/ev-es" / lesson
-        if not mirror.exists() or sha256_file(mirror / "manifest.json") != sha256_file(
-            folder / "manifest.json"
-        ):
-            errors.append(f"{lesson}: espejo ausente o distinto")
+        mirror_error = studio_mirror_error(lesson, folder)
+        if mirror_error:
+            errors.append(mirror_error)
     for package in DEMO_PACKAGES:
         folder = ROOT / "artifacts/captures" / package
         if not folder.exists():
@@ -71,7 +69,25 @@ def main() -> None:
         errors.append("ev-7-1: si hay screenshots, debe existir al menos uno por vendor")
     if errors:
         raise SystemExit("\n".join(errors))
-    print("Datos, 16 capturas, cinco paquetes, manifests y espejos válidos.")
+    checked = "manifests y espejos" if os.getenv("COURSE_STUDIO_ASSETS", "").strip() else "y manifests"
+    print(f"Datos, 16 capturas, cinco paquetes{',' if 'espejos' in checked else ''} {checked} válidos.")
+
+
+# Va al final del archivo para no mover las líneas que muestran los videos.
+import os  # noqa: E402
+
+
+def studio_mirror_error(lesson: str, folder: Path) -> str | None:
+    """El espejo del estudio de video solo se valida si COURSE_STUDIO_ASSETS existe."""
+    studio = os.getenv("COURSE_STUDIO_ASSETS", "").strip()
+    if not studio:
+        return None
+    mirror = Path(studio).expanduser() / lesson
+    if not mirror.exists() or sha256_file(mirror / "manifest.json") != sha256_file(
+        folder / "manifest.json"
+    ):
+        return f"{lesson}: espejo ausente o distinto"
+    return None
 
 
 if __name__ == "__main__":

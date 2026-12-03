@@ -25,7 +25,12 @@ def heavy_lock(
     stale_seconds: float = 30 * 60,
     timeout_seconds: float = 30 * 60,
 ) -> Iterator[dict[str, Any]]:
-    """Adquiere el lock por creación exclusiva, con heartbeat y límite de 30 min."""
+    """Adquiere el lock por creación exclusiva, con heartbeat y límite de 30 min.
+
+    Sin COURSE_HEAVY_LOCK el lock vive en `.coord/` del repo y no se espera RAM libre:
+    la puerta de 4,000 MB coordina la máquina compartida del autor, no la del alumno.
+    """
+    memory_gate = bool(os.getenv("COURSE_HEAVY_LOCK", "").strip())
     path = Path(lock_path)
     path.parent.mkdir(parents=True, exist_ok=True)
     token = uuid.uuid4().hex
@@ -71,7 +76,7 @@ def heavy_lock(
     try:
         while True:
             available = available_memory_mb()
-            if available < 0 or available >= minimum_available_mb:
+            if not memory_gate or available < 0 or available >= minimum_available_mb:
                 break
             if time.monotonic() - started >= timeout_seconds:
                 raise TimeoutError("No se alcanzaron 4,000 MB de RAM disponible")

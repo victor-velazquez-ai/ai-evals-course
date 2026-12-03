@@ -1,22 +1,20 @@
+# Atajo de Windows para scripts/check.py (en macOS o Linux use el comando de Python).
+# Opcionales del autor: COURSE_UV (ruta de uv) y COURSE_PYTHON (intérprete fijo).
 $ErrorActionPreference = "Stop"
 $repo = Split-Path -Parent $PSScriptRoot
-$env:UV_PYTHON = "C:\Users\rotci\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe"
-$env:UV_PYTHON_DOWNLOADS = "never"
-$env:UV_CACHE_DIR = Join-Path $repo ".cache\uv"
+$uv = if ($env:COURSE_UV) { $env:COURSE_UV } else { "uv" }
+if ($env:COURSE_PYTHON) {
+    $env:UV_PYTHON = $env:COURSE_PYTHON
+    $env:UV_PYTHON_DOWNLOADS = "never"
+}
 $env:PYTHONUTF8 = "1"
-$uv = "C:\Users\rotci\.local\bin\uv.exe"
-$python = $env:UV_PYTHON
 
 Push-Location $repo
 try {
-    & $python scripts/heavy_exec.py $uv sync --frozen --group dev
-    if ($LASTEXITCODE -ne 0) { throw "uv sync falló" }
-    & $uv run --frozen ruff check .
-    & $uv run --frozen pytest -m "not live and not vendor and not optional and not heavy and not gate"
-    & $uv run --frozen python scripts/check_repeated_sentences.py
-    & $uv run --frozen python scripts/validate_artifacts.py
+    & $uv run --frozen --group dev python scripts/check.py
+    $code = $LASTEXITCODE
 }
 finally {
     Pop-Location
 }
-
+exit $code

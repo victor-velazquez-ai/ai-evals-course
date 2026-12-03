@@ -20,15 +20,21 @@ import argparse
 import asyncio
 import base64
 import json
+import os
 import subprocess
 import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
-PROFILE = Path(r"C:\Users\rotci\Documents\AI\_edge-profile-cursos")
 ROOT = Path(__file__).resolve().parents[1]
+# Edge instalado y un perfil ya autenticado en Langfuse y LangSmith (solo Windows).
+# COURSE_EDGE y COURSE_EDGE_PROFILE los cambian; el perfil por defecto vive en .cache/.
+EDGE = Path(
+    os.getenv("COURSE_EDGE")
+    or r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+)
+PROFILE = Path(os.getenv("COURSE_EDGE_PROFILE") or ROOT / ".cache" / "edge-profile")
 PORT = 9334
 WAIT_SECONDS = 15
 

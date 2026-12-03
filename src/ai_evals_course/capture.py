@@ -1,4 +1,4 @@
-"""Paquete de evidencia por lección y espejo exacto para video-studio."""
+"""Paquete de evidencia por lección y, si COURSE_STUDIO_ASSETS existe, su espejo exacto."""
 
 from __future__ import annotations
 
@@ -90,7 +90,8 @@ def write_capture_package(
         else:
             write_json(output, value)
     write_json(target / "manifest.json", build_file_manifest(target))
-    if mirror:
+    # El espejo editorial existe solo en la máquina del autor (COURSE_STUDIO_ASSETS).
+    if mirror and VIDEO_ASSETS_ROOT is not None:
         destination = VIDEO_ASSETS_ROOT / lesson_id
         destination.parent.mkdir(parents=True, exist_ok=True)
         if destination.exists():
